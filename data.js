@@ -29,7 +29,7 @@ const ATHLETE = {
   bodyFat: 24.24,
   bodyDate: '27 NOV 2026',
   hrmax: 177,
-  programWeek: 48,
+  programWeek: 49,
 };
 
 // Hyrox stations — PB from Hyrox Verona 2025 Singles (1:17:44 total)
@@ -2537,10 +2537,7 @@ const WEEK_ARCHIVE = [
     ]
   },
   ]},
-];
-
-// Current week - S48 (23 - 29 NOV 2026)
-const WEEK = [
+  { id: 'S48', label: 'S48 · 23 NOV → 29 NOV', range: '23 NOV → 29 NOV 2026', programWeek: 48, days: [
   { day: "LUN", date: "23", title: "SKI TEST DAMPER + Z2 50'", sub: "A casa SkiErg", load: "TEST + Z2", duration: 72, kind: "ski", done: true,
     blocks: [
       {"code": "SKI", "t": "Ski · test damper 3×500 m + 50′ @Z2 · a casa", "d": "Mattia, blocco A · prima il test damper, per capire quale usare in gara: 3×500 m a RPE 7, sempre lo stesso sforzo, damper 5, poi 3, poi 7, con 4′ di recupero facile fra le prove · da segnare per ogni prova: tempo, watt medi, colpi al minuto, FC media e a fine prova, DF · poi la Z2 · nota del coach: il damper che ti dà più watt a parità di FC è quello da gara; la Z2 si accorcia di poco per far spazio al test; i corti restano sotto i 45 colpi · riferimento 16/11: 56′ in Z2 a 2:09.6/500, 160,8 W, FC 122,59", "dur": "~72′", "result": "Test 500 m: 1:52.1 (damper 5, DF 83) · 1:51.9 (damper 7, DF 103) · 1:52.4 (damper 3, DF 63) · 248,5 · 249,8 · 246,5 W · FC 109,86 · 112,90 · 114,86, a fine prova 128 · 131 · 135 · Z2 50′: 11.758 m @2:07.6/500 · 168,6 W · lunghi 2.538 · 2.464 · 2.446 · 2.425 m, corti 482 · 481 · 458 · 471 m · FC 120,93 max 129 · Z2 74,76% · 16:52-18:05", "table": {"h": ["Tratto", "Durata", "Damper / colpi", "Zona"], "r": [["Prova 1", "500 m", "damper 5", "RPE 7"], ["Recupero", "4′", "facile", "-"], ["Prova 2", "500 m", "damper 3", "RPE 7"], ["Recupero", "4′", "facile", "-"], ["Prova 3", "500 m", "damper 7", "RPE 7"], ["Z2, 4 volte", "10′30″", "lunghi, 27-29 al minuto", "Z2"], ["", "2′", "corti, 42-45 al minuto", "Z2"]], "foot": "test circa 22′ + 50′ di Z2 · Z2 = 120-135 bpm"}},
@@ -2588,6 +2585,55 @@ const WEEK = [
       {"code": "SKI", "t": "Ski · 76′ @Z2 · domenica 29 sera, da confermare · spostato da mercoledì 25 e da giovedì 26", "d": "Mattia, blocco A · 4 volte 15′ @Z2 bassa + 4′ @Z2 alta · nota del coach: quattro minuti in più; i tratti bassi sono calati di watt rispetto al 4, quindi tienili a 145 W senza guardare altro; se la FC deriva, rallenta · riferimento 18/11: tratti bassi 151,63 · 141,83 · 140,74 · 140,33 W con FC 118,47-121,88, tratti alti 180,32-187,15 W", "dur": "76′", "table": {"h": ["Tratto", "Durata", "Target", "Zona"], "r": [["4 volte", "15′", "145 W", "Z2 bassa"], ["", "4′", "-", "Z2 alta"]], "foot": "76′ · Z2 = 120-135 bpm"}, "result": "SALTATO", "skipped": true},
     ]
   },
+  ]},
+];
+
+// Current week - S49 (30 NOV - 06 DIC 2026)
+const WEEK = [
+  { day: "LUN", date: "30", title: "SKI Z2 52' + UPPER", sub: "A casa SkiErg e manubri · Holiday Challenge Concept2 in corso: 13.007 m sul logbook dal 26/11, 100.000 m entro il 24/12", load: "Z2", duration: 64, kind: "ski", done: false,
+    blocks: [
+      {"code": "SKI", "t": "Ski · 52′ @Z2 · 4 volte 11′ colpi lunghi + 2′ colpi corti · a casa, damper 3", "d": "Mattia, blocco A · colpi lunghi 27-29 al minuto, colpi corti 42-45 al minuto · nota del coach: verdetto dell'illuminato, damper 3; i tuoi migliori sono tutti a DF 56-69 e il test non dice altro; corti sotto i 45 · riferimento 16/11: 56′ (4 volte 12′ + 2′) in 12.964 m a 2:09.6/500, 160,8 W, FC 122,59, DF 58", "dur": "52′", "table": {"h": ["Tratto", "Durata", "Colpi al minuto", "Zona"], "r": [["4 volte", "11′", "27-29 · lunghi", "Z2"], ["", "2′", "42-45 · corti", "Z2"]], "foot": "52′ · Z2 = 120-135 bpm"}},
+      {"code": "PESI", "t": "Upper body · ogni 2′ · curl + french press su panca · subito dopo lo SkiErg, a casa", "d": "Mattia, blocco B · nota del coach: un'altra ripetizione per esercizio, stessi carichi", "dur": "12′", "table": {"h": ["Ogni 2′", "Esercizio", "Reps", "Peso"], "r": [["A", "Curl bicipiti", "14", "2×14 kg"], ["B", "French press su panca", "14", "10 kg"]], "foot": "6 giri"}},
+    ]
+  },
+  { day: "MAR", date: "01", title: "BACK SQUAT SHEIKO W2 + RDL 4×8 @80 IN VIRGIN · SERA RUN IN SALITA + 6×400", sub: "In Virgin con Mattia · la sera corsa, tapis o fuori", load: "FORZA + QUALITÀ", duration: 104, kind: "strength", runKm: 10.2, done: false,
+    blocks: [
+      {"code": "PESI", "t": "Back Squat · Sheiko modificato W2 · in Virgin con Mattia · se il ginocchio sta bene", "d": "Mattia, blocco A · riferimento: la tripla del test, carico da decidere con Mattia · nota del coach: seconda settimana, l'alto sale all'ottantadue; martedì decidiamo insieme se il ginocchio regge · se il ginocchio fa male: glutei alla macchina 4×12 a 80 sulla scala della macchina · da segnare: carico e RPE dell'ultima serie", "dur": "8 serie", "table": {"h": ["Serie", "Reps", "% della tripla", "Kg"], "r": [["Risc.", "5", "-", "20, solo bilanciere"], ["1", "5", "55%", "-"], ["2", "4", "67%", "-"], ["3-4", "3", "78%", "-"], ["5-7", "3", "82%", "-"]], "foot": "carico da decidere con Mattia sulla tripla del test · recupero 2′"}},
+      {"code": "PESI", "t": "Romanian Deadlift · 4×8 @80 kg · in Virgin, dopo lo squat", "d": "Mattia, blocco B · RIR 3 · due chili e mezzo in più, discesa in tre secondi", "dur": "4 serie", "table": {"h": ["Serie", "Reps", "Kg", "Dischi per lato"], "r": [["Risc. 1", "8", "20", "solo bilanciere"], ["Risc. 2", "6", "40", "10"], ["Risc. 3", "4", "55", "10+5+2,5"], ["Lavoro 1-4", "8 (RIR 3)", "80", "20+10"]], "foot": "recupero 2′"}},
+      {"code": "RUN", "t": "Run · 4 km risc + andature in salita 8% + 6×400 m @4′00″/km + 20′ defa · sera, tapis o fuori", "d": "Gabriele, programmato per martedì 01 · in salita all'8%, 30 m per ogni andatura: skip, step, corsa calciata dietro, saltelli a gambe tese, corsa balzata, recupero sempre camminando · poi in pianura 6 volte 400 m a 4′00″/km con 100 m di cammino · 400 m a 4′00″/km = 1′36″", "dur": "~66′", "table": {"h": ["Fase", "Distanza", "Passo", "Tempo"], "r": [["Riscaldamento", "4 km", "6:21.9/km, passo del 31/10", "25:27.6"], ["Andature in salita 8%", "5 × 30 m + rientro camminando", "-", "~3:20 stimati"], ["6 volte", "400 m", "4:00/km", "1:36 ciascuno, 9:36"], ["Recupero", "100 m camminando", "-", "~1:15 ciascuno stimato"], ["Defaticamento", "~2,9-3,1 km", "6:30-7:00/km", "20:00"]], "foot": "~10,2-10,4 km · stima 1:05:53.6"}},
+    ]
+  },
+  { day: "MER", date: "02", title: "SKI Z2 80' IN VIRGIN 8:15 · SERA: ROW 2×17' @1:58 A CASA + METCON 7 GIRI + UPPER", sub: "In Virgin la mattina · la sera RowErg a casa, poi metcon e upper", load: "Z2 + SOTTO-SOGLIA + METCON", duration: 160, kind: "multierg", done: false,
+    blocks: [
+      {"code": "SKI", "t": "Ski · 80′ @Z2 · 4 volte 16′ Z2 bassa + 4′ Z2 alta · in Virgin 8:15, damper 3", "d": "Mattia, blocco A · nota del coach: quattro minuti in più; tratti bassi a 145 W senza guardare altro; se la FC deriva, rallenta · riferimento 18/11: tratti bassi 151,63 · 141,83 · 140,74 · 140,33 W con FC 118,47-121,88, tratti alti 180,32-187,15 W", "dur": "80′", "table": {"h": ["Tratto", "Durata", "Target", "Zona"], "r": [["4 volte", "16′", "145 W", "Z2 bassa"], ["", "4′", "-", "Z2 alta"]], "foot": "80′ · Z2 = 120-135 bpm"}},
+      {"code": "ROW", "t": "Row · sotto-soglia 2×17′ @1:58.0/500 · r2′ attivo · sera a casa, damper 3,5", "d": "Mattia, blocco C · 1:58.0/500 = 213,0 W · da segnare: split medio di ogni ripetuta, colpi al minuto e FC media · nota del coach: tutti a 1:58.0 e zero Z3, quindi due minuti in più a blocco; damper 3,5 come dice il tuo test · riferimento 25/11: 2×15′ a 1:57.99 · 1:58.05/500, FC 121,76 · 126,28, Z3 0%", "dur": "~54′", "table": {"h": ["Tratto", "Durata", "Passo", "Watt"], "r": [["2 volte", "17:00", "1:58.0/500", "213,0 W"], ["Recupero", "2′ attivo", "-", "-"]], "foot": "34′ di lavoro · Z3 da 136 bpm"}},
+      {"code": "METCON", "t": "Metcon · 7 giri for time · tapis 200 m + 16 affondi + 12 single leg V-ups · sera, dopo il row", "d": "Mattia, blocco D · dagli intervalli al for time, un giro in più, circa +5% · target: ogni giro sotto 1′58″ · nota del coach: sette giri di fila, niente intervalli; segnami il tempo di ogni giro", "dur": "≤13′46″", "table": {"h": ["Ordine", "Esercizio", "Reps", "Peso"], "r": [["1", "Corsa al tapis", "200 m @3′55″/km · 47″", "-"], ["2", "Affondi con due manubri", "16", "2×12,5 kg"], ["3", "Single leg V-ups", "12", "corpo libero"]], "foot": "7 giri di fila · target giro sotto 1′58″ · 7 giri sotto 13′46″"}},
+      {"code": "PESI", "t": "Upper body · ogni 2′ · single arm row + hollow · dopo il metcon", "d": "Mattia, blocco E · nota del coach: due chili in più sul rematore e cinque secondi in più di hollow", "dur": "12′", "table": {"h": ["Ogni 2′", "Esercizio", "Reps", "Peso"], "r": [["A", "Single arm row superslow", "12 per lato", "32 kg"], ["B", "Hollow hold", "55″", "corpo libero"]], "foot": "6 giri"}},
+    ]
+  },
+  { day: "GIO", date: "03", title: "BUILDUP HYROX MILANO · RUN 2 KM + 19 KM @5'30\"", sub: "Hyrox Milano, giorno di buildup · corsa lunga spostata da lunedì 30", load: "MEDIO", duration: 117, kind: "run", runKm: 21, done: false,
+    blocks: [
+      {"code": "HYROX", "t": "Hyrox Milano · buildup", "d": "Giorno di allestimento dell'evento", "dur": "-"},
+      {"code": "RUN", "t": "Run · 2 km risc + 19 km @5′30″/km · spostato da lunedì 30", "d": "Gabriele, programmato per lunedì 30 · riferimento 29/11: medio 16.568,16 m a 5:26.1/km con FC 138,61", "dur": "~117′", "table": {"h": ["Fase", "Distanza", "Passo", "Tempo"], "r": [["Riscaldamento", "2 km", "6:21.9/km, passo del 31/10", "12:43.8"], ["Medio", "19 km", "5′30″/km", "1:44:30"]], "foot": "21 km · stima 1:57:13.8"}},
+    ]
+  },
+  { day: "VEN", date: "04", title: "🏁 HYROX MILANO · ARD + GARA IN SINGOLO", sub: "Fiera Milano, Rho · gara verso le 15:00 · Singolo Open M 40-44 contro Armando", load: "RACE", duration: 78, kind: "race", done: false,
+    blocks: [
+      {"code": "HYROX", "t": "Hyrox Milano · ARD", "d": "Ruolo di ARD all'evento", "dur": "-"},
+      {"code": "RACE", "t": "Gara · Hyrox Milano · Singolo Open M 40-44 · verso le 15:00", "d": "Contro Armando, in singolo · riferimento: PB in singolo 1:17:44 a Verona, 06/12/2025", "dur": "~78′"},
+    ]
+  },
+  { day: "SAB", date: "05", title: "HYROX MILANO · ARD", sub: "Fiera Milano, Rho", load: "-", duration: 0, kind: "altro", done: false,
+    blocks: [
+      {"code": "HYROX", "t": "Hyrox Milano · ARD", "d": "Ruolo di ARD all'evento", "dur": "-"},
+    ]
+  },
+  { day: "DOM", date: "06", title: "HYROX MILANO · ARD + GARA", sub: "Fiera Milano, Rho", load: "RACE", duration: 0, kind: "race", done: false,
+    blocks: [
+      {"code": "HYROX", "t": "Hyrox Milano · ARD", "d": "Ruolo di ARD all'evento", "dur": "-"},
+      {"code": "RACE", "t": "Gara · Hyrox Milano", "d": "Gara di domenica 06", "dur": "-"},
+    ]
+  },
 ];
 
 
@@ -2624,14 +2670,14 @@ const PBS = [
 ];
 
 // Volume per week (20 weeks, km) — real data
-const VOL_ROWER = [28.2,34.4,58.0,43.328,2.5,27.5,32.3,26.8,18.8,36.8,32.647,38.864,25.4,7.0,18.307,0,11.674,18.774,30.776,14.965,10.549,1.5,17.417,14.190,12.911,0,29.073,17.695,20.681,18.981,10.186, 18.958, 0, 0, 7.178, 16.041, 19.600, 21.065, 5.114, 0, 0, 3.398, 4.964, 19.424, 19.456, 11.559, 26.813, 24.377];
-const VOL_SKI = [13.9, 20.7, 16.9, 52.0, 0, 25.0, 11.8, 23.1, 37.9, 36.8, 41.7, 35.053, 32.9, 20.006, 14.572, 20.031, 22.032, 33.524, 7.348, 10.347, 0, 1.5, 16.668, 18.663, 15.657, 0, 16.838, 17.462, 21.215, 18.339, 32.744, 0, 22.006, 0, 15.584, 12.254, 15.566, 13.774, 0, 0, 6.789, 18.920, 0, 22.104, 25.674, 11.629, 29.308, 16.265];
-const VOL_RUN = [0, 7.82, 7.934, 7.711, 16.085, 4.13, 10.157, 28.909, 32.259, 33.324, 23.487, 29.075, 30.518, 2.15, 20.223, 19.458, 36.5, 21.552, 26.931, 41.432, 23.563, 18.107, 17.298, 24.177, 15.624, 16.800, 15.832, 33.903, 12.759, 25.742, 33.077, 30.041, 41.213, 30.338, 13.140, 25.753, 24.351, 35.039, 17.601, 27.793, 41.152, 41.489, 36.437, 41.26993, 37.89981, 22.09346, 46.53596, 51.41572];
-const VOL_BIKE = [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,27.701,37.803,0,0,17.386,0,91.124,26.809,0,0,25.074,60.777, 32.744, 0, 0, 48.025, 39.966, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];
-const VOL_SWIM = [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1.240,0, 0, 0.625, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];
+const VOL_ROWER = [28.2,34.4,58.0,43.328,2.5,27.5,32.3,26.8,18.8,36.8,32.647,38.864,25.4,7.0,18.307,0,11.674,18.774,30.776,14.965,10.549,1.5,17.417,14.190,12.911,0,29.073,17.695,20.681,18.981,10.186, 18.958, 0, 0, 7.178, 16.041, 19.600, 21.065, 5.114, 0, 0, 3.398, 4.964, 19.424, 19.456, 11.559, 26.813, 24.377, 0];
+const VOL_SKI = [13.9, 20.7, 16.9, 52.0, 0, 25.0, 11.8, 23.1, 37.9, 36.8, 41.7, 35.053, 32.9, 20.006, 14.572, 20.031, 22.032, 33.524, 7.348, 10.347, 0, 1.5, 16.668, 18.663, 15.657, 0, 16.838, 17.462, 21.215, 18.339, 32.744, 0, 22.006, 0, 15.584, 12.254, 15.566, 13.774, 0, 0, 6.789, 18.920, 0, 22.104, 25.674, 11.629, 29.308, 16.265, 0];
+const VOL_RUN = [0, 7.82, 7.934, 7.711, 16.085, 4.13, 10.157, 28.909, 32.259, 33.324, 23.487, 29.075, 30.518, 2.15, 20.223, 19.458, 36.5, 21.552, 26.931, 41.432, 23.563, 18.107, 17.298, 24.177, 15.624, 16.800, 15.832, 33.903, 12.759, 25.742, 33.077, 30.041, 41.213, 30.338, 13.140, 25.753, 24.351, 35.039, 17.601, 27.793, 41.152, 41.489, 36.437, 41.26993, 37.89981, 22.09346, 46.53596, 51.41572, 0];
+const VOL_BIKE = [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,27.701,37.803,0,0,17.386,0,91.124,26.809,0,0,25.074,60.777, 32.744, 0, 0, 48.025, 39.966, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];
+const VOL_SWIM = [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1.240,0, 0, 0.625, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];
 // dal 26/10/2026 il volume totale conta solo rower, ski e run: bici e nuoto fuori (Steelman lasciato, richiesta di Federico)
 // Minuti per settimana e categoria (scripts/build_minuti.py, tempo registrato dei FIT)
-const VOL_MIN = {"row": [121.837, 157.692, 248.855, 186.063, 10.0, 113.182, 136.302, 127.365, 87.417, 176.588, 146.942, 183.462, 111.283, 32.189, 77.298, 0.0, 50.0, 86.443, 133.97, 39.25, 0.0, 0.0, 70.0, 50.0, 55.0, 0.0, 125.0, 75.0, 92.993, 131.117, 40.0, 90.023, 0.0, 0.0, 62.067, 94.933, 119.1, 118.783, 23.0, 0.0, 0.0, 15.808, 20.065, 82.0, 81.0, 54.05, 118.867, 106.252], "ski": [124.458, 107.898, 78.215, 239.543, 0.0, 105.768, 53.97, 109.673, 169.593, 170.382, 186.413, 162.587, 145.136, 96.853, 65.0, 88.927, 94.253, 148.213, 37.388, 45.0, 0.0, 0.0, 70.0, 70.0, 70.0, 0.0, 75.0, 80.0, 88.489, 30.0, 70.0, 54.0, 0.0, 0.0, 38.633, 34.0, 37.5, 42.5, 0.0, 0.0, 25.957, 85.0, 0.0, 97.04, 113.242, 52.0, 128.0, 72.213], "run": [0.0, 48.683, 52.95, 64.711, 40.989, 30.032, 61.344, 165.039, 218.661, 180.351, 156.94, 163.116, 212.087, 12.49, 126.738, 110.559, 227.179, 136.586, 156.929, 222.345, 87.498, 17.722, 101.426, 135.878, 98.451, 100.916, 105.946, 237.443, 79.552, 159.321, 201.567, 174.433, 272.822, 183.277, 78.08, 107.036, 106.896, 190.17, 51.777, 162.857, 236.356, 254.748, 213.756, 251.678, 181.199, 129.711, 274.973, 315.331], "forza": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 20.991, 0.0, 0.0, 0.0, 0.0, 0.0, 43.429, 52.573, 76.586, 0.0, 0.0, 0.0, 40.0, 20.0, 0.0, 40.0, 45.0, 45.0, 42.924, 50.0, 61.417, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 8.71, 0.0, 147.654, 146.975, 125.117, 87.868, 65.066, 49.61, 91.554, 0.0], "hyrox": [0.0, 0.0, 0.0, 0.0, 78.588, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 65.58, 26.207, 59.887, 0.0, 45.766, 19.912, 93.141, 37.154, 110.752, 41.863, 48.881, 0.0, 0.0, 0.0, 0.0, 49.312, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 57.871, 64.085, 39.386, 63.646, 0.0, 15.374, 0.0, 0.0, 17.291, 73.787, 40.087, 40.139, 41.611], "varie": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 103.124, 30.04, 122.549, 342.133, 0.0, 0.0, 135.492, 67.293, 367.649, 120.902, 74.674, 85.116, 135.09, 149.07, 115.691, 37.466, 70.431, 126.038, 147.358, 0.0, 0.0, 0.0, 0.0, 0.0, 43.006, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]};
+const VOL_MIN = {"row": [121.837, 157.692, 248.855, 186.063, 10.0, 113.182, 136.302, 127.365, 87.417, 176.588, 146.942, 183.462, 111.283, 32.189, 77.298, 0.0, 50.0, 86.443, 133.97, 39.25, 0.0, 0.0, 70.0, 50.0, 55.0, 0.0, 125.0, 75.0, 92.993, 131.117, 40.0, 90.023, 0.0, 0.0, 62.067, 94.933, 119.1, 118.783, 23.0, 0.0, 0.0, 15.808, 20.065, 82.0, 81.0, 54.05, 118.867, 106.252, 0.0], "ski": [124.458, 107.898, 78.215, 239.543, 0.0, 105.768, 53.97, 109.673, 169.593, 170.382, 186.413, 162.587, 145.136, 96.853, 65.0, 88.927, 94.253, 148.213, 37.388, 45.0, 0.0, 0.0, 70.0, 70.0, 70.0, 0.0, 75.0, 80.0, 88.489, 30.0, 70.0, 54.0, 0.0, 0.0, 38.633, 34.0, 37.5, 42.5, 0.0, 0.0, 25.957, 85.0, 0.0, 97.04, 113.242, 52.0, 128.0, 72.213, 0.0], "run": [0.0, 48.683, 52.95, 64.711, 40.989, 30.032, 61.344, 165.039, 218.661, 180.351, 156.94, 163.116, 212.087, 12.49, 126.738, 110.559, 227.179, 136.586, 156.929, 222.345, 87.498, 17.722, 101.426, 135.878, 98.451, 100.916, 105.946, 237.443, 79.552, 159.321, 201.567, 174.433, 272.822, 183.277, 78.08, 107.036, 106.896, 190.17, 51.777, 162.857, 236.356, 254.748, 213.756, 251.678, 181.199, 129.711, 274.973, 315.331, 0.0], "forza": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 20.991, 0.0, 0.0, 0.0, 0.0, 0.0, 43.429, 52.573, 76.586, 0.0, 0.0, 0.0, 40.0, 20.0, 0.0, 40.0, 45.0, 45.0, 42.924, 50.0, 61.417, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 8.71, 0.0, 147.654, 146.975, 125.117, 87.868, 65.066, 49.61, 91.554, 0.0, 0.0], "hyrox": [0.0, 0.0, 0.0, 0.0, 78.588, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 65.58, 26.207, 59.887, 0.0, 45.766, 19.912, 93.141, 37.154, 110.752, 41.863, 48.881, 0.0, 0.0, 0.0, 0.0, 49.312, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 57.871, 64.085, 39.386, 63.646, 0.0, 15.374, 0.0, 0.0, 17.291, 73.787, 40.087, 40.139, 41.611, 0.0], "varie": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 103.124, 30.04, 122.549, 342.133, 0.0, 0.0, 135.492, 67.293, 367.649, 120.902, 74.674, 85.116, 135.09, 149.07, 115.691, 37.466, 70.431, 126.038, 147.358, 0.0, 0.0, 0.0, 0.0, 0.0, 43.006, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]};
 const VOLUME = VOL_ROWER.map((r, i) => +(r + VOL_SKI[i] + VOL_RUN[i]).toFixed(1));
 
 // Totals (real)
