@@ -14816,7 +14816,7 @@ const HOLIDAY = {
  "mancanti": 186993,
  "giorniRestanti": 25,
  "alGiorno": 7479.72,
- "aggiornato": "30/11 12:12",
+ "aggiornato": "30/11 12:15",
  "giorni": [
   {
    "d": "2026-11-26",
