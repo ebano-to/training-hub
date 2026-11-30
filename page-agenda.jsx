@@ -1,6 +1,6 @@
 // AGENDA — Telemetry style + week archive navigation
 function AgendaPage() {
-  const { ATHLETE, WEEK, WEEK_ARCHIVE, NEXTWEEK, BADGES, INTEGRATORI, ERG_CUP } = window.TRAINING;
+  const { ATHLETE, WEEK, WEEK_ARCHIVE, NEXTWEEK, BADGES, INTEGRATORI, ERG_CUP, HOLIDAY } = window.TRAINING;
   const allWeeks = (WEEK_ARCHIVE || []).concat([{ id: 'S' + ATHLETE.programWeek, label: 'S' + ATHLETE.programWeek + ' · CORRENTE', range: '30 NOV → 06 DIC 2026', programWeek: ATHLETE.programWeek, days: WEEK }]).concat(NEXTWEEK && NEXTWEEK.length ? [{ id: 'S' + (ATHLETE.programWeek + 1), label: 'S' + (ATHLETE.programWeek + 1) + ' · DA DEFINIRE', range: '07 → 13 DIC 2026', programWeek: ATHLETE.programWeek + 1, days: NEXTWEEK }] : []);
   const curIdx = NEXTWEEK && NEXTWEEK.length ? allWeeks.length - 2 : allWeeks.length - 1;
   const [weekIdx, setWeekIdx] = React.useState(curIdx);
@@ -411,6 +411,34 @@ function AgendaPage() {
                 </div>
                 <div style={{ fontSize: 9, color: 'var(--fg-3)', letterSpacing: '0.1em', marginTop: 12, borderTop: '1px dashed var(--line-2)', paddingTop: 8 }}>
                   FOTO DEL PM5 CON TOTALE METRI, INTERVALLI E CODICE DI VERIFICA &middot; <a href="badge.html" style={{ color: 'var(--accent)' }}>TUTTE LE TAPPE &rarr;</a>
+                </div>
+              </ModulePanel>
+            );
+          })()}
+          {/* HOLIDAY CHALLENGE Concept2: nei giorni dentro la finestra, metri fatti e metri del giorno */}
+          {(function () {
+            if (!HOLIDAY || (!isCurrentWeek && !isNextWeek)) return null;
+            var d = isoForDay(day.date);
+            if (d < HOLIDAY.d1 || d > HOLIDAY.d2) return null;
+            var g = (HOLIDAY.giorni || []).filter(function (x) { return x.d === d; })[0];
+            var pct = Math.min(100, HOLIDAY.totale / HOLIDAY.obiettivo * 100);
+            var fmt = function (n) { return Number(n).toLocaleString('it-IT'); };
+            return (
+              <ModulePanel code={'MOD.HOLIDAY · ' + fmt(HOLIDAY.totale) + ' / ' + fmt(HOLIDAY.obiettivo) + ' m'}>
+                <div style={{ fontSize: 12, fontWeight: 700, fontFamily: 'var(--sans)' }}>{HOLIDAY.nome} &middot; {HOLIDAY.win}</div>
+                <div style={{ height: 8, background: 'var(--bg-3)', border: '1px solid var(--line)', marginTop: 8 }}>
+                  <div style={{ width: pct + '%', height: '100%', background: 'var(--accent)' }} />
+                </div>
+                <div className="tabular" style={{ display: 'flex', gap: 16, flexWrap: 'wrap', marginTop: 8, fontSize: 11, color: 'var(--fg)' }}>
+                  <span>FATTI {fmt(HOLIDAY.totale)} m</span>
+                  <span>MANCANO {fmt(HOLIDAY.mancanti)} m</span>
+                  {HOLIDAY.alGiorno != null && <span>SERVONO {fmt(HOLIDAY.alGiorno)} m AL GIORNO PER {HOLIDAY.giorniRestanti} GIORNI</span>}
+                </div>
+                <div className="tabular" style={{ fontSize: 11, color: 'var(--fg-2)', marginTop: 5 }}>
+                  {g ? ('QUESTO GIORNO ' + fmt(g.tot) + ' m' + (g.row ? ' · RowErg ' + fmt(g.row) : '') + (g.ski ? ' · SkiErg ' + fmt(g.ski) : '') + (g.bike ? ' · BikeErg ' + fmt(g.bike) + ' (vale la metà)' : '')) : 'QUESTO GIORNO NESSUNA SEDUTA SUL LOGBOOK'}
+                </div>
+                <div style={{ fontSize: 9, color: 'var(--fg-3)', letterSpacing: '0.1em', marginTop: 12, borderTop: '1px dashed var(--line-2)', paddingTop: 8 }}>
+                  DAL LOGBOOK CONCEPT2 &middot; AGGIORNATO {HOLIDAY.aggiornato} &middot; <a href="badge.html" style={{ color: 'var(--accent)' }}>DETTAGLIO &rarr;</a>
                 </div>
               </ModulePanel>
             );

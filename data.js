@@ -14804,7 +14804,40 @@ const HRV = [
 ];
 // HRV_END
 
+// HOLIDAY_START - generato da scripts/holiday_challenge.py, non editare a mano
+const HOLIDAY = {
+ "nome": "HOLIDAY CHALLENGE 2026",
+ "sito": "https://log.concept2.com/challenges/holiday",
+ "d1": "2026-11-26",
+ "d2": "2026-12-24",
+ "win": "26 NOV → 24 DIC",
+ "obiettivo": 200000,
+ "totale": 13007,
+ "mancanti": 186993,
+ "giorniRestanti": 25,
+ "alGiorno": 7479.72,
+ "aggiornato": "30/11 12:12",
+ "giorni": [
+  {
+   "d": "2026-11-26",
+   "row": 13007,
+   "ski": 0,
+   "bike": 0,
+   "tot": 13007,
+   "n": 5
+  }
+ ],
+ "regole": [
+  "RowErg e SkiErg contano per intero, BikeErg per metà.",
+  "Sedute da caricare sul logbook Concept2 entro le 23:59 GMT del 4 gennaio.",
+  "Pin dei 200.000 m: nome, indirizzo completo ed ente benefico (o «Let Concept2 Choose» / «Do Not Donate») nel profilo entro il 4 gennaio.",
+  "Conteggio dal logbook via API: fa fede la pagina Challenges del logbook."
+ ]
+};
+// HOLIDAY_END
+
 window.TRAINING = {
+  HOLIDAY,
   NEXTWEEK,
   SETTIMANA_TIPO,
   PROG, RACE, RACES, BODY, BODY_TREND, PLICO, ZAP_ANCORE, VO2MAX, VO2MAX_BICI, VO2MAX_ROW, HRV, ATHLETE, STATIONS, WEEK, WEEK_ARCHIVE, PBS, VOLUME, VOL_ROWER, VOL_SKI, VOL_RUN, VOL_BIKE, VOL_SWIM, VOL_MIN, TOTALS, HISTORY, HYDRATION, BADGES, ERG_CUP, GARA_CEDAS_10K, INTEGRATORI };

@@ -1,6 +1,6 @@
 // BADGE — Garmin challenge del mese + copertura rispetto al programma
 function BadgePage() {
-  const { BADGES, ERG_CUP } = window.TRAINING;
+  const { BADGES, ERG_CUP, HOLIDAY } = window.TRAINING;
   const [filter, setFilter] = React.useState('ALL');
   const [sez, setSez] = React.useState('MENSILI');
 
@@ -320,6 +320,39 @@ function BadgePage() {
           </div>
         </ModulePanel>
       )}
+
+      {HOLIDAY && (function () {
+        var fmt = function (n) { return Number(n).toLocaleString('it-IT'); };
+        var pct = Math.min(100, HOLIDAY.totale / HOLIDAY.obiettivo * 100);
+        return (
+          <ModulePanel code={'MOD.HOLIDAY · ' + fmt(HOLIDAY.totale) + ' / ' + fmt(HOLIDAY.obiettivo) + ' m'} title={HOLIDAY.nome} sub={HOLIDAY.win + ' · obiettivo ' + fmt(HOLIDAY.obiettivo) + ' m per il pin'}>
+            <div style={{ height: 10, background: 'var(--bg-3)', border: '1px solid var(--line)' }}>
+              <div style={{ width: pct + '%', height: '100%', background: 'var(--accent)' }} />
+            </div>
+            <div className="tabular" style={{ display: 'flex', gap: 16, flexWrap: 'wrap', marginTop: 8, fontSize: 12, color: 'var(--fg)' }}>
+              <span>FATTI {fmt(HOLIDAY.totale)} m</span>
+              <span>MANCANO {fmt(HOLIDAY.mancanti)} m</span>
+              {HOLIDAY.alGiorno != null && <span>SERVONO {fmt(HOLIDAY.alGiorno)} m AL GIORNO PER {HOLIDAY.giorniRestanti} GIORNI</span>}
+            </div>
+            <div style={{ marginTop: 10, display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))', gap: 6 }}>
+              {(HOLIDAY.giorni || []).map(function (g) {
+                return (
+                  <div key={g.d} className="tabular" style={{ fontSize: 11, color: 'var(--fg-2)', border: '1px solid var(--line)', background: 'var(--bg-3)', padding: '6px 8px' }}>
+                    {g.d.slice(8, 10) + '/' + g.d.slice(5, 7)} &middot; {fmt(g.tot)} m
+                    {g.row ? ' · Row ' + fmt(g.row) : ''}{g.ski ? ' · Ski ' + fmt(g.ski) : ''}{g.bike ? ' · Bike ' + fmt(g.bike) : ''}
+                  </div>
+                );
+              })}
+            </div>
+            <div style={{ marginTop: 12, borderTop: '1px dashed var(--line-2)', paddingTop: 8 }}>
+              {HOLIDAY.regole.map(function (r, ri) {
+                return <div key={ri} style={{ fontSize: 11, color: 'var(--fg-2)', lineHeight: 1.6 }}>{r}</div>;
+              })}
+              <div style={{ fontSize: 9, color: 'var(--fg-3)', letterSpacing: '0.1em', marginTop: 6 }}>AGGIORNATO {HOLIDAY.aggiornato} &middot; <a href={HOLIDAY.sito} target="_blank" rel="noopener" style={{ color: 'var(--accent)' }}>PAGINA DELLA SFIDA &rarr;</a></div>
+            </div>
+          </ModulePanel>
+        );
+      })()}
 
       <div style={{ fontSize: 9, color: 'var(--fg-3)', letterSpacing: '0.1em', padding: '0 4px 8px' }}>
         AGGIORNATO {BADGES.updated} · FONTI: {BADGES.sources.join(' · ')}
