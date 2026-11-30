@@ -2596,7 +2596,7 @@ const WEEK_ARCHIVE = [
 
 // Current week - S49 (30 NOV - 06 DIC 2026)
 const WEEK = [
-  { day: "LUN", date: "30", title: "SKI Z2 52' + UPPER", sub: "A casa SkiErg e manubri · Holiday Challenge Concept2 in corso: 13.007 m sul logbook dal 26/11, 100.000 m entro il 24/12", load: "Z2", duration: 64, kind: "ski", done: false,
+  { day: "LUN", date: "30", title: "SKI Z2 52' + UPPER", sub: "A casa SkiErg e manubri · Holiday Challenge Concept2: obiettivo 200.000 m entro il 24/12", load: "Z2", duration: 64, kind: "ski", done: false,
     blocks: [
       {"code": "SKI", "t": "Ski · 52′ @Z2 · 4 volte 11′ colpi lunghi + 2′ colpi corti · a casa, damper 3", "d": "Mattia, blocco A · colpi lunghi 27-29 al minuto, colpi corti 42-45 al minuto · nota del coach: verdetto dell'illuminato, damper 3; i tuoi migliori sono tutti a DF 56-69 e il test non dice altro; corti sotto i 45 · riferimento 16/11: 56′ (4 volte 12′ + 2′) in 12.964 m a 2:09.6/500, 160,8 W, FC 122,59, DF 58", "dur": "52′", "table": {"h": ["Tratto", "Durata", "Colpi al minuto", "Zona"], "r": [["4 volte", "11′", "27-29 · lunghi", "Z2"], ["", "2′", "42-45 · corti", "Z2"]], "foot": "52′ · Z2 = 120-135 bpm"}},
       {"code": "PESI", "t": "Upper body · ogni 2′ · curl + french press su panca · subito dopo lo SkiErg, a casa", "d": "Mattia, blocco B · nota del coach: un'altra ripetizione per esercizio, stessi carichi", "dur": "12′", "table": {"h": ["Ogni 2′", "Esercizio", "Reps", "Peso"], "r": [["A", "Curl bicipiti", "14", "2×14 kg"], ["B", "French press su panca", "14", "10 kg"]], "foot": "6 giri"}},
