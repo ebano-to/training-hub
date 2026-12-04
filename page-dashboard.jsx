@@ -337,7 +337,7 @@ function HyroxRaces() {
               </tr>
               <tr>
                 <td style={td}>Run total</td>
-                {a.map(function (r) { return <td key={r.id} style={td} className="tabular">{r.runTot + ' '}<span style={{ color: 'var(--fg-3)', fontSize: 10 }}>{'(' + r.runTotR + '°)'}</span></td>; })}
+                {a.map(function (r) { return <td key={r.id} style={td} className="tabular">{r.runTot + ' '}<span style={{ color: 'var(--fg-3)', fontSize: 10 }}>{r.runTotR ? '(' + r.runTotR + '°)' : ''}</span></td>; })}
                 <td style={Object.assign({}, td, { color: (last.runTotS - first.runTotS) < 0 ? '#39E75F' : '#FF6B6B' })} className="tabular">{mmss(last.runTotS - first.runTotS)}</td>
               </tr>
               <tr>
@@ -375,7 +375,7 @@ function HyroxRaces() {
 
   return (
     <div>
-      <ModulePanel code={'MOD.HYROX · storico_gare · ' + RACES.length + ' gare'} title="GARE HYROX" sub={'Dieci gare dal debutto di Torino, febbraio 2024, a oggi · tempi e piazzamenti ufficiali da results.hyrox.com · i tre formati NON sono confrontabili fra loro: ogni delta è calcolato solo contro la gara precedente dello stesso formato'} accent>
+      <ModulePanel code={'MOD.HYROX · storico_gare · ' + RACES.length + ' gare'} title="GARE HYROX" sub={'Undici gare dal debutto di Torino, febbraio 2024, a oggi · tempi e piazzamenti ufficiali da results.hyrox.com · i tre formati NON sono confrontabili fra loro: ogni delta è calcolato solo contro la gara precedente dello stesso formato'} accent>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(' + RACES.length + ', 1fr)', gap: 6, alignItems: 'end', height: 200, marginBottom: 18 }}>
           {rows.map(function (x) {
             var r = x.r, f = FMT[r.fmt];
@@ -448,8 +448,8 @@ function HyroxRaces() {
       <Serie races={singoli}
         code="MOD.HYROX · singles"
         title="I SINGOLI"
-        sub={'Cinque gare in singolo: qui i tempi di stazione sono suoi al 100%, ed è il confronto che dice davvero come sta la forza. Fra parentesi il piazzamento di segmento.'}
-        read={'Da Torino 2025 a Torino 2026, in un anno esatto: 1:24:24 → 1:18:33, cinque minuti e 51 secondi.\nScomposto: corsa −2:32, stazioni −1:46, roxzone −1:25. Tre pezzi che migliorano insieme.\nMa quasi tutto il guadagno è nella PRIMA transizione. Torino→Parigi vale da sola −3:47, con il run total che passa da 42:04 a 39:47 e il Sled Push da 3:54 a 3:16. Dalle quattro gare successive la corsa non si muove più: 39:47, 40:24, 39:30, 39:32.\nIl totale stazioni: 34:33 → 33:51 → 33:46 → 31:46 → 32:47. Il minimo è Verona, e Torino 2026 ha già restituito un minuto.\nIl segmento che cresce di più sono i Sandbag Lunges: −56″ sull’arco completo (5:19 → 4:23). Il peggiore sono i Wall Balls, che dalla seconda gara in poi peggiorano ogni volta: 4:56 → 5:12 → 5:27 → 5:43.\nIl Sled Push è il caso più netto: dopo il salto iniziale (3:54 → 3:16) si blocca e non si muove più — 3:13, 3:11, 3:12 — con il 1185° posto di Parigi come piazzamento peggiore di tutta la carriera.'} />
+        sub={'Sei gare in singolo: qui i tempi di stazione sono suoi al 100%, ed è il confronto che dice davvero come sta la forza. Fra parentesi il piazzamento di segmento.'}
+        read={'Milano 04/12/2026: 1:16:20, nuovo PB in singolo (−1:24 su Verona). Run total 37:00 e roxzone 5:09 i migliori di sempre in singolo, ma stazioni 34:17: la seconda somma peggiore dei sei singoli. Contro Verona la corsa guadagna 2:30 e le stazioni ne restituiscono 2:31.\nSull’arco completo, Torino 2025 → Milano 2026: −8:04 sul totale · corsa −5:04 · roxzone −2:36 · stazioni solo −0:16.\nDa Torino 2025 a Torino 2026, in un anno esatto: 1:24:24 → 1:18:33, cinque minuti e 51 secondi.\nScomposto: corsa −2:32, stazioni −1:46, roxzone −1:25. Tre pezzi che migliorano insieme.\nMa quasi tutto il guadagno è nella PRIMA transizione. Torino→Parigi vale da sola −3:47, con il run total che passa da 42:04 a 39:47 e il Sled Push da 3:54 a 3:16. Dalle quattro gare successive la corsa resta ferma: 39:47, 40:24, 39:30, 39:32. Milano la sblocca: 37:00.\nIl totale stazioni: 34:33 → 33:51 → 33:46 → 31:46 → 32:47 → 34:17. Il minimo resta Verona.\nSandbag Lunges: da 5:19 a 4:23 fino a Torino 2026, poi 5:10 a Milano. Wall Balls: dalla seconda gara in poi peggiorano ogni volta, 4:56 → 5:12 → 5:27 → 5:43 → 5:46.\nIl Sled Push è il caso più netto: dopo il salto iniziale (3:54 → 3:16) si blocca — 3:13, 3:11, 3:12 — e a Milano torna a 3:57, con il 1185° posto di Parigi come piazzamento peggiore di tutta la carriera.'} />
     </div>
   );
 }
