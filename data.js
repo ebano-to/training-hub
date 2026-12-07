@@ -2633,25 +2633,25 @@ const WEEK_ARCHIVE = [
       {"code": "PESI", "t": "Upper body · ogni 2′ · single arm row + hollow · dopo il metcon", "d": "Mattia, blocco E · nota del coach: due chili in più sul rematore e cinque secondi in più di hollow", "dur": "12′", "table": {"h": ["Ogni 2′", "Esercizio", "Reps", "Peso"], "r": [["A", "Single arm row superslow", "12 per lato", "32 kg"], ["B", "Hollow hold", "55″", "corpo libero"]], "foot": "6 giri"}, "result": "SALTATO", "skipped": true},
     ]
   },
-  { day: "GIO", date: "03", title: "BUILDUP HYROX MILANO", sub: "Hyrox Milano, giorno di buildup", load: "-", duration: 0, kind: "altro", done: false,
+  { day: "GIO", date: "03", title: "BUILDUP HYROX MILANO", sub: "Hyrox Milano, giorno di buildup", load: "-", duration: 0, kind: "altro", done: true,
     blocks: [
-      {"code": "HYROX", "t": "Hyrox Milano · buildup", "d": "Giorno di allestimento dell'evento", "dur": "-", "result": "SALTATO", "skipped": true},
+      {"code": "HYROX", "t": "Hyrox Milano · buildup", "d": "Giorno di allestimento dell'evento", "dur": "-", "result": "buildup fatto · 32.293 passi nella giornata (28.708 m, Garmin)"},
     ]
   },
-  { day: "VEN", date: "04", title: "🏁 HYROX MILANO · ARD + GARA IN SINGOLO", sub: "Fiera Milano, Rho · Singolo Open M 45-49 contro Armando", load: "RACE", duration: 76, kind: "race", done: false,
+  { day: "VEN", date: "04", title: "🏁 HYROX MILANO · ARD + GARA IN SINGOLO", sub: "Fiera Milano, Rho · Singolo Open M 45-49 contro Armando", load: "RACE", duration: 76, kind: "race", done: true,
     blocks: [
-      {"code": "HYROX", "t": "Hyrox Milano · ARD", "d": "Ruolo di ARD all'evento", "dur": "-", "result": "SALTATO", "skipped": true},
+      {"code": "HYROX", "t": "Hyrox Milano · ARD", "d": "Ruolo di ARD all'evento", "dur": "-", "result": "ARD fatto · 38.883 passi nella giornata (38.596 m, Garmin, gara compresa nei giorni di gara)"},
       {"code": "RACE", "t": "Gara · Hyrox Milano · Singolo Open M 45-49", "d": "Contro Armando, in singolo · riferimento: PB in singolo 1:17:44 a Verona, 06/12/2025", "dur": "76′", "result": "1:16:20 · PB in singolo (−1:24 su Verona) · 366° Men del venerdì · 19° di 113 in 45-49 · run total 37:00 · roxzone 5:09 · Armando 1:13:04"},
     ]
   },
-  { day: "SAB", date: "05", title: "HYROX MILANO · ARD", sub: "Fiera Milano, Rho", load: "-", duration: 0, kind: "altro", done: false,
+  { day: "SAB", date: "05", title: "HYROX MILANO · ARD", sub: "Fiera Milano, Rho", load: "-", duration: 0, kind: "altro", done: true,
     blocks: [
-      {"code": "HYROX", "t": "Hyrox Milano · ARD", "d": "Ruolo di ARD all'evento", "dur": "-", "result": "SALTATO", "skipped": true},
+      {"code": "HYROX", "t": "Hyrox Milano · ARD", "d": "Ruolo di ARD all'evento", "dur": "-", "result": "ARD fatto · 27.304 passi nella giornata (24.247 m, Garmin)"},
     ]
   },
-  { day: "DOM", date: "06", title: "HYROX MILANO · ARD + GARA IN DOPPIO", sub: "Fiera Milano, Rho · Doubles Men con Daniele Fazio", load: "RACE", duration: 73, kind: "race", done: false,
+  { day: "DOM", date: "06", title: "HYROX MILANO · ARD + GARA IN DOPPIO", sub: "Fiera Milano, Rho · Doubles Men con Daniele Fazio", load: "RACE", duration: 73, kind: "race", done: true,
     blocks: [
-      {"code": "HYROX", "t": "Hyrox Milano · ARD", "d": "Ruolo di ARD all'evento", "dur": "-", "result": "SALTATO", "skipped": true},
+      {"code": "HYROX", "t": "Hyrox Milano · ARD", "d": "Ruolo di ARD all'evento", "dur": "-", "result": "ARD fatto · 43.697 passi nella giornata (44.134 m, Garmin, gara compresa nei giorni di gara)"},
       {"code": "RACE", "t": "Gara · Hyrox Milano · Doubles Men con Daniele Fazio", "d": "Doppio Men Open, domenica 06", "dur": "73′", "result": "1:12:47 · Doubles Men con Daniele Fazio · 726° del giorno · 71° AG 40-44 · run total 36:46 · roxzone 4:53 · FC 143,54 max 162"},
     ]
   },
