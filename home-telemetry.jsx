@@ -61,7 +61,7 @@ function HomeTelemetry() {
         padding: '8px 16px', border: '1px solid var(--line)', background: 'var(--bg-2)',
         fontSize: 11, letterSpacing: '0.1em', color: 'var(--fg-3)', marginBottom: 16, gap: 12
       }}>
-        <span>FS://TRAINING.SYS · v2.8.0 · BEAT-ARMANDO-PROTOCOL</span>
+        <span>FS://TRAINING.SYS · v2.8.0 · ROAD-TO-VERONA-PROTOCOL</span>
         <span className="r-sysbar-mid"><LiveDot /> &nbsp;UPLINK · {new Date().toLocaleTimeString('it-IT')}</span>
         <span>S{ATHLETE.programWeek} · T-{cd.days}D</span>
       </div>
@@ -82,11 +82,11 @@ function HomeTelemetry() {
             <div style={{ fontSize: 13, color: 'var(--fg-2)' }}>
               {RACE.category} · {RACE.partner} · {RACE.city}{RACE.venue ? ' (' + RACE.venue + ')' : ''}
             </div>
-            <div style={{ fontSize: 11, color: 'var(--fg-3)', marginTop: 6, letterSpacing: '0.04em' }}>
-              Target: {RACE.target} — non un tempo, un distacco
+            {RACE.target && <div style={{ fontSize: 11, color: 'var(--fg-3)', marginTop: 6, letterSpacing: '0.04em' }}>
+              Target: {RACE.target}{RACE.targetNote ? ' · ' + RACE.targetNote : ''}
               {RACE.targetTime && <span style={{ color: 'var(--accent)' }}>{'  ·  E sul cronometro: ' + RACE.targetTime}</span>}
               {RACE.targetTimeNote && <span>{' (' + RACE.targetTimeNote + ')'}</span>}
-            </div>
+            </div>}
             {RACE.mission && (
               <div style={{ marginTop: 12, paddingLeft: 12, borderLeft: '2px solid var(--accent)' }}>
                 <div style={{ fontSize: 10, color: 'var(--accent)', letterSpacing: '0.2em', marginBottom: 4 }}>▸ {RACE.missionTitle}</div>

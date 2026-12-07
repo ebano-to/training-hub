@@ -375,7 +375,7 @@ function HyroxRaces() {
 
   return (
     <div>
-      <ModulePanel code={'MOD.HYROX · storico_gare · ' + RACES.length + ' gare'} title="GARE HYROX" sub={'Undici gare dal debutto di Torino, febbraio 2024, a oggi · tempi e piazzamenti ufficiali da results.hyrox.com · i tre formati NON sono confrontabili fra loro: ogni delta è calcolato solo contro la gara precedente dello stesso formato'} accent>
+      <ModulePanel code={'MOD.HYROX · storico_gare · ' + RACES.length + ' gare'} title="GARE HYROX" sub={'Dodici gare dal debutto di Torino, febbraio 2024, a oggi · tempi e piazzamenti ufficiali da results.hyrox.com · i tre formati NON sono confrontabili fra loro: ogni delta è calcolato solo contro la gara precedente dello stesso formato'} accent>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(' + RACES.length + ', 1fr)', gap: 6, alignItems: 'end', height: 200, marginBottom: 18 }}>
           {rows.map(function (x) {
             var r = x.r, f = FMT[r.fmt];
