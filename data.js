@@ -20,9 +20,9 @@ const ATHLETE = {
   name: 'Federico Simondi',
   category: 'Doubles Men Pro',
   height: 195,
-  weight: 97.11,
-  bodyFat: 24.00,
-  bodyDate: '03 DIC 2026',
+  weight: 97.26,
+  bodyFat: 24.05,
+  bodyDate: '09 DIC 2026',
   hrmax: 177,
   programWeek: 50,
 };
@@ -243,6 +243,7 @@ const BODY = [
   { d: '2026-11-30', h: '18:56', kg: 96.9, g: 96900, bf: 23.6, mm: 37.7, h2o: 55.8 },
   { d: '2026-12-01', h: '19:09', kg: 97.6, g: 97599, bf: 23.8, mm: 37.9, h2o: 55.6 },
   { d: '2026-12-03', h: '06:52', kg: 96.7, g: 96730, bf: 24.2, mm: 37.7, h2o: 55.4 },
+  { d: '2026-12-09', h: '06:21', kg: 97.8, g: 97790, bf: 23.9, mm: 38.0, h2o: 55.5 },
 ];
 
 // PLICO = misurazioni del nutrizionista Zappitelli, PLICOMETRIA (pliche cutanee col calibro).
@@ -441,6 +442,7 @@ const BODY_TREND = {
     { d: '2026-11-30', kg7: 97.36, bf7: 24.13, n: 10, nbf: 10, dKg: -0.57, dBf: 0.11, sKg: 'discesa', sBf: 'stabile', z7: 5.74, za: '2026-10-12' },
     { d: '2026-12-01', kg7: 97.27, bf7: 24.08, n: 10, nbf: 10, dKg: -0.85, dBf: -0.12, sKg: 'discesa', sBf: 'stabile', z7: 5.73, za: '2026-10-12' },
     { d: '2026-12-03', kg7: 97.11, bf7: 24.00, n: 7, nbf: 7, dKg: -0.66, dBf: -0.20, sKg: 'discesa', sBf: 'stabile', z7: 5.71, za: '2026-10-12' },
+    { d: '2026-12-09', kg7: 97.26, bf7: 24.05, n: 2, nbf: 2, dKg: 0.11, dBf: 0.07, sKg: 'stabile', sBf: 'stabile', z7: 5.72, za: '2026-10-12' },
   ],
 };
 
@@ -14871,6 +14873,12 @@ const HRV = [
   { d: '2026-12-01', n: 82, w: 71, lo: 62, hi: 78, g: 'BALANCED', rhr: 45, r7: 45.3, s: 'fascia' },
   { d: '2026-12-02', n: 77, w: 72, lo: 62, hi: 78, g: 'BALANCED', rhr: 44, r7: 45.0, s: 'fascia' },
   { d: '2026-12-03', n: 72, w: 72, lo: 62, hi: 78, g: 'BALANCED', rhr: 43, r7: 45.0, s: 'fascia' },
+  { d: '2026-12-04', n: 67, w: 71, lo: 62, hi: 78, g: 'BALANCED', rhr: 47, r7: 45.4, s: 'fascia' },
+  { d: '2026-12-05', n: 57, w: 70, lo: 62, hi: 78, g: 'BALANCED', rhr: 49, r7: 45.9, s: 'fascia' },
+  { d: '2026-12-06', n: 60, w: 68, lo: 62, hi: 78, g: 'BALANCED', rhr: 49, r7: 46.1, s: 'fascia' },
+  { d: '2026-12-07', n: 58, w: 67, lo: 62, hi: 77, g: 'BALANCED', rhr: 50, r7: 46.7, s: 'fascia' },
+  { d: '2026-12-08', n: 79, w: 67, lo: 62, hi: 78, g: 'BALANCED', rhr: 43, r7: 46.4, s: 'fascia' },
+  { d: '2026-12-09', n: 65, w: 65, lo: 62, hi: 78, g: 'BALANCED', rhr: 47, r7: 46.9, s: 'fascia' },
 ];
 // HRV_END
 
