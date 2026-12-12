@@ -368,7 +368,7 @@ var RICETTARIO_RIPOSO = [
 ];
 
 // ─────────────────────────────────────────────────────────────────────────────
-// CALCOLATORE "PASTA COL SUGO" (13/12/2026) — in ogni pranzo e cena.
+// CALCOLATORE "PASTA COL SUGO" (13/12/2026) — solo nei pasti il cui primo e' pasta.
 // Regola di Federico: i 10g di olio restano sempre per le verdure, non si toccano.
 // Budget per condire la pasta = i 30g di grana del piano quando il pasto li prevede (118,5 kcal), altrimenti zero.
 // Tutto quello che supera il budget si paga togliendo pasta, a parita' di calorie.
@@ -703,8 +703,10 @@ function RicettarioPage() {
                     {meal.ing}
                   </div>
 
-                  {/* Calcolatore pasta col sugo: primo = primi grammi negli ingredienti, budget = grana 30g se previsto */}
+                  {/* Calcolatore pasta col sugo: SOLO quando il primo della ricetta e' pasta (richiesta di Federico, 13/12/2026).
+                      primo = primi grammi negli ingredienti, budget = grana 30g se previsto */}
                   {(function() {
+                    if (!/^Pasta/i.test(meal.ing)) return null;
                     var m = /(\d+)g/.exec(meal.ing);
                     if (!m) return null;
                     var ck = 'cond_' + (isRiposo ? 'r' : 'a') + '_' + di + '_' + mi;
