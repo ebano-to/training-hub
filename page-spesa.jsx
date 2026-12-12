@@ -41,14 +41,14 @@ var SPESA_DATA = [
     ['Pane integrale', '1.1 kg (44 fette da 25g)'],
     ['Cracker non salati in superficie', '120g (30g × 4)'],
     ['Cereali da colazione (corn flakes o avena)', '250g (50g × 5)'],
-    ['Pasta integrale', '350g (200 Mer + 150 Dom)'],
-    ['Riso integrale (Scotti 10\')', '180g (Sab)'],
+    ['Pasta integrale', '550g (200 Mer + 200 Gio cena + 150 Dom)'],
+    ['Farro decorticato', '360g (180 Sab + 180 Mar cena, si cuoce il sabato)'],
     ['Sorgo in chicchi', '350g (200 Lun + 150 Mar, si cuoce la domenica)'],
     ['Orzo perlato', '150g'],
-    ['Quinoa', '200g'],
-    ['Polenta Valsugana Integrale', '450g (2 conf.: Lun + Mer + Dom)'],
+    ['Quinoa', '350g (200 Ven + 150 Dom cena)'],
+    ['Polenta Valsugana Integrale', '330g (1 conf.: Lun + Mer)'],
     ['Polenta Valsugana Taragna', '150g'],
-    ['Pure Pfanni fiocchi SENZA LATTE (4×75g)', '2 confezioni'],
+    ['Pure Pfanni fiocchi SENZA LATTE (4×75g)', '1 confezione (solo Sab)'],
   ]},
   { code: 'DISPENSA', title: 'Dispensa (verifica scorte)', color: '#6b6b75', items: [
     ['Marmellata', '330g / sett. (30g × 11)'],
@@ -60,7 +60,7 @@ var SPESA_DATA = [
   ]},
 ];
 
-var SPESA_STORAGE_KEY = 'spesa_zapp_2026_12b';
+var SPESA_STORAGE_KEY = 'spesa_zapp_2026_12c';
 
 function SpesaPage() {
   var ATHLETE = window.TRAINING.ATHLETE;
@@ -243,9 +243,9 @@ function SpesaPage() {
         <div style={{ fontSize: 11, color: 'var(--fg-3)', lineHeight: 1.7, fontFamily: 'var(--mono)' }}>
           Pane integrale: 100g = 4 fette da 25g, serve 11 volte a settimana (colazioni + pre-allenamento).<br/>
           Legumi: 1 barattolo da 400g scolato ≈ 240g = porzione intera (80g secchi).<br/>
-          Pure Pfanni fiocchi senza latte: Mar 180g + Gio 200g + Sab 180g = 560g = 2 conf. (avanzano 40g).<br/>
+          Pure Pfanni fiocchi senza latte: solo sabato a cena, 180g. Una confezione da 300g basta (ne avanzano 120g).<br/>
           Preparazione solo acqua: 150g → 600+400ml · 180g → 720+480ml · 200g → 800+530ml (bollente + fredda).<br/>
-          Polenta Valsugana Integrale: 3 cene da 150g = 450g, cioe 2 conf. da 330g (ne avanzano 210g).
+          Polenta Valsugana Integrale: lunedi e mercoledi a cena, 300g. Una confezione da 330g basta.
         </div>
       </div>
     </TelemetryChrome>
