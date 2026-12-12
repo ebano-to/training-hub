@@ -14,7 +14,7 @@ var RICETTARIO = [
         'Domenica sera, mentre il sorgo si raffredda: schiaccia uno spicchio d\'aglio in padella antiaderente calda, butta gli spinaci, sale, 2 min.',
         'Versa i 500g di albume sugli spinaci. Curry (o curcuma + pepe nero), sale. Copri, fuoco medio 5 min — con 500g la frittata e piu spessa. Falla raffreddare e tagliala a spicchi.',
         'Nel contenitore: la porzione di sorgo del lunedi, mezzo limone spremuto, grana 30g grattugiato, EVO 10g, la frittata sopra. Chiudi e metti in frigo.',
-        'In ufficio: a temperatura ambiente, oppure 1-2 min al microonde se c\'e. Se non hai ancora il sorgo: riso integrale Scotti, stessi grammi, 10 min.',
+        'In ufficio: 1-2 min al microonde col coperchio appoggiato, non chiuso. E buono anche a temperatura ambiente. Se non hai ancora il sorgo: riso integrale Scotti, stessi grammi, 10 min.',
       ],
       tip: 'Il curry sulla frittata di albume toglie il sapore "di niente" tipico dell\'albume, e la frittata regge benissimo fino al giorno dopo.' },
     { type: 'PRE-ALLENAMENTO', name: 'Pane integrale e marmellata',
@@ -43,7 +43,7 @@ var RICETTARIO = [
         'Stessa padella: peperoni a listarelle + aglio, sale, origano. 4 min fuoco vivo (croccanti).',
         'Rimetti il tempeh, 2 cucchiai passata, capperi. 1 min.',
         'Nel contenitore: la porzione di sorgo del martedi (cotto domenica), EVO 10g, pizzaiola sopra, grana 30g a scaglie. Chiudi e metti in frigo.',
-        'In ufficio: a temperatura ambiente, oppure 1-2 min al microonde se c\'e. Finche hai in casa il farro perlato puoi usarlo al posto del sorgo: stessi grammi.',
+        'In ufficio: 2 min al microonde col coperchio appoggiato, mescola a meta. Finche hai in casa il farro perlato puoi usarlo al posto del sorgo: stessi grammi.',
       ],
       tip: 'Tempeh al posto del seitan: proteine complete e fibra. Rosolalo bene prima del sugo, cosi resta sodo anche il giorno dopo.' },
     { type: 'PRE-ALLENAMENTO', name: 'Pane integrale e marmellata',
@@ -72,7 +72,7 @@ var RICETTARIO = [
         'Padella: aglio + peperoncino 30s. Meta ceci (120g), schiacciali con forchetta. 1 mestolo acqua di cottura.',
         'Aggiungi i ceci interi rimasti.',
         'Scola pasta e spinaci (tieni un po\' d\'acqua), versa in padella. Manteca 1 min a fuoco vivo. EVO 10g, grana 30g grattugiato, pepe.',
-        'Nel contenitore con due cucchiai d\'acqua di cottura in piu: raffreddando la pasta asciuga. Chiudi e metti in frigo. In ufficio: a temperatura ambiente, oppure 1-2 min al microonde se c\'e.',
+        'Nel contenitore con due cucchiai d\'acqua di cottura in piu: raffreddando la pasta asciuga. Chiudi e metti in frigo. In ufficio: 2 min al microonde col coperchio appoggiato, mescola a meta: torna cremosa.',
       ],
       tip: 'Schiacciare meta ceci e il segreto della risottatura — il grana a fine cottura la completa.' },
     { type: 'PRE-ALLENAMENTO', name: 'Pane integrale e marmellata',
@@ -99,7 +99,7 @@ var RICETTARIO = [
       steps: [
         'Mercoledi sera: orzo in acqua bollente salata con curcuma e pepe nero, cottura da confezione. Scola lasciandolo umido.',
         'Nel contenitore con EVO 10g, pepe nero e scorza di limone grattugiata. Chiudi e metti in frigo.',
-        'In ufficio alle 13:00: a temperatura ambiente, oppure 1-2 min al microonde se c\'e.',
+        'In ufficio alle 13:00: 1-2 min al microonde col coperchio appoggiato.',
       ],
       tip: 'Pasto volutamente leggero: 13:00 in punto, poi allenamento, poi whey 40g e spuntino pomeridiano.' },
     { type: 'POST-ALLENAMENTO', name: 'Whey isolate',
@@ -222,7 +222,7 @@ var RICETTARIO_RIPOSO = [
         'Domenica sera, mentre il sorgo si raffredda: schiaccia uno spicchio d\'aglio in padella antiaderente calda, butta gli spinaci, sale, 2 min.',
         'Versa i 500g di albume sugli spinaci. Curry (o curcuma + pepe nero), sale. Copri, fuoco medio 5 min — con 500g la frittata e piu spessa. Falla raffreddare e tagliala a spicchi.',
         'Nel contenitore: la porzione di sorgo del lunedi, mezzo limone spremuto, grana 30g grattugiato, EVO 10g, la frittata sopra. Chiudi e metti in frigo.',
-        'In ufficio: a temperatura ambiente, oppure 1-2 min al microonde se c\'e. Se non hai ancora il sorgo: riso integrale Scotti, stessi grammi, 10 min.',
+        'In ufficio: 1-2 min al microonde col coperchio appoggiato, non chiuso. E buono anche a temperatura ambiente. Se non hai ancora il sorgo: riso integrale Scotti, stessi grammi, 10 min.',
       ],
       tip: 'Il curry sulla frittata di albume toglie il sapore "di niente" tipico dell\'albume, e la frittata regge benissimo fino al giorno dopo.' },
     R_SP2,
@@ -245,7 +245,7 @@ var RICETTARIO_RIPOSO = [
         'Stessa padella: peperoni a listarelle + aglio, sale, origano. 4 min fuoco vivo (croccanti).',
         'Rimetti il tempeh, 2 cucchiai passata, capperi. 1 min.',
         'Nel contenitore: la porzione di sorgo del martedi (cotto domenica), EVO 10g, pizzaiola sopra, grana 30g a scaglie. Chiudi e metti in frigo.',
-        'In ufficio: a temperatura ambiente, oppure 1-2 min al microonde se c\'e. Finche hai in casa il farro perlato puoi usarlo al posto del sorgo: stessi grammi.',
+        'In ufficio: 2 min al microonde col coperchio appoggiato, mescola a meta. Finche hai in casa il farro perlato puoi usarlo al posto del sorgo: stessi grammi.',
       ],
       tip: 'Tempeh al posto del seitan: proteine complete e fibra. Rosolalo bene prima del sugo, cosi resta sodo anche il giorno dopo.' },
     R_SP2,
@@ -268,7 +268,7 @@ var RICETTARIO_RIPOSO = [
         'Padella: aglio + peperoncino 30s. Meta ceci (120g), schiacciali con forchetta. 1 mestolo acqua di cottura.',
         'Aggiungi i ceci interi rimasti.',
         'Scola pasta e spinaci (tieni un po\' d\'acqua), versa in padella. Manteca 1 min a fuoco vivo. EVO 10g, grana 30g grattugiato, pepe.',
-        'Nel contenitore con due cucchiai d\'acqua di cottura in piu: raffreddando la pasta asciuga. Chiudi e metti in frigo. In ufficio: a temperatura ambiente, oppure 1-2 min al microonde se c\'e.',
+        'Nel contenitore con due cucchiai d\'acqua di cottura in piu: raffreddando la pasta asciuga. Chiudi e metti in frigo. In ufficio: 2 min al microonde col coperchio appoggiato, mescola a meta: torna cremosa.',
       ],
       tip: 'Con 100g di pasta i ceci sono protagonisti: e piu una zuppa asciutta che una pasta.' },
     R_SP2,
@@ -291,7 +291,7 @@ var RICETTARIO_RIPOSO = [
         'Spinaci in padella: appassisci 2 min con aglio. Togli e strizza.',
         'Stessa padella: albumi a crepe sottile, in due volte (250g l\'una). Sale, prezzemolo + erba cipollina. 3 min, gira, 1 min.',
         'Stendi le frittate, spinaci sopra, arrotola e taglia a rondelle di 3cm. Nel contenitore: orzotto con grana 30g ed EVO 10g, rondelle sopra. Chiudi e metti in frigo.',
-        'In ufficio: a temperatura ambiente, oppure 1-2 min al microonde se c\'e.',
+        'In ufficio: 1-2 min al microonde col coperchio appoggiato. Le rondelle di frittata sono buone anche fredde.',
       ],
       tip: 'A riposo il giovedi torna un pranzo completo: il solo primo delle 13:00 era legato all\'allenamento.' },
     R_SP2,
@@ -661,7 +661,7 @@ function RicettarioPage() {
         <div style={{ fontSize: 10, color: 'var(--accent)', letterSpacing: '0.18em', marginBottom: 8 }}>// PRANZI DA UFFICIO · LUNEDI-GIOVEDI</div>
         <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.7, fontFamily: 'var(--sans)' }}>
           I pranzi da lunedi a giovedi sono scritti per essere <b>preparati la sera prima</b> e portati via: lunedi si prepara domenica sera, insieme al sorgo. Olio, limone e grana si mettono gia nel contenitore.<br/>
-          Contenitore in frigo fino al mattino; in ufficio di nuovo in frigo, oppure borsa termica. Si mangiano a temperatura ambiente o scaldati 1-2 minuti al microonde.<br/>
+          Contenitore in frigo fino al mattino; in ufficio di nuovo in frigo, oppure borsa termica. In ufficio c'e il microonde: 1-2 minuti col coperchio appoggiato, non chiuso. Sono comunque buoni anche a temperatura ambiente.<br/>
           Venerdi, sabato e domenica il pranzo e a casa e si cucina al momento.
         </div>
       </div>
