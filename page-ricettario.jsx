@@ -197,9 +197,186 @@ var RICETTARIO = [
   ]},
 ];
 
+// ─────────────────────────────────────────────────────────────────────────────
+// PIANO RIPOSO (temporaneo) — stop dagli allenamenti da dicembre 2026.
+// Stima ponte ≈2450 kcal costruita sui blocchi del piano 19/10/2026: NON e' un piano di Zappitelli.
+// Per toglierlo alla ripresa: RIPOSO_ATTIVO = false (la pagina torna al solo piano di allenamento).
+var RIPOSO_ATTIVO = true;
+var RIPOSO_COL = '#58ADF7';
+var R_COL = { type: 'COLAZIONE', name: 'Pane integrale e burro di arachidi',
+  ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g', steps: [], tip: 'senza marmellata nel periodo di riposo' };
+var R_SP1 = { type: 'SPUNTINO MATTUTINO', name: 'Frutta e whey',
+  ing: 'Frutta fresca o fruttino 150g · Whey protein isolate 40g', steps: [], tip: 'senza cracker' };
+var R_SP2 = { type: 'SPUNTINO POMERIDIANO', name: 'Yogurt greco e frutta',
+  ing: 'Yogurt greco 0% 150g · Frutta fresca o fruttino 150g', steps: [], tip: 'senza cereali' };
+
+var RICETTARIO_RIPOSO = [
+  { day: 'LUNEDI', schema: 'RIPOSO · PRIMO 100g + 100g', kcal: '≈2450', color: RIPOSO_COL, meals: [
+    R_COL, R_SP1,
+    { type: 'PRANZO', name: 'Riso integrale al limone con frittata al curry e grana',
+      ing: 'Riso integrale 100g · Albume 500g · Spinaci 200g · Grana 30g · EVO 10g',
+      steps: [
+        'Metti il riso integrale in acqua bollente salata con una scorza di limone. Cuoci 10 min.',
+        'Schiaccia uno spicchio d\'aglio in padella antiaderente calda. Butta gli spinaci, sale, appassisci 2 min.',
+        'Versa i 500g di albume sugli spinaci. Curry (o curcuma + pepe nero), sale. Copri, fuoco medio 5 min — con 500g la frittata e piu spessa.',
+        'Scola il riso, spremi mezzo limone, grana 30g grattugiato, EVO 10g a crudo. Taglia la frittata a spicchi e servi sopra.',
+      ],
+      tip: 'Il curry sulla frittata di albume toglie il sapore "di niente" tipico dell\'albume.' },
+    R_SP2,
+    { type: 'CENA', name: 'Polenta con ragu di lenticchie al rosmarino',
+      ing: 'Polenta Valsugana Integrale 100g · Lenticchie precotte 240g (1 barattolo scolato) · Bietole 200g · EVO 10g',
+      steps: [
+        'Valsugana Integrale: bolli 395ml d\'acqua salata, versa 100g a pioggia mescolando. Fuoco basso, 8 min. (Se usi la Classica: 400ml.)',
+        'Padella: aglio + rosmarino 30s. Lenticchie (barattolo intero, scolato e sciacquato), 3 cucchiai passata, peperoncino. 3-4 min, schiaccia un po\' col cucchiaio.',
+        'Bietole a pezzi grossi con aglio, sale, goccia d\'aceto. 3 min.',
+        'Polenta, ragu sopra, bietole di lato, EVO 10g a crudo.',
+      ],
+      tip: 'Schiacciare meta lenticchie col cucchiaio crea una cremina che veste la polenta.' },
+  ]},
+  { day: 'MARTEDI', schema: 'RIPOSO · PRIMO 100g + 100g', kcal: '≈2450', color: RIPOSO_COL, meals: [
+    R_COL, R_SP1,
+    { type: 'PRANZO', name: 'Farro con seitan alla pizzaiola e peperoni',
+      ing: 'Farro perlato 100g · Seitan 200g · Peperoni 200g · Grana 30g · EVO 10g',
+      steps: [
+        'Farro perlato in acqua bollente salata, 10 min (resta al dente).',
+        'Seitan a straccetti. Padella ben calda: rosola 2 min per lato, croccante e dorato (200g: in due volte se la padella e piccola). Togli.',
+        'Stessa padella: peperoni a listarelle + aglio, sale, origano. 4 min fuoco vivo (croccanti).',
+        'Rimetti seitan, 2 cucchiai passata, capperi. 1 min. Scola farro, EVO 10g, pizzaiola sopra, grana 30g a scaglie.',
+      ],
+      tip: 'Padella ben calda: il seitan deve fare la crosticina, non bollire nel suo liquido.' },
+    R_SP2,
+    { type: 'CENA', name: 'Pure con caprese calda gratinata',
+      ing: 'Pure Pfanni 100g polvere · Mozzarella light 200g · Pomodori 200g · EVO 10g',
+      steps: [
+        'Pure: 400ml a ebollizione, togli dal fuoco, 270ml fredda, versa 100g Pfanni (1 busta + 25g), mescola 1 min.',
+        'Pomodori a fette spesse in padella calda, sale, origano. 2 min per lato — caramellare.',
+        'Mozzarella a fette sui pomodori caldi, copri 1 min — si ammorbidisce e fila.',
+        'Pure come base, pomodori + mozzarella sopra. EVO 10g, pepe nero, basilico.',
+      ],
+      tip: 'Griglia i pomodori finche non fanno le righe scure — l\'origano tostato sul pomodoro caramellato vale il piatto.' },
+  ]},
+  { day: 'MERCOLEDI', schema: 'RIPOSO · PRIMO 100g + 100g', kcal: '≈2450', color: RIPOSO_COL, meals: [
+    R_COL, R_SP1,
+    { type: 'PRANZO', name: 'Pasta e ceci risottata con broccoli e peperoncino',
+      ing: 'Pasta integrale 100g · Ceci precotti 240g (1 barattolo scolato) · Broccoli 200g · Grana 30g · EVO 10g',
+      steps: [
+        'Cuoci la pasta. A 4 min dalla fine, butta i broccoli a cimette nella stessa pentola.',
+        'Padella: aglio + peperoncino 30s. Meta ceci (120g), schiacciali con forchetta. 1 mestolo acqua di cottura.',
+        'Aggiungi ceci interi rimasti.',
+        'Scola pasta e broccoli (tieni acqua), versa in padella. Manteca 1 min a fuoco vivo. EVO 10g, grana 30g grattugiato, pepe, prezzemolo.',
+      ],
+      tip: 'Con 100g di pasta i ceci sono protagonisti: e piu una zuppa asciutta che una pasta.' },
+    R_SP2,
+    { type: 'CENA', name: 'Polenta con uova in camicia e fagiolini al limone',
+      ing: 'Polenta Valsugana Integrale 100g · Uova 4 medie · Fagiolini 200g · EVO 10g',
+      steps: [
+        'Valsugana Integrale: 395ml acqua salata a bollore, versa 100g, mescola 8 min. (Classica: 400ml.)',
+        'Fagiolini in padella: sale, goccia d\'acqua, copri 4 min. Scoperchia, limone, pepe. Verdi e croccanti.',
+        'Uova: padella antiaderente, rompi le 4 uova. Sale, pepe, coperchio, fuoco bassissimo 3 min. Tuorlo morbido.',
+        'Polenta, uova sopra, fagiolini di lato. EVO 10g. Rompi i tuorli sulla polenta.',
+      ],
+      tip: 'Il tuorlo morbido che cola sulla polenta calda diventa il condimento perfetto.' },
+  ]},
+  { day: 'GIOVEDI', schema: 'RIPOSO · PRIMO 100g + 100g', kcal: '≈2450', color: RIPOSO_COL, meals: [
+    R_COL, R_SP1,
+    { type: 'PRANZO', name: 'Orzotto alla curcuma con rotolo di frittata alle erbe',
+      ing: 'Orzo perlato 100g · Albume 500g · Spinaci 200g · Grana 30g · EVO 10g',
+      steps: [
+        'Orzo in acqua bollente salata con curcuma e pepe nero, 10 min. Scola lasciando umido.',
+        'Spinaci in padella: appassisci 2 min con aglio. Togli e strizza.',
+        'Stessa padella: albumi a crepe sottile, in due volte (250g l\'una). Sale, prezzemolo + erba cipollina. 3 min, gira, 1 min.',
+        'Stendi le frittate, spinaci sopra, arrotola. Taglia a rondelle 3cm. Orzotto sotto con grana 30g, rondelle sopra. EVO 10g.',
+      ],
+      tip: 'A riposo il giovedi torna un pranzo completo: il solo primo delle 13:00 era legato all\'allenamento.' },
+    R_SP2,
+    { type: 'CENA', name: 'Pure con borlotti alla salvia e finocchi crudi',
+      ing: 'Pure Pfanni 100g polvere · Borlotti precotti 240g (1 barattolo scolato) · Finocchi 200g · EVO 10g',
+      steps: [
+        'Pure: 400ml bollente, togli, 270ml fredda, 100g Pfanni (1 busta + 25g), mescola 1 min.',
+        'Padella: 4-5 foglie salvia fresca, tosta 30s. Borlotti (barattolo intero scolato), sale, pepe, 2 cucchiai passata. 3 min, schiaccia un terzo.',
+        'Finocchi affettati sottilissimi. Limone, sale, pepe rosa. Crudi e croccanti.',
+        'Pure, borlotti alla salvia sopra, finocchi di lato. EVO 10g sui finocchi.',
+      ],
+      tip: 'I finocchi crudi sottili con limone bilanciano la pesantezza del pure — contrasto caldo/freddo.' },
+  ]},
+  { day: 'VENERDI', schema: 'RIPOSO · PRIMO 100g + 100g', kcal: '≈2450', color: RIPOSO_COL, meals: [
+    R_COL, R_SP1,
+    { type: 'PRANZO', name: 'Bowl di quinoa con tempeh teriyaki e zucchine',
+      ing: 'Quinoa 100g · Tempeh 200g · Zucchine 200g · Grana 30g · EVO 10g',
+      steps: [
+        'Sciacqua la quinoa (toglie l\'amaro). Cuoci in acqua salata 12-13 min, scola, sgrana con forchetta.',
+        'Tempeh a cubetti 1.5cm. Marinatura: 1 cucchiaino soia + 1 aceto di mele + zenzero + aglio in polvere.',
+        'Padella ben calda: rosola tempeh 3 min per lato — scuro e croccante. Togli.',
+        'Stessa padella: zucchine a mezzaluna, sale, timo, fuoco vivo 3 min. Bowl: quinoa, zucchine, tempeh. EVO 10g, limone, grana 30g a scaglie sulle zucchine (o a parte).',
+      ],
+      tip: 'La marinatura express soia+aceto+zenzero trasforma il tempeh da cartone a qualcosa che vuoi rifare.' },
+    R_SP2,
+    { type: 'CENA', name: 'Polenta taragna con ricotta montata alle erbe e bietole',
+      ing: 'Polenta taragna 100g (Valsugana La Taragna oppure Molino Rossetto istantanea) · Ricotta magra 200g · Bietole 200g · EVO 10g',
+      steps: [
+        'Valsugana La Taragna: 455ml acqua salata a bollore, versa 100g, mescola 8 min. Molino Rossetto Taragna istantanea: ~400ml, 5 min.',
+        'Ricotta (200g) + sale + pepe nero + erba cipollina + scorza di limone. Mescola con forchetta — soffice e cremosa.',
+        'Bietole in padella: aglio, peperoncino, sale. 3 min fuoco vivo.',
+        'Polenta calda, cucchiaiate di ricotta montata sopra, bietole di lato. EVO 10g.',
+      ],
+      tip: 'La ricotta montata con limone ed erbe e un altro mondo rispetto alla ricotta fredda dal vasetto.' },
+  ]},
+  { day: 'SABATO', schema: 'RIPOSO · PRIMO 100g + 100g', kcal: '≈2450', color: RIPOSO_COL, meals: [
+    R_COL, R_SP1,
+    { type: 'PRANZO', name: 'Insalata tiepida di riso integrale e cannellini al basilico',
+      ing: 'Riso integrale 100g · Cannellini precotti 240g (1 barattolo scolato) · Insalata mista 200g · Grana 30g · EVO 10g',
+      steps: [
+        'Riso integrale 10 min, scola e raffreddalo sotto acqua 10s — tiepido, non caldo.',
+        'Ciotola: riso + cannellini sciacquati + limone + sale + pepe + basilico fresco + cipolla rossa tritata.',
+        'Mescola, lascia insaporire 2 min.',
+        'Insalata mista nel piatto, riso e cannellini sopra. EVO 10g, limone, grana 30g a scaglie.',
+      ],
+      tip: 'Basilico fresco, cannellini, limone e scaglie di grana — una combinazione che non ti aspetti.' },
+    R_SP2,
+    { type: 'CENA', name: 'Nido di pure con uova al tegamino e zucchine alla scapece',
+      ing: 'Pure Pfanni 100g polvere · Uova 4 medie · Zucchine 200g · EVO 10g',
+      steps: [
+        'Zucchine a rondelle sottili. Padella caldissima: griglia singolo strato, 2 min per lato. Condisci subito: aceto di vino bianco, aglio a fettine, basilico fresco, sale.',
+        'Pure: 400ml bollente, 270ml fredda, 100g Pfanni (1 busta + 25g), mescola 1 min.',
+        'Stessa padella: 4 uova, sale, pepe, paprika affumicata. Coperchio, fuoco basso, 3 min. Tuorlo morbido.',
+        'Pure a nido (avvallamento al centro), uova nel nido, zucchine alla scapece intorno. EVO 10g.',
+      ],
+      tip: 'La scapece (aceto+aglio+basilico) sulle zucchine le rende acide e profumate — spaccano col pure dolce.' },
+  ]},
+  { day: 'DOMENICA', schema: 'RIPOSO · PRIMO 100g + 100g', kcal: '≈2450', color: RIPOSO_COL, meals: [
+    R_COL, R_SP1,
+    { type: 'PRANZO', name: 'Pasta integrale con tofu croccante e peperonata veloce',
+      ing: 'Pasta integrale 100g · Tofu 200g · Peperoni+pomodori 200g · Grana 30g · EVO 10g',
+      steps: [
+        'Pasta integrale 10 min. Tofu a cubetti 2cm, asciuga bene con carta.',
+        'Padella caldissima: tofu senza niente, fuoco alto, 2 min per lato senza toccare. A fine: 1 cucchiaino soia, mescola 10s. Togli.',
+        'Stessa padella: peperoni + pomodorini a meta + aglio + origano. 4 min fuoco vivo — pomodorini scoppiano.',
+        'Scola pasta (tieni acqua), versa in peperonata, 1 min. Tofu sopra. EVO 10g, grana 30g grattugiato, basilico.',
+      ],
+      tip: 'Il tofu va asciugato e cotto a fuoco ALTO senza muoverlo. La soia a fine cottura lo glassa.' },
+    R_SP2,
+    { type: 'CENA', name: 'Polenta 5 cereali con fiocchi di latte all\'erba cipollina e lattughino',
+      ing: 'Polenta Valsugana 5 Cereali 100g · Fiocchi di latte 200g · Lattughino 200g · EVO 10g',
+      steps: [
+        'Valsugana 5 Cereali: 430ml acqua salata a bollore, versa 100g, mescola 8 min.',
+        'Fiocchi di latte (200g) + pepe nero + erba cipollina + scorza di limone + paprika affumicata. Mescola delicatamente.',
+        'Lattughino: lava, condisci con EVO 10g + limone + sale + pepe.',
+        'Polenta nel piatto, fiocchi conditi sopra, lattughino fresco di lato.',
+      ],
+      tip: 'I fiocchi di latte con paprika affumicata e limone diventano quasi un formaggio spalmabile.' },
+  ]},
+];
+
 function RicettarioPage() {
   var ATHLETE = window.TRAINING.ATHLETE;
-  var totalMeals = RICETTARIO.reduce(function(s, d) { return s + d.meals.length; }, 0);
+
+  // Piano mostrato: a RIPOSO_ATTIVO la pagina si apre sul piano riposo, con selettore per tornare a quello di allenamento
+  var _p = React.useState(RIPOSO_ATTIVO ? 'riposo' : 'allenamento');
+  var piano = _p[0];
+  var setPiano = _p[1];
+  var isRiposo = RIPOSO_ATTIVO && piano === 'riposo';
+  var GIORNI = isRiposo ? RICETTARIO_RIPOSO : RICETTARIO;
+  var totalMeals = GIORNI.reduce(function(s, d) { return s + d.meals.length; }, 0);
 
   // Giorno di oggi: RICETTARIO parte da LUNEDI (0), JS Date.getDay() parte da domenica (0)
   var todayIdx = (new Date().getDay() + 6) % 7;
@@ -236,15 +413,47 @@ function RicettarioPage() {
       {/* ── HERO ── */}
       <div style={{ border: '1px solid var(--line)', background: 'var(--bg-2)', padding: 24, marginBottom: 12 }}>
         <div style={{ fontSize: 11, color: 'var(--fg-3)', letterSpacing: '0.18em', marginBottom: 8 }}>
-          // MEAL_PLAN · PIANO ZAPPITELLI 19/10/2026 · S{ATHLETE.programWeek} · {totalMeals} PASTI E SPUNTINI
+          // MEAL_PLAN · {isRiposo ? 'PIANO RIPOSO · DAL 12/12/2026 · TEMPORANEO' : 'PIANO ZAPPITELLI 19/10/2026'} · S{ATHLETE.programWeek} · {totalMeals} PASTI E SPUNTINI
         </div>
         <div className="display r-display-hero" style={{ fontSize: 'var(--display-hero)', lineHeight: 0.9 }}>
           RICET<span style={{ color: 'var(--accent)' }}>TARIO.</span>
         </div>
         <div style={{ fontSize: 11, color: 'var(--fg-3)', letterSpacing: '0.1em', marginTop: 10 }}>
-          Giornata completa: colazione, spuntini, pre/post allenamento, pranzo e cena · 3200 Kcal · Primo 150/180/200g · Grana 30g a pranzo · 10g EVO per pasto
+          {isRiposo
+            ? 'Riposo forzato: colazione, due spuntini, pranzo e cena · ≈2450 Kcal · Primo 100g · Secondi interi · Grana 30g a pranzo · 10g EVO per pasto'
+            : 'Giornata completa: colazione, spuntini, pre/post allenamento, pranzo e cena · 3200 Kcal · Primo 150/180/200g · Grana 30g a pranzo · 10g EVO per pasto'}
         </div>
       </div>
+
+      {/* ── SELETTORE PIANO (solo finche' il piano riposo e' attivo) ── */}
+      {RIPOSO_ATTIVO && (
+        <div style={{ display: 'flex', gap: 8, marginBottom: 12 }}>
+          {[['riposo', 'PIANO RIPOSO · ≈2450 KCAL'], ['allenamento', 'PIANO ALLENAMENTO · 3200 KCAL']].map(function(o) {
+            var on = piano === o[0];
+            return (
+              <button key={o[0]} onClick={function() { setPiano(o[0]); }} style={{
+                flex: 1, padding: '10px 0', cursor: 'pointer',
+                background: on ? 'var(--accent)' : 'transparent', color: on ? '#000' : 'var(--fg-3)',
+                border: '1px solid ' + (on ? 'var(--accent)' : 'var(--line)'),
+                fontFamily: 'var(--display)', fontSize: 12, letterSpacing: '0.08em', fontWeight: 700
+              }}>{o[1]}</button>
+            );
+          })}
+        </div>
+      )}
+
+      {/* ── COS'E' IL PIANO RIPOSO ── */}
+      {isRiposo && (
+        <div style={{ border: '1px solid ' + RIPOSO_COL, background: 'var(--bg-2)', padding: 16, marginBottom: 12 }}>
+          <div style={{ fontSize: 10, color: RIPOSO_COL, letterSpacing: '0.18em', marginBottom: 8 }}>// PIANO RIPOSO · STIMA PONTE, NON UN PIANO DI ZAPPITELLI</div>
+          <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.6, fontFamily: 'var(--sans)' }}>
+            Stop dagli allenamenti dopo l'intervento del 09/12/2026. Consumo stimato da fermo 2200-2500 kcal al giorno (Garmin tarato sul bilancio del peso, giugno-dicembre 2026). Rispetto alla domenica del piano 19/10: via cereali, cracker e marmellata, primo da 150 a 100g; secondi, whey, yogurt, verdure ed EVO invariati. Stessi piatti di sempre. Proteine ≈168g; per tenerle a ≈185g, whey 30g al posto del grana.
+          </div>
+          <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.6, fontFamily: 'var(--sans)', marginTop: 8 }}>
+            Correzione col peso (media a 7 giorni, soglia 0,3 kg a settimana, prima settimana esclusa): se sale, togli il burro di arachidi (≈2270 kcal); se scende, primo a 120g (≈2590 kcal).
+          </div>
+        </div>
+      )}
 
       {/* ── DISPENSA ── */}
       <div style={{
@@ -271,7 +480,7 @@ function RicettarioPage() {
       </div>
 
       {/* ── DAYS ── */}
-      {RICETTARIO.map(function(day, di) {
+      {GIORNI.map(function(day, di) {
         var isOpen = !!expanded[di];
         var isToday = di === todayIdx;
 
@@ -390,9 +599,11 @@ function RicettarioPage() {
         padding: 14, marginBottom: 12, textAlign: 'center'
       }}>
         <div style={{ fontSize: 11, color: 'var(--warn)', letterSpacing: '0.1em', lineHeight: 1.7, fontFamily: 'var(--mono)' }}>
-          GRANA 30g A PRANZO (giovedi a cena) e nel piano, non un extra · Solo 10g EVO per pasto · Spezie, erbe, limone, aceto: liberi<br/>
+          {isRiposo ? 'GRANA 30g A PRANZO tutti i giorni · Solo 10g EVO per pasto · Spezie, erbe, limone, aceto: liberi' : 'GRANA 30g A PRANZO (giovedi a cena) e nel piano, non un extra · Solo 10g EVO per pasto · Spezie, erbe, limone, aceto: liberi'}<br/>
           Legumi: 1 barattolo da 400g scolato ≈ 240g = porzione intera (80g secchi)<br/>
-          Pure Pfanni fiocchi (senza latte), solo acqua: 150g → 600+400ml · 180g → 720+480ml · 200g → 800+530ml. Meno acqua = pure piu denso, i carbo non cambiano
+          {isRiposo
+            ? 'Dosi per 100g: Pure Pfanni 400+270ml (1 busta + 25g) · Valsugana Integrale 395ml · La Taragna 455ml · 5 Cereali 430ml · Molino Rossetto ~400ml'
+            : 'Pure Pfanni fiocchi (senza latte), solo acqua: 150g → 600+400ml · 180g → 720+480ml · 200g → 800+530ml. Meno acqua = pure piu denso, i carbo non cambiano'}
         </div>
       </div>
     </TelemetryChrome>
