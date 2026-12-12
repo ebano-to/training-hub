@@ -29,8 +29,7 @@ var SPESA_DATA = [
     ['Burro di arachidi', '240g', '420g'],
   ]},
   { code: 'PROTEINE_VEG', title: 'Proteine Vegetali', color: '#58ADF7', items: [
-    ['Seitan', '400g (2 pasti da 200g)', '400g (2 pasti da 200g)'],
-    ['Tempeh', '400g (2 pasti da 200g)', '400g (2 pasti da 200g)'],
+    ['Tempeh', '800g (4 pasti da 200g: Mar e Ven)', '800g (4 pasti da 200g: Mar e Ven)'],
     ['Tofu al naturale', '400g (2 pasti da 200g)', '400g (2 pasti da 200g)'],
     ['Edamame Orogel surgelati (busta 330g)', '400g (2 buste)', '400g (2 buste)'],
   ]},
