@@ -3,12 +3,11 @@
 var SPESA_DATA = [
   { code: 'FRUTTA_VERDURA', title: 'Frutta e Verdura', color: '#39E75F', items: [
     ['Frutta fresca / fruttini (100% frutta)', '9 porz. da 150g (~14 fruttini da 100g)'],
-    ['Spinaci surgelati', '200g (mezza busta, solo Lun)'],
-    ['Bietole', '400g (Lun + Ven)'],
+    ['Spinaci surgelati', '600g (Lun + Mer + Ven)'],
+    ['Funghi champignon a fette surgelati (solo funghi)', '200g (Lun; busta da 450g)'],
+    ['Verdure grigliate surgelate senza condimenti (Bonduelle Natura in Padella)', '200g (Mar; busta da 450g)'],
     ['Zucchine', '400g (4 medie, Ven + Sab)'],
-    ['Peperoni misti', '300g (2 medi)'],
-    ['Pomodori', '300g'],
-    ['Broccoli', '200g (1 cespo)'],
+    ['Peperoni misti', '400g (Mar + Dom)'],
     ['Fagiolini (anche surgelati)', '200g'],
     ['Finocchi', '200g (1 medio)'],
     ['Lattughino / insalata mista', '400g (2 buste, Sab + Dom)'],
@@ -60,7 +59,7 @@ var SPESA_DATA = [
   ]},
 ];
 
-var SPESA_STORAGE_KEY = 'spesa_zapp_2026_12c';
+var SPESA_STORAGE_KEY = 'spesa_zapp_2026_12d';
 
 function SpesaPage() {
   var ATHLETE = window.TRAINING.ATHLETE;
