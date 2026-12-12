@@ -61,6 +61,29 @@ var SPESA_DATA = [
 
 var SPESA_STORAGE_KEY = 'spesa_zapp_2026_12d';
 
+// Foto dei prodotti (13/12/2026), nella cartella spesa-foto/: servono a riconoscerli sullo scaffale.
+// Ogni riga: inizio del nome della voce → elenco di foto (la prima fa da miniatura).
+var SPESA_FOTO = [
+  ['Edamame Orogel', ['edamame-orogel-fronte.jpg', 'edamame-orogel-etichetta.jpg', 'edamame-bonduelle-fronte.jpg', 'edamame-bonduelle-etichetta.jpg']],
+  ['Funghi champignon', ['funghi-asiago-food-etichetta.jpg']],
+  ['Verdure grigliate', ['verdure-grigliate-bonduelle-fronte.jpg', 'verdure-grigliate-bonduelle-etichetta.jpg']],
+  ['Grana', ['grana-antichi-maestri.jpg']],
+  ['Pane integrale', ['pan-bauletto-integrale-fronte.jpg', 'pan-bauletto-integrale-etichetta.jpg']],
+  ['Pure Pfanni', ['pure-pfanni-fronte.jpg', 'pure-pfanni-etichetta.jpg']],
+  ['Polenta Valsugana Integrale', ['polenta-valsugana-integrale.jpg']],
+  ['Polenta Valsugana Taragna', ['polenta-valsugana-taragna.jpg', 'polenta-taragna-molino-rossetto.jpg']],
+  ['Salsa di soia', ['salsa-di-soia.jpg']],
+];
+var SPESA_FOTO_NOTE = {
+  'edamame-bonduelle-fronte.jpg': 'Alternativa gia cotta: Bonduelle Legumeria, 3 vaschette',
+  'edamame-bonduelle-etichetta.jpg': 'Alternativa gia cotta: Bonduelle Legumeria, 3 vaschette',
+  'polenta-taragna-molino-rossetto.jpg': 'Alternativa: Molino Rossetto taragna istantanea'
+};
+function spesaFoto(nome) {
+  for (var i = 0; i < SPESA_FOTO.length; i++) { if (nome.indexOf(SPESA_FOTO[i][0]) === 0) return SPESA_FOTO[i][1]; }
+  return null;
+}
+
 function SpesaPage() {
   var ATHLETE = window.TRAINING.ATHLETE;
 
@@ -70,6 +93,11 @@ function SpesaPage() {
   });
   var checked = _s[0];
   var setChecked = _s[1];
+
+  // Foto aperta a tutto schermo: { foto: [...], i: indice, nome: voce }
+  var _z = React.useState(null);
+  var zoom = _z[0];
+  var setZoom = _z[1];
 
   function persist(next) {
     setChecked(next);
@@ -110,7 +138,7 @@ function SpesaPage() {
           LIS<span style={{ color: 'var(--accent)' }}>TA.</span>
         </div>
         <div style={{ fontSize: 11, color: 'var(--fg-3)', letterSpacing: '0.1em', marginTop: 10 }}>
-          Clicca per spuntare · stato salvato nel browser
+          Clicca per spuntare · tocca la foto per vedere il prodotto · stato salvato nel browser
         </div>
       </div>
 
@@ -204,6 +232,22 @@ function SpesaPage() {
                     color: isChecked ? 'var(--fg-3)' : 'var(--fg-2)',
                     textDecoration: isChecked ? 'line-through' : 'none'
                   }}>{it[0]}</span>
+                  {/* Foto del prodotto: miniatura, si apre a tutto schermo senza spuntare la voce */}
+                  {(function() {
+                    var f = spesaFoto(it[0]);
+                    if (!f) return null;
+                    return (
+                      <span onClick={function(e) { e.stopPropagation(); setZoom({ foto: f, i: 0, nome: it[0] }); }}
+                        title="Vedi la foto del prodotto"
+                        style={{ position: 'relative', flexShrink: 0, width: 44, height: 44, border: '1px solid var(--line-2)', background: '#fff', overflow: 'hidden' }}>
+                        <img src={'spesa-foto/' + f[0]} alt={'Foto: ' + it[0]} loading="lazy"
+                          style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
+                        {f.length > 1 && (
+                          <span style={{ position: 'absolute', right: 0, bottom: 0, background: '#000', color: '#fff', fontSize: 9, fontFamily: 'var(--mono)', padding: '1px 3px' }}>{f.length}</span>
+                        )}
+                      </span>
+                    );
+                  })()}
                   {/* Qty */}
                   <span style={{
                     fontSize: 12, fontFamily: 'var(--mono)', color: 'var(--fg-3)',
@@ -215,6 +259,33 @@ function SpesaPage() {
           </div>
         );
       })}
+
+      {/* ── FOTO A TUTTO SCHERMO ── */}
+      {zoom && (
+        <div onClick={function() { setZoom(null); }} style={{
+          position: 'fixed', top: 0, left: 0, right: 0, bottom: 0, zIndex: 1000, background: 'rgba(0,0,0,0.92)',
+          display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', padding: 12
+        }}>
+          <div style={{ color: '#fff', fontFamily: 'var(--mono)', fontSize: 11, letterSpacing: '0.08em', marginBottom: 8, textAlign: 'center' }}>
+            {zoom.nome}{zoom.foto.length > 1 ? ' · ' + (zoom.i + 1) + '/' + zoom.foto.length : ''}
+            {SPESA_FOTO_NOTE[zoom.foto[zoom.i]] ? ' · ' + SPESA_FOTO_NOTE[zoom.foto[zoom.i]] : ''}
+          </div>
+          <img src={'spesa-foto/' + zoom.foto[zoom.i]} alt={zoom.nome}
+            style={{ maxWidth: '96vw', maxHeight: '76vh', objectFit: 'contain', background: '#fff' }} />
+          <div style={{ display: 'flex', gap: 10, marginTop: 12 }}>
+            {zoom.foto.length > 1 && (
+              <button onClick={function(e) { e.stopPropagation(); setZoom({ foto: zoom.foto, i: (zoom.i + zoom.foto.length - 1) % zoom.foto.length, nome: zoom.nome }); }}
+                style={{ padding: '10px 18px', background: 'transparent', color: '#fff', border: '1px solid #fff', fontFamily: 'var(--display)', fontSize: 13, fontWeight: 700, cursor: 'pointer' }}>‹ PRECEDENTE</button>
+            )}
+            <button onClick={function(e) { e.stopPropagation(); setZoom(null); }}
+              style={{ padding: '10px 18px', background: '#fff', color: '#000', border: '1px solid #fff', fontFamily: 'var(--display)', fontSize: 13, fontWeight: 700, cursor: 'pointer' }}>CHIUDI</button>
+            {zoom.foto.length > 1 && (
+              <button onClick={function(e) { e.stopPropagation(); setZoom({ foto: zoom.foto, i: (zoom.i + 1) % zoom.foto.length, nome: zoom.nome }); }}
+                style={{ padding: '10px 18px', background: 'transparent', color: '#fff', border: '1px solid #fff', fontFamily: 'var(--display)', fontSize: 13, fontWeight: 700, cursor: 'pointer' }}>SUCCESSIVA ›</button>
+            )}
+          </div>
+        </div>
+      )}
 
       {/* ── RESET BUTTON ── */}
       <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 12 }}>
