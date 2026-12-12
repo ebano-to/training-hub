@@ -21,7 +21,7 @@ var SPESA_DATA = [
     ['Albume liquido', '1 kg (500 Lun + 250 Mer + 250 Sab)'],
     ['Uova medie', '4 (2 Mer + 2 Sab)'],
     ['Mozzarella light', '200g'],
-    ['Ricotta magra', '200g'],
+    ['Quark magro oppure skyr bianco', '200g (Ven; al posto della ricotta)'],
     ['Fiocchi di latte', '200g'],
     ['Grana / parmigiano', '210g (30g × 7 pasti)'],
     ['Burro di arachidi', '120g (30g × 4 colazioni)'],
