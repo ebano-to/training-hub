@@ -24,7 +24,7 @@ var RICETTARIO = [
     { type: 'CENA', name: 'Farro con ragu di lenticchie al rosmarino e funghi trifolati',
       ing: 'Farro decorticato (integrale) 150g · Lenticchie precotte 240g (1 barattolo scolato) · Funghi champignon surgelati 200g · EVO 10g',
       steps: [
-        'Farro decorticato (integrale) gia cotto domenica (vedi PREPARAZIONE DEL WEEKEND in cima): toglilo dal frigo. Finche hai in casa il farro perlato: stessi grammi, cottura da confezione.',
+        'Farro decorticato (integrale) gia cotto sabato, la porzione del lunedi (vedi PREPARAZIONE DEL WEEKEND in cima): toglilo dal frigo. Finche hai in casa il farro perlato: stessi grammi, cottura da confezione.',
         'Padella: aglio + rosmarino 30s. Lenticchie (barattolo intero, scolato e sciacquato), 3 cucchiai passata, peperoncino. 3-4 min, schiaccia un po\' col cucchiaio.',
         'Aggiungi il farro al ragu con un goccio d\'acqua: 2 min a fuoco medio, si scalda e prende il sugo.',
         'Funghi champignon surgelati (200g): in un\'altra padella da congelati con uno spicchio d\'aglio e meta dell\'olio, 10 min a fuoco medio. Sale, pepe e prezzemolo a fine cottura.',
@@ -155,7 +155,7 @@ var RICETTARIO = [
     { type: 'PRANZO', name: 'Insalata tiepida di farro ed edamame al basilico',
       ing: 'Farro decorticato (integrale) 180g · Edamame Orogel surgelati 200g · Insalata mista 200g · Grana 30g · EVO 10g',
       steps: [
-        'Farro decorticato (integrale): in ammollo dal venerdi sera, poi 50 min in acqua salata (vedi PREPARAZIONE DEL WEEKEND in cima). Scola e fai intiepidire. Finche hai in casa riso Scotti o farro perlato: stessi grammi, cottura da confezione.',
+        'Farro decorticato (integrale): in ammollo dal venerdi sera, poi 50 min in acqua salata. Cuoci insieme anche la porzione di lunedi sera e mettila da parte (vedi PREPARAZIONE DEL WEEKEND in cima). Scola e fai intiepidire. Finche hai in casa riso Scotti o farro perlato: stessi grammi, cottura da confezione.',
         'Edamame Orogel surgelati (200g): in padella 5 min a fuoco medio con mezzo bicchiere d\'acqua e un pizzico di sale, coperti, girando ogni tanto. Devono restare un po\' croccanti. In alternativa 4 min al microonde nella busta chiusa. Ciotola: farro + edamame + limone + sale + pepe + basilico fresco + cipolla rossa tritata.',
         'Mescola, lascia insaporire 2 min.',
         'Insalata mista nel piatto, farro ed edamame sopra. EVO 10g, limone, grana 30g a scaglie.',
@@ -230,7 +230,7 @@ var RICETTARIO_RIPOSO = [
     { type: 'CENA', name: 'Farro con ragu di lenticchie al rosmarino e funghi trifolati',
       ing: 'Farro decorticato (integrale) 100g · Lenticchie precotte 240g (1 barattolo scolato) · Funghi champignon surgelati 200g · EVO 10g',
       steps: [
-        'Farro decorticato (integrale) gia cotto domenica (vedi PREPARAZIONE DEL WEEKEND in cima): toglilo dal frigo. Finche hai in casa il farro perlato: stessi grammi, cottura da confezione.',
+        'Farro decorticato (integrale) gia cotto sabato, la porzione del lunedi (vedi PREPARAZIONE DEL WEEKEND in cima): toglilo dal frigo. Finche hai in casa il farro perlato: stessi grammi, cottura da confezione.',
         'Padella: aglio + rosmarino 30s. Lenticchie (barattolo intero, scolato e sciacquato), 3 cucchiai passata, peperoncino. 3-4 min, schiaccia un po\' col cucchiaio.',
         'Aggiungi il farro al ragu con un goccio d\'acqua: 2 min a fuoco medio, si scalda e prende il sugo.',
         'Funghi champignon surgelati (200g): in un\'altra padella da congelati con uno spicchio d\'aglio e meta dell\'olio, 10 min a fuoco medio. Sale, pepe e prezzemolo a fine cottura.',
@@ -334,7 +334,7 @@ var RICETTARIO_RIPOSO = [
     { type: 'PRANZO', name: 'Insalata tiepida di farro ed edamame al basilico',
       ing: 'Farro decorticato (integrale) 100g · Edamame Orogel surgelati 200g · Insalata mista 200g · Grana 30g · EVO 10g',
       steps: [
-        'Farro decorticato (integrale): in ammollo dal venerdi sera, poi 50 min in acqua salata (vedi PREPARAZIONE DEL WEEKEND in cima). Scola e fai intiepidire. Finche hai in casa riso Scotti o farro perlato: stessi grammi, cottura da confezione.',
+        'Farro decorticato (integrale): in ammollo dal venerdi sera, poi 50 min in acqua salata. Cuoci insieme anche la porzione di lunedi sera e mettila da parte (vedi PREPARAZIONE DEL WEEKEND in cima). Scola e fai intiepidire. Finche hai in casa riso Scotti o farro perlato: stessi grammi, cottura da confezione.',
         'Edamame Orogel surgelati (200g): in padella 5 min a fuoco medio con mezzo bicchiere d\'acqua e un pizzico di sale, coperti, girando ogni tanto. Devono restare un po\' croccanti. In alternativa 4 min al microonde nella busta chiusa. Ciotola: farro + edamame + limone + sale + pepe + basilico fresco + cipolla rossa tritata.',
         'Mescola, lascia insaporire 2 min.',
         'Insalata mista nel piatto, farro ed edamame sopra. EVO 10g, limone, grana 30g a scaglie.',
@@ -670,15 +670,11 @@ function RicettarioPage() {
 
       {/* ── PREPARAZIONE DEL WEEKEND (13/12/2026): cereali a cottura lunga, cotti una volta sola ── */}
       <div style={{ border: '1px solid var(--line)', background: 'var(--bg-2)', padding: 16, marginBottom: 12 }}>
-        <div style={{ fontSize: 10, color: 'var(--accent)', letterSpacing: '0.18em', marginBottom: 8 }}>// PREPARAZIONE DEL WEEKEND · I DUE CEREALI A COTTURA LUNGA</div>
+        <div style={{ fontSize: 10, color: 'var(--accent)', letterSpacing: '0.18em', marginBottom: 8 }}>// PREPARAZIONE DEL WEEKEND · SABATO IL FARRO, DOMENICA IL SORGO</div>
         <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.7, fontFamily: 'var(--sans)' }}>
-          <b>Sabato · farro decorticato (integrale) per il pranzo: {isRiposo ? '100g' : '180g'} a secco.</b> In ammollo dal venerdi sera (6-8 ore), poi 50 min in acqua salata. Si mangia subito. Senza ammollo cuoce lo stesso, in 60-70 min.<br/>
-          <b>Domenica · farro decorticato (integrale) per lunedi a cena: {isRiposo ? '100g' : '150g'} a secco.</b> In ammollo dal sabato sera, 50 min. Scola, fai raffreddare, in frigo: lunedi sera si scalda nel ragu di lenticchie.<br/>
-          <b>Domenica · sorgo per lunedi e martedi a pranzo: {isRiposo ? '200g a secco (100g + 100g)' : '350g a secco (200g lunedi + 150g martedi)'}.</b> Una sola cottura. Sciacqualo, poi acqua salata abbondante a fuoco basso: integrale 40-50 min (l'ammollo di una notte e facoltativo e accorcia), decorticato 15-20 min dopo 2 ore di ammollo oppure circa 40 senza. Deve restare tenero ma consistente. Vale la confezione che compri.<br/>
-          <b>Come dividere il sorgo:</b> scola, pesa tutto il cotto e fai due contenitori: {isRiposo ? 'meta per lunedi e meta per martedi' : 'per lunedi 4 parti su 7 (il 57% del peso), per martedi le altre 3 (il 43%)'}. Cosi i grammi a secco del piano tornano senza ripesare in settimana.<br/>
-          Tutto in frigo in contenitori chiusi entro un'ora dalla cottura, niente freezer. Il sorgo va nei contenitori dei pranzi cosi com'e, freddo. Da martedi sera in poi si cucina tutto al momento.
-          <br/>
-          <b>Per semplificare · una sola cottura di farro, il sabato.</b> Metti in ammollo il venerdi sera {isRiposo ? '200g a secco (100g + 100g)' : '330g a secco (180g sabato + 150g lunedi)'} e sabato cuoci tutto insieme, 50 min. Scola, pesa il cotto e dividilo: {isRiposo ? 'meta a pranzo, meta in frigo per lunedi a cena' : '6 parti su 11 a pranzo (il 55% del peso), le altre 5 (il 45%) in frigo per lunedi a cena'}. In frigo, in contenitore chiuso, fino a lunedi sera regge senza problemi. Cosi la domenica resta solo il sorgo e salti il secondo ammollo.
+          <b>Sabato · farro decorticato (integrale), una cottura per sabato a pranzo e lunedi a cena: {isRiposo ? '200g a secco (100g + 100g)' : '330g a secco (180g sabato + 150g lunedi)'}.</b> In ammollo dal venerdi sera (6-8 ore), poi 50 min in acqua salata. Senza ammollo cuoce lo stesso, in 60-70 min. Scola, pesa il cotto e dividilo: {isRiposo ? 'meta a pranzo, meta per lunedi a cena' : '6 parti su 11 a pranzo (il 55% del peso), le altre 5 (il 45%) per lunedi a cena'}. La porzione di lunedi va in frigo in un contenitore chiuso.<br/>
+          <b>Domenica · sorgo, una cottura per lunedi e martedi a pranzo: {isRiposo ? '200g a secco (100g + 100g)' : '350g a secco (200g lunedi + 150g martedi)'}.</b> Sciacqualo, poi acqua salata abbondante a fuoco basso: integrale 40-50 min (l'ammollo di una notte e facoltativo e accorcia), decorticato 15-20 min dopo 2 ore di ammollo oppure circa 40 senza. Deve restare tenero ma consistente. Vale la confezione che compri. Scola, pesa il cotto e fai due contenitori: {isRiposo ? 'meta per lunedi e meta per martedi' : 'per lunedi 4 parti su 7 (il 57% del peso), per martedi le altre 3 (il 43%)'}.<br/>
+          Pesando il cotto e dividendolo cosi, i grammi a secco del piano tornano senza ripesare in settimana. Tutto in frigo entro un'ora dalla cottura, niente freezer. Il sorgo va nei contenitori dei pranzi cosi com'e, freddo. Da martedi sera in poi si cucina tutto al momento.
         </div>
       </div>
 
