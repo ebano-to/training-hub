@@ -367,6 +367,128 @@ var RICETTARIO_RIPOSO = [
   ]},
 ];
 
+// ─────────────────────────────────────────────────────────────────────────────
+// CALCOLATORE "PASTA COL SUGO" (13/12/2026) — in ogni pranzo e cena.
+// Regola di Federico: i 10g di olio restano sempre per le verdure, non si toccano.
+// Budget per condire la pasta = i 30g di grana del piano quando il pasto li prevede (118,5 kcal), altrimenti zero.
+// Tutto quello che supera il budget si paga togliendo pasta, a parita' di calorie.
+// kcal per grammo dalle etichette fotografate il 12/12/2026 (Mutti 56, calabrese Lidl 201, Tigullio 477 kcal/100g);
+// grana 395 e pasta integrale secca 350 kcal/100g (valori tipici: se l'etichetta e' diversa, cambiare qui).
+var SUGHI = [
+  { id: 'none', label: 'SENZA SUGO', kcal: 0, def: 0 },
+  { id: 'mutti', label: 'MUTTI POMODORO', kcal: 0.56, def: 65 },
+  { id: 'lidl', label: 'CALABRESE LIDL', kcal: 2.01, def: 30 },
+  { id: 'tig', label: 'PESTO TIGULLIO', kcal: 4.77, def: 15 },
+];
+var KCAL_GRANA = 3.95;
+var KCAL_PASTA = 3.5;
+
+function condCalcola(primo, budget, sugoId, gSugo, granaManuale) {
+  var s = SUGHI.filter(function(x) { return x.id === sugoId; })[0] || SUGHI[0];
+  var kSugo = s.kcal * gSugo;
+  var granaAuto = Math.max(0, Math.round((budget - kSugo) / KCAL_GRANA));
+  var grana = (granaManuale === null || granaManuale === undefined) ? granaAuto : granaManuale;
+  var kCond = kSugo + grana * KCAL_GRANA;
+  var extra = kCond - budget;
+  // fino a 2 kcal di sforamento (arrotondamenti al grammo) la pasta non si tocca
+  var pasta = extra > 2 ? Math.max(0, Math.round(primo - extra / KCAL_PASTA)) : primo;
+  return { sugo: s, gSugo: gSugo, grana: grana, granaAuto: granaAuto, kCond: kCond, extra: extra, pasta: pasta };
+}
+
+function CondimentoPasta(props) {
+  var _st = React.useState(function() {
+    try { var v = JSON.parse(localStorage.getItem(props.storeKey)); if (v && v.sugo) return v; } catch (e) {}
+    return { sugo: 'none', g: 0, grana: null };
+  });
+  var st = _st[0];
+  function set(next) {
+    _st[1](next);
+    try { localStorage.setItem(props.storeKey, JSON.stringify(next)); } catch (e) {}
+  }
+  function num(v) { var n = parseInt(v, 10); return isNaN(n) ? 0 : Math.max(0, Math.min(500, n)); }
+
+  var r = condCalcola(props.primo, props.budget, st.sugo, st.g, st.grana);
+  var c = props.color;
+  var auto = st.grana === null || st.grana === undefined;
+  var inp = {
+    width: 64, padding: '6px 8px', background: 'var(--bg)', color: 'var(--fg)',
+    border: '1px solid var(--line-2)', fontFamily: 'var(--mono)', fontSize: 14, textAlign: 'right'
+  };
+  var lab = { fontSize: 10, color: 'var(--fg-3)', letterSpacing: '0.14em', fontFamily: 'var(--mono)' };
+
+  return (
+    <div style={{ border: '1px solid var(--line)', background: 'var(--bg)', padding: 12, marginBottom: 12 }}>
+      <div style={{ fontSize: 10, color: c, letterSpacing: '0.16em', fontFamily: 'var(--mono)', marginBottom: 8 }}>
+        // PASTA COL SUGO · CALCOLATORE · {props.budget > 0 ? 'budget = i 30g di grana del piano' : 'qui niente grana nel piano: il condimento si paga in pasta'}
+      </div>
+
+      {/* scelta del sugo */}
+      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginBottom: 10 }}>
+        {SUGHI.map(function(s) {
+          var on = st.sugo === s.id;
+          return (
+            <button key={s.id} onClick={function() { set({ sugo: s.id, g: s.def, grana: null }); }} style={{
+              padding: '6px 10px', cursor: 'pointer', fontFamily: 'var(--display)', fontSize: 11,
+              letterSpacing: '0.08em', fontWeight: 700,
+              background: on ? c : 'transparent', color: on ? '#000' : 'var(--fg-3)',
+              border: '1px solid ' + (on ? c : 'var(--line)')
+            }}>{s.label}</button>
+          );
+        })}
+      </div>
+
+      {/* grammi di sugo e di grana */}
+      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 14, alignItems: 'center', marginBottom: 10 }}>
+        {st.sugo !== 'none' && (
+          <label style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+            <span style={lab}>SUGO g</span>
+            <input type="number" inputMode="numeric" min="0" max="500" value={String(st.g)} style={inp}
+              onChange={function(e) { set({ sugo: st.sugo, g: num(e.target.value), grana: st.grana }); }} />
+          </label>
+        )}
+        <label style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+          <span style={lab}>GRANA g</span>
+          <input type="number" inputMode="numeric" min="0" max="200" value={String(r.grana)} style={inp}
+            onChange={function(e) { set({ sugo: st.sugo, g: st.g, grana: num(e.target.value) }); }} />
+        </label>
+        <button onClick={function() { set({ sugo: st.sugo, g: st.g, grana: null }); }} style={{
+          padding: '6px 10px', cursor: 'pointer', fontFamily: 'var(--display)', fontSize: 11, letterSpacing: '0.08em', fontWeight: 700,
+          background: 'transparent', color: auto ? c : 'var(--fg-3)', border: '1px solid ' + (auto ? c : 'var(--line)')
+        }}>{auto ? 'GRANA AUTOMATICO' : 'RIMETTI GRANA AUTOMATICO'}</button>
+      </div>
+
+      {/* risultato: cosa pesare */}
+      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 18, alignItems: 'baseline', padding: '10px 12px', border: '1px solid ' + c + '66' }}>
+        <div>
+          <div style={lab}>PASTA DA PESARE</div>
+          <div className="display tabular" style={{ fontSize: 28, lineHeight: 1, color: r.pasta < props.primo ? 'var(--warn)' : 'var(--fg)' }}>{r.pasta} g</div>
+        </div>
+        {st.sugo !== 'none' && (
+          <div>
+            <div style={lab}>{r.sugo.label}</div>
+            <div className="display tabular" style={{ fontSize: 28, lineHeight: 1 }}>{r.gSugo} g</div>
+          </div>
+        )}
+        <div>
+          <div style={lab}>GRANA</div>
+          <div className="display tabular" style={{ fontSize: 28, lineHeight: 1 }}>{r.grana} g</div>
+        </div>
+        <div>
+          <div style={lab}>OLIO (VERDURE)</div>
+          <div className="display tabular" style={{ fontSize: 28, lineHeight: 1 }}>10 g</div>
+        </div>
+      </div>
+
+      <div style={{ fontSize: 11, color: 'var(--fg-3)', fontFamily: 'var(--mono)', lineHeight: 1.6, marginTop: 8 }}>
+        Primo del piano {props.primo}g · condimento {Math.round(r.kCond)} kcal su {Math.round(props.budget)} di budget
+        {r.pasta < props.primo ? ' · ' + (props.primo - r.pasta) + 'g di pasta in meno per restare alle calorie del piano' : ''}
+        {r.extra < -3 ? ' · avanzano ' + Math.round(-r.extra) + ' kcal (' + Math.round(-r.extra / KCAL_GRANA) + 'g di grana)' : ''}
+        {r.pasta < props.primo * 0.7 ? ' · ATTENZIONE: stai scambiando molta pasta con grassi' : ''}
+      </div>
+    </div>
+  );
+}
+
 function RicettarioPage() {
   var ATHLETE = window.TRAINING.ATHLETE;
 
@@ -561,6 +683,15 @@ function RicettarioPage() {
                   }}>
                     {meal.ing}
                   </div>
+
+                  {/* Calcolatore pasta col sugo: primo = primi grammi negli ingredienti, budget = grana 30g se previsto */}
+                  {(function() {
+                    var m = /(\d+)g/.exec(meal.ing);
+                    if (!m) return null;
+                    var ck = 'cond_' + (isRiposo ? 'r' : 'a') + '_' + di + '_' + mi;
+                    return <CondimentoPasta key={ck} storeKey={ck} primo={parseInt(m[1], 10)}
+                      budget={/Grana 30g/.test(meal.ing) ? 30 * KCAL_GRANA : 0} color={day.color} />;
+                  })()}
 
                   {/* Steps */}
                   <div style={{ marginBottom: 10 }}>
