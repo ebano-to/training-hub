@@ -42,13 +42,13 @@ var SPESA_DATA = [
     ['Cracker non salati in superficie', '120g (30g × 4)'],
     ['Cereali da colazione (corn flakes o avena)', '250g (50g × 5)'],
     ['Pasta integrale', '350g (200 Mer + 150 Dom)'],
-    ['Riso integrale (Scotti 10\')', '380g (200 Lun + 180 Sab)'],
-    ['Farro perlato', '150g'],
+    ['Riso integrale (Scotti 10\')', '180g (Sab)'],
+    ['Sorgo in chicchi', '200g (Lun, si cuoce la domenica)'],
+    ['Farro decorticato', '150g (Mar, si cuoce la domenica)'],
     ['Orzo perlato', '150g'],
     ['Quinoa', '200g'],
-    ['Polenta Valsugana classica/integrale', '330g (1 conf.)'],
+    ['Polenta Valsugana Integrale', '450g (2 conf.: Lun + Mer + Dom)'],
     ['Polenta Valsugana Taragna', '150g'],
-    ['Polenta Valsugana 5 Cereali', '175g (1 conf.)'],
     ['Pure Pfanni fiocchi SENZA LATTE (4×75g)', '2 confezioni'],
   ]},
   { code: 'DISPENSA', title: 'Dispensa (verifica scorte)', color: '#6b6b75', items: [
@@ -61,7 +61,7 @@ var SPESA_DATA = [
   ]},
 ];
 
-var SPESA_STORAGE_KEY = 'spesa_zapp_2026_10';
+var SPESA_STORAGE_KEY = 'spesa_zapp_2026_12';
 
 function SpesaPage() {
   var ATHLETE = window.TRAINING.ATHLETE;
@@ -246,7 +246,7 @@ function SpesaPage() {
           Legumi: 1 barattolo da 400g scolato ≈ 240g = porzione intera (80g secchi).<br/>
           Pure Pfanni fiocchi senza latte: Mar 180g + Gio 200g + Sab 180g = 560g = 2 conf. (avanzano 40g).<br/>
           Preparazione solo acqua: 150g → 600+400ml · 180g → 720+480ml · 200g → 800+530ml (bollente + fredda).<br/>
-          Polenta classica/integrale: 1 conf. da 330g basta per Lun+Mer (usi 300g).
+          Polenta Valsugana Integrale: 3 cene da 150g = 450g, cioe 2 conf. da 330g (ne avanzano 210g).
         </div>
       </div>
     </TelemetryChrome>

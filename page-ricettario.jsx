@@ -8,13 +8,13 @@ var RICETTARIO = [
       ing: 'Whey protein isolate 30g (1 porzione)', steps: [], tip: 'subito dopo l\'allenamento' },
     { type: 'SPUNTINO MATTUTINO', name: 'Cracker e frutta',
       ing: 'Cracker non salati in superficie 30g · Frutta fresca o fruttino 150g', steps: [], tip: '' },
-    { type: 'PRANZO', name: 'Riso integrale al limone con frittata al curry e grana',
-      ing: 'Riso integrale 200g · Albume 500g · Spinaci 200g · Grana 30g · EVO 10g',
+    { type: 'PRANZO', name: 'Sorgo al limone con frittata al curry e grana',
+      ing: 'Sorgo 200g · Albume 500g · Spinaci 200g · Grana 30g · EVO 10g',
       steps: [
-        'Metti il riso integrale in acqua bollente salata con una scorza di limone. Cuoci 10 min.',
+        'Sorgo gia cotto nel weekend (vedi PREPARAZIONE DEL WEEKEND in cima): scaldalo 2-3 min in padella con una scorza di limone e un goccio d\'acqua. Se non hai ancora il sorgo: riso integrale Scotti, stessi grammi, 10 min.',
         'Schiaccia uno spicchio d\'aglio in padella antiaderente calda. Butta gli spinaci, sale, appassisci 2 min.',
         'Versa i 500g di albume sugli spinaci. Curry (o curcuma + pepe nero), sale. Copri, fuoco medio 5 min — con 500g la frittata e piu spessa.',
-        'Scola il riso, spremi mezzo limone, grana 30g grattugiato, EVO 10g a crudo. Taglia la frittata a spicchi e servi sopra.',
+        'Sul sorgo caldo spremi mezzo limone, grana 30g grattugiato, EVO 10g a crudo. Taglia la frittata a spicchi e servi sopra.',
       ],
       tip: 'Il curry sulla frittata di albume toglie il sapore "di niente" tipico dell\'albume.' },
     { type: 'PRE-ALLENAMENTO', name: 'Pane integrale e marmellata',
@@ -37,12 +37,12 @@ var RICETTARIO = [
     { type: 'SPUNTINO MATTUTINO', name: 'Yogurt greco, frutta e cereali',
       ing: 'Yogurt greco 0% 150g · Frutta fresca o fruttino 150g · Cereali da colazione 50g', steps: [], tip: '' },
     { type: 'PRANZO', name: 'Farro con seitan alla pizzaiola e peperoni',
-      ing: 'Farro perlato 150g · Seitan 200g · Peperoni 200g · Grana 30g · EVO 10g',
+      ing: 'Farro decorticato 150g · Seitan 200g · Peperoni 200g · Grana 30g · EVO 10g',
       steps: [
-        'Farro perlato in acqua bollente salata, 10 min (resta al dente).',
+        'Farro decorticato gia cotto nel weekend (vedi PREPARAZIONE DEL WEEKEND in cima): scaldalo 2-3 min in padella con un goccio d\'acqua. Se stai finendo il farro perlato: stessi grammi, in acqua bollente salata secondo la confezione, senza ammollo.',
         'Seitan a straccetti. Padella ben calda: rosola 2 min per lato, croccante e dorato (200g: in due volte se la padella e piccola). Togli.',
         'Stessa padella: peperoni a listarelle + aglio, sale, origano. 4 min fuoco vivo (croccanti).',
-        'Rimetti seitan, 2 cucchiai passata, capperi. 1 min. Scola farro, EVO 10g, pizzaiola sopra, grana 30g a scaglie.',
+        'Rimetti seitan, 2 cucchiai passata, capperi. 1 min. Farro nel piatto, EVO 10g, pizzaiola sopra, grana 30g a scaglie.',
       ],
       tip: 'Padella ben calda: il seitan deve fare la crosticina, non bollire nel suo liquido.' },
     { type: 'PRE-ALLENAMENTO', name: 'Pane integrale e marmellata',
@@ -185,10 +185,10 @@ var RICETTARIO = [
       tip: 'Il tofu va asciugato e cotto a fuoco ALTO senza muoverlo. La soia a fine cottura lo glassa.' },
     { type: 'SPUNTINO POMERIDIANO', name: 'Yogurt greco, frutta e cereali',
       ing: 'Yogurt greco 0% 150g · Frutta fresca o fruttino 150g · Cereali da colazione 50g', steps: [], tip: '' },
-    { type: 'CENA', name: 'Polenta 5 cereali con fiocchi di latte all\'erba cipollina e lattughino',
-      ing: 'Polenta Valsugana 5 Cereali 150g · Fiocchi di latte 200g · Lattughino 200g · EVO 10g',
+    { type: 'CENA', name: 'Polenta integrale con fiocchi di latte all\'erba cipollina e lattughino',
+      ing: 'Polenta Valsugana Integrale 150g · Fiocchi di latte 200g · Lattughino 200g · EVO 10g',
       steps: [
-        'Valsugana 5 Cereali: 645ml acqua salata a bollore, versa 150g, mescola 8 min.',
+        'Valsugana Integrale: 590ml acqua salata a bollore, versa 150g, mescola 8 min. (Finche hai in casa la 5 Cereali: 645ml.)',
         'Fiocchi di latte (200g) + pepe nero + erba cipollina + scorza di limone + paprika affumicata. Mescola delicatamente.',
         'Lattughino: lava, condisci con EVO 10g + limone + sale + pepe.',
         'Polenta nel piatto, fiocchi conditi sopra, lattughino fresco di lato.',
@@ -213,13 +213,13 @@ var R_SP2 = { type: 'SPUNTINO POMERIDIANO', name: 'Yogurt greco e frutta',
 var RICETTARIO_RIPOSO = [
   { day: 'LUNEDI', schema: 'RIPOSO · PRIMO 100g + 100g', kcal: '≈2450', color: RIPOSO_COL, meals: [
     R_COL, R_SP1,
-    { type: 'PRANZO', name: 'Riso integrale al limone con frittata al curry e grana',
-      ing: 'Riso integrale 100g · Albume 500g · Spinaci 200g · Grana 30g · EVO 10g',
+    { type: 'PRANZO', name: 'Sorgo al limone con frittata al curry e grana',
+      ing: 'Sorgo 100g · Albume 500g · Spinaci 200g · Grana 30g · EVO 10g',
       steps: [
-        'Metti il riso integrale in acqua bollente salata con una scorza di limone. Cuoci 10 min.',
+        'Sorgo gia cotto nel weekend (vedi PREPARAZIONE DEL WEEKEND in cima): scaldalo 2-3 min in padella con una scorza di limone e un goccio d\'acqua. Se non hai ancora il sorgo: riso integrale Scotti, stessi grammi, 10 min.',
         'Schiaccia uno spicchio d\'aglio in padella antiaderente calda. Butta gli spinaci, sale, appassisci 2 min.',
         'Versa i 500g di albume sugli spinaci. Curry (o curcuma + pepe nero), sale. Copri, fuoco medio 5 min — con 500g la frittata e piu spessa.',
-        'Scola il riso, spremi mezzo limone, grana 30g grattugiato, EVO 10g a crudo. Taglia la frittata a spicchi e servi sopra.',
+        'Sul sorgo caldo spremi mezzo limone, grana 30g grattugiato, EVO 10g a crudo. Taglia la frittata a spicchi e servi sopra.',
       ],
       tip: 'Il curry sulla frittata di albume toglie il sapore "di niente" tipico dell\'albume.' },
     R_SP2,
@@ -236,12 +236,12 @@ var RICETTARIO_RIPOSO = [
   { day: 'MARTEDI', schema: 'RIPOSO · PRIMO 100g + 100g', kcal: '≈2450', color: RIPOSO_COL, meals: [
     R_COL, R_SP1,
     { type: 'PRANZO', name: 'Farro con seitan alla pizzaiola e peperoni',
-      ing: 'Farro perlato 100g · Seitan 200g · Peperoni 200g · Grana 30g · EVO 10g',
+      ing: 'Farro decorticato 100g · Seitan 200g · Peperoni 200g · Grana 30g · EVO 10g',
       steps: [
-        'Farro perlato in acqua bollente salata, 10 min (resta al dente).',
+        'Farro decorticato gia cotto nel weekend (vedi PREPARAZIONE DEL WEEKEND in cima): scaldalo 2-3 min in padella con un goccio d\'acqua. Se stai finendo il farro perlato: stessi grammi, in acqua bollente salata secondo la confezione, senza ammollo.',
         'Seitan a straccetti. Padella ben calda: rosola 2 min per lato, croccante e dorato (200g: in due volte se la padella e piccola). Togli.',
         'Stessa padella: peperoni a listarelle + aglio, sale, origano. 4 min fuoco vivo (croccanti).',
-        'Rimetti seitan, 2 cucchiai passata, capperi. 1 min. Scola farro, EVO 10g, pizzaiola sopra, grana 30g a scaglie.',
+        'Rimetti seitan, 2 cucchiai passata, capperi. 1 min. Farro nel piatto, EVO 10g, pizzaiola sopra, grana 30g a scaglie.',
       ],
       tip: 'Padella ben calda: il seitan deve fare la crosticina, non bollire nel suo liquido.' },
     R_SP2,
@@ -355,10 +355,10 @@ var RICETTARIO_RIPOSO = [
       ],
       tip: 'Il tofu va asciugato e cotto a fuoco ALTO senza muoverlo. La soia a fine cottura lo glassa.' },
     R_SP2,
-    { type: 'CENA', name: 'Polenta 5 cereali con fiocchi di latte all\'erba cipollina e lattughino',
-      ing: 'Polenta Valsugana 5 Cereali 100g · Fiocchi di latte 200g · Lattughino 200g · EVO 10g',
+    { type: 'CENA', name: 'Polenta integrale con fiocchi di latte all\'erba cipollina e lattughino',
+      ing: 'Polenta Valsugana Integrale 100g · Fiocchi di latte 200g · Lattughino 200g · EVO 10g',
       steps: [
-        'Valsugana 5 Cereali: 430ml acqua salata a bollore, versa 100g, mescola 8 min.',
+        'Valsugana Integrale: 395ml acqua salata a bollore, versa 100g, mescola 8 min. (Finche hai in casa la 5 Cereali: 430ml.)',
         'Fiocchi di latte (200g) + pepe nero + erba cipollina + scorza di limone + paprika affumicata. Mescola delicatamente.',
         'Lattughino: lava, condisci con EVO 10g + limone + sale + pepe.',
         'Polenta nel piatto, fiocchi conditi sopra, lattughino fresco di lato.',
@@ -650,6 +650,16 @@ function RicettarioPage() {
         </div>
       </div>
 
+      {/* ── PREPARAZIONE DEL WEEKEND (13/12/2026): cereali a cottura lunga, cotti una volta sola ── */}
+      <div style={{ border: '1px solid var(--line)', background: 'var(--bg-2)', padding: 16, marginBottom: 12 }}>
+        <div style={{ fontSize: 10, color: 'var(--accent)', letterSpacing: '0.18em', marginBottom: 8 }}>// PREPARAZIONE DEL WEEKEND · DOMENICA</div>
+        <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.7, fontFamily: 'var(--sans)' }}>
+          <b>Sorgo per lunedi a pranzo: {isRiposo ? '100g' : '200g'} a secco.</b> Sciacqualo, poi acqua salata abbondante a fuoco basso: integrale 40-50 min (l'ammollo di una notte e facoltativo e accorcia), decorticato 15-20 min dopo 2 ore di ammollo oppure circa 40 senza. Deve restare tenero ma consistente. Vale la confezione che compri.<br/>
+          <b>Farro decorticato per martedi a pranzo: {isRiposo ? '100g' : '150g'} a secco.</b> In ammollo dal sabato sera (6-8 ore), poi 50 min in acqua salata.<br/>
+          Pesa i grammi a secco e cuoci esattamente quella dose: cosi in settimana non devi ripesare il cotto. Scola, fai raffreddare, in frigo in contenitore chiuso entro un'ora. In settimana si scaldano in padella in 2-3 minuti mentre prepari il resto.
+        </div>
+      </div>
+
       {/* ── EXPAND/COLLAPSE ── */}
       <div style={{ display: 'flex', gap: 8, marginBottom: 12 }}>
         <button onClick={expandAll} style={{
@@ -798,7 +808,7 @@ function RicettarioPage() {
           {isRiposo ? 'GRANA 30g A PRANZO tutti i giorni · Solo 10g EVO per pasto · Spezie, erbe, limone, aceto: liberi' : 'GRANA 30g A PRANZO (giovedi a cena) e nel piano, non un extra · Solo 10g EVO per pasto · Spezie, erbe, limone, aceto: liberi'}<br/>
           Legumi: 1 barattolo da 400g scolato ≈ 240g = porzione intera (80g secchi)<br/>
           {isRiposo
-            ? 'Dosi per 100g: Pure Pfanni 400+270ml (1 busta + 25g) · Valsugana Integrale 395ml · La Taragna 455ml · 5 Cereali 430ml · Molino Rossetto ~400ml'
+            ? 'Dosi per 100g: Pure Pfanni 400+270ml (1 busta + 25g) · Valsugana Integrale 395ml · La Taragna 455ml · Molino Rossetto ~400ml'
             : 'Pure Pfanni fiocchi (senza latte), solo acqua: 150g → 600+400ml · 180g → 720+480ml · 200g → 800+530ml. Meno acqua = pure piu denso, i carbo non cambiano'}
         </div>
       </div>
