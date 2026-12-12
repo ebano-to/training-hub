@@ -3,9 +3,10 @@
 var SPESA_DATA = [
   { code: 'FRUTTA_VERDURA', title: 'Frutta e Verdura', color: '#39E75F', items: [
     ['Frutta fresca / fruttini (100% frutta)', '9 porz. da 150g (~14 fruttini da 100g)'],
-    ['Spinaci surgelati', '600g (Lun + Mer + Ven)'],
+    ['Spinaci surgelati', '400g (Lun + Mer)'],
     ['Funghi champignon a fette surgelati (solo funghi)', '200g (Lun; busta da 450g)'],
-    ['Verdure grigliate surgelate senza condimenti (Bonduelle Natura in Padella)', '200g (Mar; busta da 450g)'],
+    ['Carciofi a spicchi surgelati (Orogel TantoCuore)', '200g (Mar; busta da 300g)'],
+    ['Punte di asparagi surgelate (Carrefour Classic)', '200g (Ven; busta da 300g)'],
     ['Zucchine', '400g (4 medie, Ven + Sab)'],
     ['Peperoni misti', '400g (Mar + Dom)'],
     ['Fagiolini (anche surgelati)', '200g'],
@@ -59,14 +60,15 @@ var SPESA_DATA = [
   ]},
 ];
 
-var SPESA_STORAGE_KEY = 'spesa_zapp_2026_12d';
+var SPESA_STORAGE_KEY = 'spesa_zapp_2026_12e';
 
 // Foto dei prodotti (13/12/2026), nella cartella spesa-foto/: servono a riconoscerli sullo scaffale.
 // Ogni riga: inizio del nome della voce → elenco di foto (la prima fa da miniatura).
 var SPESA_FOTO = [
   ['Edamame Orogel', ['edamame-orogel-fronte.jpg', 'edamame-orogel-etichetta.jpg', 'edamame-bonduelle-fronte.jpg', 'edamame-bonduelle-etichetta.jpg']],
   ['Funghi champignon', ['funghi-asiago-food-etichetta.jpg']],
-  ['Verdure grigliate', ['verdure-grigliate-bonduelle-fronte.jpg', 'verdure-grigliate-bonduelle-etichetta.jpg']],
+  ['Carciofi a spicchi', ['carciofi-orogel-fronte.jpg', 'carciofi-orogel-etichetta.jpg']],
+  ['Punte di asparagi', ['asparagi-carrefour-fronte.jpg', 'asparagi-carrefour-etichetta.jpg']],
   ['Grana', ['grana-antichi-maestri.jpg']],
   ['Pane integrale', ['pan-bauletto-integrale-fronte.jpg', 'pan-bauletto-integrale-etichetta.jpg']],
   ['Pure Pfanni', ['pure-pfanni-fronte.jpg', 'pure-pfanni-etichetta.jpg']],
