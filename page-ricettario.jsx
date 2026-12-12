@@ -416,6 +416,16 @@ function CondimentoPasta(props) {
     border: '1px solid var(--line-2)', fontFamily: 'var(--mono)', fontSize: 14, textAlign: 'right'
   };
   var lab = { fontSize: 10, color: 'var(--fg-3)', letterSpacing: '0.14em', fontFamily: 'var(--mono)' };
+  // tasti − e +: passi di 5g, allineati ai multipli di 5 (da 21 il + porta a 25, il − a 20)
+  var PASSO = 5;
+  function passo(v, dir) {
+    var n = dir > 0 ? Math.floor(v / PASSO) * PASSO + PASSO : Math.ceil(v / PASSO) * PASSO - PASSO;
+    return Math.max(0, Math.min(500, n));
+  }
+  var btn = {
+    width: 40, height: 36, cursor: 'pointer', background: 'transparent', color: 'var(--fg)',
+    border: '1px solid var(--line-2)', fontFamily: 'var(--display)', fontSize: 20, fontWeight: 700, lineHeight: 1
+  };
 
   return (
     <div style={{ border: '1px solid var(--line)', background: 'var(--bg)', padding: 12, marginBottom: 12 }}>
@@ -441,17 +451,25 @@ function CondimentoPasta(props) {
       {/* grammi di sugo e di grana */}
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: 14, alignItems: 'center', marginBottom: 10 }}>
         {st.sugo !== 'none' && (
-          <label style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
             <span style={lab}>SUGO g</span>
+            <button type="button" aria-label="sugo meno 5 grammi" style={btn}
+              onClick={function(e) { e.preventDefault(); set({ sugo: st.sugo, g: passo(st.g, -1), grana: st.grana }); }}>−</button>
             <input type="number" inputMode="numeric" min="0" max="500" value={String(st.g)} style={inp}
               onChange={function(e) { set({ sugo: st.sugo, g: num(e.target.value), grana: st.grana }); }} />
-          </label>
+            <button type="button" aria-label="sugo piu 5 grammi" style={btn}
+              onClick={function(e) { e.preventDefault(); set({ sugo: st.sugo, g: passo(st.g, 1), grana: st.grana }); }}>+</button>
+          </div>
         )}
-        <label style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
           <span style={lab}>GRANA g</span>
+          <button type="button" aria-label="grana meno 5 grammi" style={btn}
+            onClick={function(e) { e.preventDefault(); set({ sugo: st.sugo, g: st.g, grana: Math.min(200, passo(r.grana, -1)) }); }}>−</button>
           <input type="number" inputMode="numeric" min="0" max="200" value={String(r.grana)} style={inp}
             onChange={function(e) { set({ sugo: st.sugo, g: st.g, grana: num(e.target.value) }); }} />
-        </label>
+          <button type="button" aria-label="grana piu 5 grammi" style={btn}
+            onClick={function(e) { e.preventDefault(); set({ sugo: st.sugo, g: st.g, grana: Math.min(200, passo(r.grana, 1)) }); }}>+</button>
+        </div>
         <button onClick={function() { set({ sugo: st.sugo, g: st.g, grana: null }); }} style={{
           padding: '6px 10px', cursor: 'pointer', fontFamily: 'var(--display)', fontSize: 11, letterSpacing: '0.08em', fontWeight: 700,
           background: 'transparent', color: auto ? c : 'var(--fg-3)', border: '1px solid ' + (auto ? c : 'var(--line)')
