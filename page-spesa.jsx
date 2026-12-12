@@ -35,7 +35,7 @@ var SPESA_DATA = [
     ['Lenticchie precotte', '1 barattolo (400g) = 240g scolate'],
     ['Ceci precotti', '1 barattolo (400g) = 240g scolati'],
     ['Fagioli borlotti precotti', '1 barattolo (400g) = 240g scolati'],
-    ['Fagioli cannellini precotti', '1 barattolo (400g) = 240g scolati'],
+    ['Edamame sgranati surgelati', '200g (Sab; al posto dei cannellini)'],
   ]},
   { code: 'PANE_CEREALI_PRIMI', title: 'Pane, Cereali e Primi', color: '#FFB84D', items: [
     ['Pane integrale', '1.1 kg (44 fette da 25g)'],
