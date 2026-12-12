@@ -508,6 +508,50 @@ function CondimentoPasta(props) {
   );
 }
 
+// Interruttore "oggi faccio pasta" (13/12/2026): in ogni pranzo e cena il cui primo NON e' pasta.
+// Acceso, mostra il calcolatore sugo e grana con i grammi di quel pasto. Vale per la giornata: il giorno dopo torna spento.
+// Se il primo della ricetta e' gia' pasta, il calcolatore e' sempre visibile e l'interruttore non c'e'.
+function oggiISO() {
+  var d = new Date();
+  return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+}
+function PastaKit(props) {
+  var k = props.storeKey + '_pasta';
+  var _o = React.useState(function() {
+    try { return localStorage.getItem(k) === oggiISO(); } catch (e) { return false; }
+  });
+  var acceso = _o[0];
+  function toggle() {
+    var n = !acceso; _o[1](n);
+    try { if (n) localStorage.setItem(k, oggiISO()); else localStorage.removeItem(k); } catch (e) {}
+  }
+  var c = props.color;
+  return (
+    <div>
+      {!props.isPasta && (
+        <button type="button" onClick={toggle} style={{
+          display: 'block', width: '100%', padding: '10px 12px', marginBottom: 12, cursor: 'pointer', textAlign: 'left',
+          fontFamily: 'var(--display)', fontSize: 12, letterSpacing: '0.08em', fontWeight: 700,
+          background: acceso ? c : 'transparent', color: acceso ? '#000' : 'var(--fg-3)',
+          border: '1px solid ' + (acceso ? c : 'var(--line)')
+        }}>
+          {acceso
+            ? '✓ OGGI FACCIO PASTA · ' + props.primo + 'g AL POSTO DI ' + props.primoNome.toUpperCase() + ' · tocca per tornare alla ricetta'
+            : 'OGGI FACCIO PASTA AL POSTO DI ' + props.primoNome.toUpperCase()}
+        </button>
+      )}
+      {(props.isPasta || acceso) && (
+        <CondimentoPasta storeKey={props.storeKey} primo={props.primo} budget={props.budget} color={c} />
+      )}
+      {(!props.isPasta && acceso) && (
+        <div style={{ fontSize: 11, color: 'var(--fg-3)', fontFamily: 'var(--mono)', lineHeight: 1.6, marginTop: -4, marginBottom: 12 }}>
+          Secondo, verdure e olio restano quelli della ricetta qui sotto: cambia solo il primo.
+        </div>
+      )}
+    </div>
+  );
+}
+
 function RicettarioPage() {
   var ATHLETE = window.TRAINING.ATHLETE;
 
@@ -703,14 +747,14 @@ function RicettarioPage() {
                     {meal.ing}
                   </div>
 
-                  {/* Calcolatore pasta col sugo: SOLO quando il primo della ricetta e' pasta (richiesta di Federico, 13/12/2026).
-                      primo = primi grammi negli ingredienti, budget = grana 30g se previsto */}
+                  {/* Kit pasta: calcolatore sempre visibile se il primo e' pasta, altrimenti dietro l'interruttore "oggi faccio pasta".
+                      primo = nome e grammi del primo ingrediente, budget = grana 30g se previsto */}
                   {(function() {
-                    if (!/^Pasta/i.test(meal.ing)) return null;
-                    var m = /(\d+)g/.exec(meal.ing);
+                    var m = /^(.*?)\s+(\d+)g/.exec(meal.ing.split(' · ')[0]);
                     if (!m) return null;
                     var ck = 'cond_' + (isRiposo ? 'r' : 'a') + '_' + di + '_' + mi;
-                    return <CondimentoPasta key={ck} storeKey={ck} primo={parseInt(m[1], 10)}
+                    return <PastaKit key={ck} storeKey={ck} isPasta={/^Pasta/i.test(meal.ing)}
+                      primoNome={m[1]} primo={parseInt(m[2], 10)}
                       budget={/Grana 30g/.test(meal.ing) ? 30 * KCAL_GRANA : 0} color={day.color} />;
                   })()}
 
