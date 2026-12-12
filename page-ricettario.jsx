@@ -11,7 +11,7 @@ var RICETTARIO = [
     { type: 'PRANZO', name: 'Sorgo al limone con frittata al curry e grana',
       ing: 'Sorgo 200g · Albume 500g · Spinaci 200g · Grana 30g · EVO 10g',
       steps: [
-        'Sorgo gia cotto nel weekend (vedi PREPARAZIONE DEL WEEKEND in cima): scaldalo 2-3 min in padella con una scorza di limone e un goccio d\'acqua. Se non hai ancora il sorgo: riso integrale Scotti, stessi grammi, 10 min.',
+        'Sorgo gia cotto domenica, la porzione del lunedi (vedi PREPARAZIONE DEL WEEKEND in cima): scaldalo 2-3 min in padella con una scorza di limone e un goccio d\'acqua. Se non hai ancora il sorgo: riso integrale Scotti, stessi grammi, 10 min.',
         'Schiaccia uno spicchio d\'aglio in padella antiaderente calda. Butta gli spinaci, sale, appassisci 2 min.',
         'Versa i 500g di albume sugli spinaci. Curry (o curcuma + pepe nero), sale. Copri, fuoco medio 5 min — con 500g la frittata e piu spessa.',
         'Sul sorgo caldo spremi mezzo limone, grana 30g grattugiato, EVO 10g a crudo. Taglia la frittata a spicchi e servi sopra.',
@@ -36,13 +36,13 @@ var RICETTARIO = [
       ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g · Marmellata 30g (1 cucchiaio)', steps: [], tip: '' },
     { type: 'SPUNTINO MATTUTINO', name: 'Yogurt greco, frutta e cereali',
       ing: 'Yogurt greco 0% 150g · Frutta fresca o fruttino 150g · Cereali da colazione 50g', steps: [], tip: '' },
-    { type: 'PRANZO', name: 'Farro con seitan alla pizzaiola e peperoni',
-      ing: 'Farro decorticato 150g · Seitan 200g · Peperoni 200g · Grana 30g · EVO 10g',
+    { type: 'PRANZO', name: 'Sorgo con seitan alla pizzaiola e peperoni',
+      ing: 'Sorgo 150g · Seitan 200g · Peperoni 200g · Grana 30g · EVO 10g',
       steps: [
-        'Farro decorticato gia cotto nel weekend (vedi PREPARAZIONE DEL WEEKEND in cima): scaldalo 2-3 min in padella con un goccio d\'acqua. Se stai finendo il farro perlato: stessi grammi, in acqua bollente salata secondo la confezione, senza ammollo.',
+        'Sorgo gia cotto domenica, la porzione del martedi (vedi PREPARAZIONE DEL WEEKEND in cima): scaldalo 2-3 min in padella con un goccio d\'acqua. Finche hai in casa il farro perlato puoi usarlo al suo posto: stessi grammi, cottura da confezione.',
         'Seitan a straccetti. Padella ben calda: rosola 2 min per lato, croccante e dorato (200g: in due volte se la padella e piccola). Togli.',
         'Stessa padella: peperoni a listarelle + aglio, sale, origano. 4 min fuoco vivo (croccanti).',
-        'Rimetti seitan, 2 cucchiai passata, capperi. 1 min. Farro nel piatto, EVO 10g, pizzaiola sopra, grana 30g a scaglie.',
+        'Rimetti seitan, 2 cucchiai passata, capperi. 1 min. Sorgo nel piatto, EVO 10g, pizzaiola sopra, grana 30g a scaglie.',
       ],
       tip: 'Padella ben calda: il seitan deve fare la crosticina, non bollire nel suo liquido.' },
     { type: 'PRE-ALLENAMENTO', name: 'Pane integrale e marmellata',
@@ -216,7 +216,7 @@ var RICETTARIO_RIPOSO = [
     { type: 'PRANZO', name: 'Sorgo al limone con frittata al curry e grana',
       ing: 'Sorgo 100g · Albume 500g · Spinaci 200g · Grana 30g · EVO 10g',
       steps: [
-        'Sorgo gia cotto nel weekend (vedi PREPARAZIONE DEL WEEKEND in cima): scaldalo 2-3 min in padella con una scorza di limone e un goccio d\'acqua. Se non hai ancora il sorgo: riso integrale Scotti, stessi grammi, 10 min.',
+        'Sorgo gia cotto domenica, la porzione del lunedi (vedi PREPARAZIONE DEL WEEKEND in cima): scaldalo 2-3 min in padella con una scorza di limone e un goccio d\'acqua. Se non hai ancora il sorgo: riso integrale Scotti, stessi grammi, 10 min.',
         'Schiaccia uno spicchio d\'aglio in padella antiaderente calda. Butta gli spinaci, sale, appassisci 2 min.',
         'Versa i 500g di albume sugli spinaci. Curry (o curcuma + pepe nero), sale. Copri, fuoco medio 5 min — con 500g la frittata e piu spessa.',
         'Sul sorgo caldo spremi mezzo limone, grana 30g grattugiato, EVO 10g a crudo. Taglia la frittata a spicchi e servi sopra.',
@@ -235,13 +235,13 @@ var RICETTARIO_RIPOSO = [
   ]},
   { day: 'MARTEDI', schema: 'RIPOSO · PRIMO 100g + 100g', kcal: '≈2450', color: RIPOSO_COL, meals: [
     R_COL, R_SP1,
-    { type: 'PRANZO', name: 'Farro con seitan alla pizzaiola e peperoni',
-      ing: 'Farro decorticato 100g · Seitan 200g · Peperoni 200g · Grana 30g · EVO 10g',
+    { type: 'PRANZO', name: 'Sorgo con seitan alla pizzaiola e peperoni',
+      ing: 'Sorgo 100g · Seitan 200g · Peperoni 200g · Grana 30g · EVO 10g',
       steps: [
-        'Farro decorticato gia cotto nel weekend (vedi PREPARAZIONE DEL WEEKEND in cima): scaldalo 2-3 min in padella con un goccio d\'acqua. Se stai finendo il farro perlato: stessi grammi, in acqua bollente salata secondo la confezione, senza ammollo.',
+        'Sorgo gia cotto domenica, la porzione del martedi (vedi PREPARAZIONE DEL WEEKEND in cima): scaldalo 2-3 min in padella con un goccio d\'acqua. Finche hai in casa il farro perlato puoi usarlo al suo posto: stessi grammi, cottura da confezione.',
         'Seitan a straccetti. Padella ben calda: rosola 2 min per lato, croccante e dorato (200g: in due volte se la padella e piccola). Togli.',
         'Stessa padella: peperoni a listarelle + aglio, sale, origano. 4 min fuoco vivo (croccanti).',
-        'Rimetti seitan, 2 cucchiai passata, capperi. 1 min. Farro nel piatto, EVO 10g, pizzaiola sopra, grana 30g a scaglie.',
+        'Rimetti seitan, 2 cucchiai passata, capperi. 1 min. Sorgo nel piatto, EVO 10g, pizzaiola sopra, grana 30g a scaglie.',
       ],
       tip: 'Padella ben calda: il seitan deve fare la crosticina, non bollire nel suo liquido.' },
     R_SP2,
@@ -654,9 +654,9 @@ function RicettarioPage() {
       <div style={{ border: '1px solid var(--line)', background: 'var(--bg-2)', padding: 16, marginBottom: 12 }}>
         <div style={{ fontSize: 10, color: 'var(--accent)', letterSpacing: '0.18em', marginBottom: 8 }}>// PREPARAZIONE DEL WEEKEND · DOMENICA</div>
         <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.7, fontFamily: 'var(--sans)' }}>
-          <b>Sorgo per lunedi a pranzo: {isRiposo ? '100g' : '200g'} a secco.</b> Sciacqualo, poi acqua salata abbondante a fuoco basso: integrale 40-50 min (l'ammollo di una notte e facoltativo e accorcia), decorticato 15-20 min dopo 2 ore di ammollo oppure circa 40 senza. Deve restare tenero ma consistente. Vale la confezione che compri.<br/>
-          <b>Farro decorticato per martedi a pranzo: {isRiposo ? '100g' : '150g'} a secco.</b> In ammollo dal sabato sera (6-8 ore), poi 50 min in acqua salata.<br/>
-          Pesa i grammi a secco e cuoci esattamente quella dose: cosi in settimana non devi ripesare il cotto. Scola, fai raffreddare, in frigo in contenitore chiuso entro un'ora. In settimana si scaldano in padella in 2-3 minuti mentre prepari il resto.
+          <b>Sorgo per lunedi e martedi a pranzo: {isRiposo ? '200g a secco (100g + 100g)' : '350g a secco (200g lunedi + 150g martedi)'}.</b> Una sola cottura. Sciacqualo, poi acqua salata abbondante a fuoco basso: integrale 40-50 min (l'ammollo di una notte e facoltativo e accorcia), decorticato 15-20 min dopo 2 ore di ammollo oppure circa 40 senza. Deve restare tenero ma consistente. Vale la confezione che compri.<br/>
+          <b>Come dividerlo:</b> scola, pesa tutto il cotto e fai due contenitori: {isRiposo ? 'meta per lunedi e meta per martedi' : 'per lunedi 4 parti su 7 (il 57% del peso), per martedi le altre 3 (il 43%)'}. Cosi i grammi a secco del piano tornano senza ripesare in settimana.<br/>
+          Fai raffreddare e metti in frigo in contenitori chiusi entro un'ora. Lunedi e martedi si scalda in padella in 2-3 minuti mentre prepari il resto.
         </div>
       </div>
 
