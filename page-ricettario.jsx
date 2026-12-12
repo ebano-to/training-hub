@@ -372,11 +372,12 @@ var RICETTARIO_RIPOSO = [
 // Regola di Federico: i 10g di olio restano sempre per le verdure, non si toccano.
 // Budget per condire la pasta = i 30g di grana del piano quando il pasto li prevede (118,5 kcal), altrimenti zero.
 // Tutto quello che supera il budget si paga togliendo pasta, a parita' di calorie.
-// kcal per grammo dalle etichette fotografate il 12/12/2026 (Mutti 56, calabrese Lidl 201, Tigullio 477 kcal/100g);
+// kcal per grammo dalle etichette fotografate il 12-13/12/2026 (Mutti 56, Barilla basilico 64, calabrese Lidl 201, Tigullio 477 kcal/100g);
 // grana 395 e pasta integrale secca 350 kcal/100g (valori tipici: se l'etichetta e' diversa, cambiare qui).
 var SUGHI = [
   { id: 'none', label: 'SENZA SUGO', kcal: 0, def: 0 },
   { id: 'mutti', label: 'MUTTI POMODORO', kcal: 0.56, def: 65 },
+  { id: 'barilla', label: 'BARILLA BASILICO', kcal: 0.64, def: 65 },
   { id: 'lidl', label: 'CALABRESE LIDL', kcal: 2.01, def: 30 },
   { id: 'tig', label: 'PESTO TIGULLIO', kcal: 4.77, def: 15 },
 ];
