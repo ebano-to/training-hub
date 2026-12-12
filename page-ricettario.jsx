@@ -22,9 +22,9 @@ var RICETTARIO = [
     { type: 'POST-ALLENAMENTO', name: 'Whey isolate',
       ing: 'Whey protein isolate 30g (1 porzione)', steps: [], tip: 'subito dopo l\'allenamento' },
     { type: 'CENA', name: 'Farro con ragu di lenticchie al rosmarino e funghi trifolati',
-      ing: 'Farro decorticato 150g · Lenticchie precotte 240g (1 barattolo scolato) · Funghi champignon surgelati 200g · EVO 10g',
+      ing: 'Farro decorticato (integrale) 150g · Lenticchie precotte 240g (1 barattolo scolato) · Funghi champignon surgelati 200g · EVO 10g',
       steps: [
-        'Farro decorticato gia cotto domenica (vedi PREPARAZIONE DEL WEEKEND in cima): toglilo dal frigo. Finche hai in casa il farro perlato: stessi grammi, cottura da confezione.',
+        'Farro decorticato (integrale) gia cotto domenica (vedi PREPARAZIONE DEL WEEKEND in cima): toglilo dal frigo. Finche hai in casa il farro perlato: stessi grammi, cottura da confezione.',
         'Padella: aglio + rosmarino 30s. Lenticchie (barattolo intero, scolato e sciacquato), 3 cucchiai passata, peperoncino. 3-4 min, schiaccia un po\' col cucchiaio.',
         'Aggiungi il farro al ragu con un goccio d\'acqua: 2 min a fuoco medio, si scalda e prende il sugo.',
         'Funghi champignon surgelati (200g): in un\'altra padella da congelati con uno spicchio d\'aglio e meta dell\'olio, 10 min a fuoco medio. Sale, pepe e prezzemolo a fine cottura.',
@@ -153,9 +153,9 @@ var RICETTARIO = [
     { type: 'POST-ALLENAMENTO', name: 'Whey isolate',
       ing: 'Whey protein isolate 40g', steps: [], tip: 'subito dopo l\'allenamento' },
     { type: 'PRANZO', name: 'Insalata tiepida di farro ed edamame al basilico',
-      ing: 'Farro decorticato 180g · Edamame Orogel surgelati 200g · Insalata mista 200g · Grana 30g · EVO 10g',
+      ing: 'Farro decorticato (integrale) 180g · Edamame Orogel surgelati 200g · Insalata mista 200g · Grana 30g · EVO 10g',
       steps: [
-        'Farro decorticato: in ammollo dal venerdi sera, poi 50 min in acqua salata (vedi PREPARAZIONE DEL WEEKEND in cima). Scola e fai intiepidire. Finche hai in casa riso Scotti o farro perlato: stessi grammi, cottura da confezione.',
+        'Farro decorticato (integrale): in ammollo dal venerdi sera, poi 50 min in acqua salata (vedi PREPARAZIONE DEL WEEKEND in cima). Scola e fai intiepidire. Finche hai in casa riso Scotti o farro perlato: stessi grammi, cottura da confezione.',
         'Edamame Orogel surgelati (200g): in padella 5 min a fuoco medio con mezzo bicchiere d\'acqua e un pizzico di sale, coperti, girando ogni tanto. Devono restare un po\' croccanti. In alternativa 4 min al microonde nella busta chiusa. Ciotola: farro + edamame + limone + sale + pepe + basilico fresco + cipolla rossa tritata.',
         'Mescola, lascia insaporire 2 min.',
         'Insalata mista nel piatto, farro ed edamame sopra. EVO 10g, limone, grana 30g a scaglie.',
@@ -228,9 +228,9 @@ var RICETTARIO_RIPOSO = [
       tip: 'Il curry sulla frittata di albume toglie il sapore "di niente" tipico dell\'albume, e la frittata regge benissimo fino al giorno dopo.' },
     R_SP2,
     { type: 'CENA', name: 'Farro con ragu di lenticchie al rosmarino e funghi trifolati',
-      ing: 'Farro decorticato 100g · Lenticchie precotte 240g (1 barattolo scolato) · Funghi champignon surgelati 200g · EVO 10g',
+      ing: 'Farro decorticato (integrale) 100g · Lenticchie precotte 240g (1 barattolo scolato) · Funghi champignon surgelati 200g · EVO 10g',
       steps: [
-        'Farro decorticato gia cotto domenica (vedi PREPARAZIONE DEL WEEKEND in cima): toglilo dal frigo. Finche hai in casa il farro perlato: stessi grammi, cottura da confezione.',
+        'Farro decorticato (integrale) gia cotto domenica (vedi PREPARAZIONE DEL WEEKEND in cima): toglilo dal frigo. Finche hai in casa il farro perlato: stessi grammi, cottura da confezione.',
         'Padella: aglio + rosmarino 30s. Lenticchie (barattolo intero, scolato e sciacquato), 3 cucchiai passata, peperoncino. 3-4 min, schiaccia un po\' col cucchiaio.',
         'Aggiungi il farro al ragu con un goccio d\'acqua: 2 min a fuoco medio, si scalda e prende il sugo.',
         'Funghi champignon surgelati (200g): in un\'altra padella da congelati con uno spicchio d\'aglio e meta dell\'olio, 10 min a fuoco medio. Sale, pepe e prezzemolo a fine cottura.',
@@ -332,9 +332,9 @@ var RICETTARIO_RIPOSO = [
   { day: 'SABATO', schema: 'RIPOSO · PRIMO 100g + 100g', kcal: '≈2450', color: RIPOSO_COL, meals: [
     R_COL, R_SP1,
     { type: 'PRANZO', name: 'Insalata tiepida di farro ed edamame al basilico',
-      ing: 'Farro decorticato 100g · Edamame Orogel surgelati 200g · Insalata mista 200g · Grana 30g · EVO 10g',
+      ing: 'Farro decorticato (integrale) 100g · Edamame Orogel surgelati 200g · Insalata mista 200g · Grana 30g · EVO 10g',
       steps: [
-        'Farro decorticato: in ammollo dal venerdi sera, poi 50 min in acqua salata (vedi PREPARAZIONE DEL WEEKEND in cima). Scola e fai intiepidire. Finche hai in casa riso Scotti o farro perlato: stessi grammi, cottura da confezione.',
+        'Farro decorticato (integrale): in ammollo dal venerdi sera, poi 50 min in acqua salata (vedi PREPARAZIONE DEL WEEKEND in cima). Scola e fai intiepidire. Finche hai in casa riso Scotti o farro perlato: stessi grammi, cottura da confezione.',
         'Edamame Orogel surgelati (200g): in padella 5 min a fuoco medio con mezzo bicchiere d\'acqua e un pizzico di sale, coperti, girando ogni tanto. Devono restare un po\' croccanti. In alternativa 4 min al microonde nella busta chiusa. Ciotola: farro + edamame + limone + sale + pepe + basilico fresco + cipolla rossa tritata.',
         'Mescola, lascia insaporire 2 min.',
         'Insalata mista nel piatto, farro ed edamame sopra. EVO 10g, limone, grana 30g a scaglie.',
@@ -672,8 +672,8 @@ function RicettarioPage() {
       <div style={{ border: '1px solid var(--line)', background: 'var(--bg-2)', padding: 16, marginBottom: 12 }}>
         <div style={{ fontSize: 10, color: 'var(--accent)', letterSpacing: '0.18em', marginBottom: 8 }}>// PREPARAZIONE DEL WEEKEND · I DUE CEREALI A COTTURA LUNGA</div>
         <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.7, fontFamily: 'var(--sans)' }}>
-          <b>Sabato · farro decorticato per il pranzo: {isRiposo ? '100g' : '180g'} a secco.</b> In ammollo dal venerdi sera (6-8 ore), poi 50 min in acqua salata. Si mangia subito. Senza ammollo cuoce lo stesso, in 60-70 min.<br/>
-          <b>Domenica · farro decorticato per lunedi a cena: {isRiposo ? '100g' : '150g'} a secco.</b> In ammollo dal sabato sera, 50 min. Scola, fai raffreddare, in frigo: lunedi sera si scalda nel ragu di lenticchie.<br/>
+          <b>Sabato · farro decorticato (integrale) per il pranzo: {isRiposo ? '100g' : '180g'} a secco.</b> In ammollo dal venerdi sera (6-8 ore), poi 50 min in acqua salata. Si mangia subito. Senza ammollo cuoce lo stesso, in 60-70 min.<br/>
+          <b>Domenica · farro decorticato (integrale) per lunedi a cena: {isRiposo ? '100g' : '150g'} a secco.</b> In ammollo dal sabato sera, 50 min. Scola, fai raffreddare, in frigo: lunedi sera si scalda nel ragu di lenticchie.<br/>
           <b>Domenica · sorgo per lunedi e martedi a pranzo: {isRiposo ? '200g a secco (100g + 100g)' : '350g a secco (200g lunedi + 150g martedi)'}.</b> Una sola cottura. Sciacqualo, poi acqua salata abbondante a fuoco basso: integrale 40-50 min (l'ammollo di una notte e facoltativo e accorcia), decorticato 15-20 min dopo 2 ore di ammollo oppure circa 40 senza. Deve restare tenero ma consistente. Vale la confezione che compri.<br/>
           <b>Come dividere il sorgo:</b> scola, pesa tutto il cotto e fai due contenitori: {isRiposo ? 'meta per lunedi e meta per martedi' : 'per lunedi 4 parti su 7 (il 57% del peso), per martedi le altre 3 (il 43%)'}. Cosi i grammi a secco del piano tornano senza ripesare in settimana.<br/>
           Tutto in frigo in contenitori chiusi entro un'ora dalla cottura, niente freezer. Il sorgo va nei contenitori dei pranzi cosi com'e, freddo. Da martedi sera in poi si cucina tutto al momento.

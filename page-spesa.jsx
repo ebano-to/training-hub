@@ -43,7 +43,7 @@ var SPESA_DATA = [
     ['Cracker non salati in superficie', '240g', null],
     ['Cereali da colazione (corn flakes o avena)', '500g', null],
     ['Pasta integrale', '1,1 kg (3 pacchi da 500g)', '600g (2 pacchi da 500g)'],
-    ['Farro decorticato', '660g', '400g'],
+    ['Farro decorticato (integrale)', '660g', '400g'],
     ['Sorgo in chicchi', '700g', '400g'],
     ['Orzo perlato', '300g', '200g'],
     ['Quinoa', '700g', '400g'],
