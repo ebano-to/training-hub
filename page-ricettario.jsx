@@ -373,7 +373,7 @@ var RICETTARIO_RIPOSO = [
 // Budget per condire la pasta = i 30g di grana del piano quando il pasto li prevede (119,4 kcal), altrimenti zero.
 // Tutto quello che supera il budget si paga togliendo pasta, a parita' di calorie.
 // kcal per grammo dalle etichette fotografate il 12-13/12/2026 (Mutti 56, Barilla basilico 64, calabrese Lidl 201, Tigullio 477 kcal/100g);
-// grana 398 kcal/100g (etichetta Antichi Maestri Lidl); pasta integrale secca 350 kcal/100g (valore tipico: se l'etichetta e' diversa, cambiare qui).
+// grana 398 kcal/100g (etichetta Antichi Maestri Lidl); pasta integrale Girolomoni 357 kcal/100g (scheda del produttore).
 var SUGHI = [
   { id: 'none', label: 'SENZA SUGO', kcal: 0, def: 0 },
   { id: 'mutti', label: 'MUTTI POMODORO', kcal: 0.56, def: 65 },
@@ -382,7 +382,7 @@ var SUGHI = [
   { id: 'tig', label: 'PESTO TIGULLIO', kcal: 4.77, def: 15 },
 ];
 var KCAL_GRANA = 3.98;   // Grana Padano DOP grattugiato Antichi Maestri (Lidl), etichetta del 13/12/2026: 398 kcal/100g
-var KCAL_PASTA = 3.5;
+var KCAL_PASTA = 3.57;   // pasta integrale di grano duro Girolomoni, dal sito del produttore (13/12/2026): 357 kcal/100g, cottura 8 min
 
 function condCalcola(primo, budget, sugoId, gSugo, granaManuale) {
   var s = SUGHI.filter(function(x) { return x.id === sugoId; })[0] || SUGHI[0];
