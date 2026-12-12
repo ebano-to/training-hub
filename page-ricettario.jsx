@@ -21,15 +21,16 @@ var RICETTARIO = [
       ing: 'Pane integrale 100g (4 fette) · Marmellata 30g (1 cucchiaio)', steps: [], tip: '60 minuti prima dell\'allenamento' },
     { type: 'POST-ALLENAMENTO', name: 'Whey isolate',
       ing: 'Whey protein isolate 30g (1 porzione)', steps: [], tip: 'subito dopo l\'allenamento' },
-    { type: 'CENA', name: 'Polenta con ragu di lenticchie al rosmarino e funghi trifolati',
-      ing: 'Polenta Valsugana Integrale 150g · Lenticchie precotte 240g (1 barattolo scolato) · Funghi champignon surgelati 200g · EVO 10g',
+    { type: 'CENA', name: 'Farro con ragu di lenticchie al rosmarino e funghi trifolati',
+      ing: 'Farro decorticato 150g · Lenticchie precotte 240g (1 barattolo scolato) · Funghi champignon surgelati 200g · EVO 10g',
       steps: [
-        'Valsugana Integrale: bolli 590ml d\'acqua salata, versa 150g a pioggia mescolando. Fuoco basso, 8 min. (Se usi la Classica: 600ml.)',
+        'Farro decorticato gia cotto domenica (vedi PREPARAZIONE DEL WEEKEND in cima): toglilo dal frigo. Finche hai in casa il farro perlato: stessi grammi, cottura da confezione.',
         'Padella: aglio + rosmarino 30s. Lenticchie (barattolo intero, scolato e sciacquato), 3 cucchiai passata, peperoncino. 3-4 min, schiaccia un po\' col cucchiaio.',
-        'Funghi champignon surgelati (200g): in padella da congelati con uno spicchio d\'aglio e meta dell\'olio, 10 min a fuoco medio. Sale, pepe e prezzemolo a fine cottura.',
-        'Polenta, ragu sopra, funghi di lato, il resto dell\'olio a crudo (10g in tutto).',
+        'Aggiungi il farro al ragu con un goccio d\'acqua: 2 min a fuoco medio, si scalda e prende il sugo.',
+        'Funghi champignon surgelati (200g): in un\'altra padella da congelati con uno spicchio d\'aglio e meta dell\'olio, 10 min a fuoco medio. Sale, pepe e prezzemolo a fine cottura.',
+        'Farro e lenticchie nel piatto, funghi di lato, il resto dell\'olio a crudo (10g in tutto).',
       ],
-      tip: 'Schiacciare meta lenticchie col cucchiaio crea una cremina che veste la polenta.' },
+      tip: 'Farro e lenticchie e una zuppa asciutta classica. Schiacciare meta lenticchie col cucchiaio fa la cremina che lega i chicchi.' },
   ]},
   { day: 'MARTEDI', schema: 'PRANZO 150g · CENA 180g', kcal: 3200, color: '#FFB84D', meals: [
     { type: 'COLAZIONE', name: 'Pane integrale, burro di arachidi e marmellata',
@@ -48,15 +49,15 @@ var RICETTARIO = [
       tip: 'Tempeh al posto del seitan: proteine complete e fibra. Rosolalo bene prima del sugo, cosi resta sodo anche il giorno dopo.' },
     { type: 'PRE-ALLENAMENTO', name: 'Pane integrale e marmellata',
       ing: 'Pane integrale 100g (4 fette) · Marmellata 30g (1 cucchiaio)', steps: [], tip: '60 minuti prima dell\'allenamento' },
-    { type: 'CENA', name: 'Farro tiepido con mozzarella e carciofi',
-      ing: 'Farro decorticato 180g · Mozzarella light 200g · Carciofi a spicchi surgelati 200g · EVO 10g',
+    { type: 'CENA', name: 'Polenta con mozzarella filante e carciofi',
+      ing: 'Polenta Valsugana Integrale 180g · Mozzarella light 200g · Carciofi a spicchi surgelati 200g · EVO 10g',
       steps: [
-        'Farro decorticato gia cotto sabato (vedi PREPARAZIONE DEL WEEKEND in cima): scaldalo 2-3 min in padella con un goccio d\'acqua. Finche hai in casa il farro perlato: stessi grammi, cottura da confezione.',
         'Carciofi a spicchi surgelati Orogel TantoCuore (200g): in padella da congelati con meta dell\'olio, due cucchiai d\'acqua, uno spicchio d\'aglio e un pizzico di sale. Coperti, 8 min girando spesso. Prezzemolo a fine cottura.',
+        'Intanto la polenta. Valsugana Integrale: 710ml acqua salata a bollore, versa 180g a pioggia, mescola 8 min. (Se usi la Classica: stessa acqua, qualche cucchiaio in piu.)',
         'Mozzarella a fette sui carciofi caldi, copri 1 min — si ammorbidisce e fila.',
-        'Farro nel piatto, carciofi e mozzarella sopra. Il resto dell\'olio (10g in tutto), pepe nero, una grattata di scorza di limone.',
+        'Polenta nel piatto, carciofi e mozzarella sopra. Il resto dell\'olio (10g in tutto), pepe nero.',
       ],
-      tip: 'Carciofi e mozzarella filante sul farro. I carciofi surgelati sono solo cuori: niente scarto, niente pulizia.' },
+      tip: 'La mozzarella che fila sulla polenta calda fa da condimento. I carciofi surgelati sono solo cuori: niente scarto, niente pulizia.' },
   ]},
   { day: 'MERCOLEDI', schema: 'PRANZO 200g · CENA 150g', kcal: 3200, color: '#39E75F', meals: [
     { type: 'PRE-ALLENAMENTO', name: 'Pane integrale e marmellata',
@@ -226,15 +227,16 @@ var RICETTARIO_RIPOSO = [
       ],
       tip: 'Il curry sulla frittata di albume toglie il sapore "di niente" tipico dell\'albume, e la frittata regge benissimo fino al giorno dopo.' },
     R_SP2,
-    { type: 'CENA', name: 'Polenta con ragu di lenticchie al rosmarino e funghi trifolati',
-      ing: 'Polenta Valsugana Integrale 100g · Lenticchie precotte 240g (1 barattolo scolato) · Funghi champignon surgelati 200g · EVO 10g',
+    { type: 'CENA', name: 'Farro con ragu di lenticchie al rosmarino e funghi trifolati',
+      ing: 'Farro decorticato 100g · Lenticchie precotte 240g (1 barattolo scolato) · Funghi champignon surgelati 200g · EVO 10g',
       steps: [
-        'Valsugana Integrale: bolli 395ml d\'acqua salata, versa 100g a pioggia mescolando. Fuoco basso, 8 min. (Se usi la Classica: 400ml.)',
+        'Farro decorticato gia cotto domenica (vedi PREPARAZIONE DEL WEEKEND in cima): toglilo dal frigo. Finche hai in casa il farro perlato: stessi grammi, cottura da confezione.',
         'Padella: aglio + rosmarino 30s. Lenticchie (barattolo intero, scolato e sciacquato), 3 cucchiai passata, peperoncino. 3-4 min, schiaccia un po\' col cucchiaio.',
-        'Funghi champignon surgelati (200g): in padella da congelati con uno spicchio d\'aglio e meta dell\'olio, 10 min a fuoco medio. Sale, pepe e prezzemolo a fine cottura.',
-        'Polenta, ragu sopra, funghi di lato, il resto dell\'olio a crudo (10g in tutto).',
+        'Aggiungi il farro al ragu con un goccio d\'acqua: 2 min a fuoco medio, si scalda e prende il sugo.',
+        'Funghi champignon surgelati (200g): in un\'altra padella da congelati con uno spicchio d\'aglio e meta dell\'olio, 10 min a fuoco medio. Sale, pepe e prezzemolo a fine cottura.',
+        'Farro e lenticchie nel piatto, funghi di lato, il resto dell\'olio a crudo (10g in tutto).',
       ],
-      tip: 'Schiacciare meta lenticchie col cucchiaio crea una cremina che veste la polenta.' },
+      tip: 'Farro e lenticchie e una zuppa asciutta classica. Schiacciare meta lenticchie col cucchiaio fa la cremina che lega i chicchi.' },
   ]},
   { day: 'MARTEDI', schema: 'RIPOSO · PRIMO 100g + 100g', kcal: '≈2450', color: RIPOSO_COL, meals: [
     R_COL, R_SP1,
@@ -249,15 +251,15 @@ var RICETTARIO_RIPOSO = [
       ],
       tip: 'Tempeh al posto del seitan: proteine complete e fibra. Rosolalo bene prima del sugo, cosi resta sodo anche il giorno dopo.' },
     R_SP2,
-    { type: 'CENA', name: 'Farro tiepido con mozzarella e carciofi',
-      ing: 'Farro decorticato 100g · Mozzarella light 200g · Carciofi a spicchi surgelati 200g · EVO 10g',
+    { type: 'CENA', name: 'Polenta con mozzarella filante e carciofi',
+      ing: 'Polenta Valsugana Integrale 100g · Mozzarella light 200g · Carciofi a spicchi surgelati 200g · EVO 10g',
       steps: [
-        'Farro decorticato gia cotto sabato (vedi PREPARAZIONE DEL WEEKEND in cima): scaldalo 2-3 min in padella con un goccio d\'acqua. Finche hai in casa il farro perlato: stessi grammi, cottura da confezione.',
         'Carciofi a spicchi surgelati Orogel TantoCuore (200g): in padella da congelati con meta dell\'olio, due cucchiai d\'acqua, uno spicchio d\'aglio e un pizzico di sale. Coperti, 8 min girando spesso. Prezzemolo a fine cottura.',
+        'Intanto la polenta. Valsugana Integrale: 395ml acqua salata a bollore, versa 100g a pioggia, mescola 8 min. (Se usi la Classica: stessa acqua, qualche cucchiaio in piu.)',
         'Mozzarella a fette sui carciofi caldi, copri 1 min — si ammorbidisce e fila.',
-        'Farro nel piatto, carciofi e mozzarella sopra. Il resto dell\'olio (10g in tutto), pepe nero, una grattata di scorza di limone.',
+        'Polenta nel piatto, carciofi e mozzarella sopra. Il resto dell\'olio (10g in tutto), pepe nero.',
       ],
-      tip: 'Carciofi e mozzarella filante sul farro. I carciofi surgelati sono solo cuori: niente scarto, niente pulizia.' },
+      tip: 'La mozzarella che fila sulla polenta calda fa da condimento. I carciofi surgelati sono solo cuori: niente scarto, niente pulizia.' },
   ]},
   { day: 'MERCOLEDI', schema: 'RIPOSO · PRIMO 100g + 100g', kcal: '≈2450', color: RIPOSO_COL, meals: [
     R_COL, R_SP1,
@@ -668,13 +670,13 @@ function RicettarioPage() {
 
       {/* ── PREPARAZIONE DEL WEEKEND (13/12/2026): cereali a cottura lunga, cotti una volta sola ── */}
       <div style={{ border: '1px solid var(--line)', background: 'var(--bg-2)', padding: 16, marginBottom: 12 }}>
-        <div style={{ fontSize: 10, color: 'var(--accent)', letterSpacing: '0.18em', marginBottom: 8 }}>// PREPARAZIONE DEL WEEKEND · SABATO IL FARRO, DOMENICA IL SORGO</div>
+        <div style={{ fontSize: 10, color: 'var(--accent)', letterSpacing: '0.18em', marginBottom: 8 }}>// PREPARAZIONE DEL WEEKEND · I DUE CEREALI A COTTURA LUNGA</div>
         <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.7, fontFamily: 'var(--sans)' }}>
-          <b>Sabato mattina · farro decorticato per sabato a pranzo e martedi a cena: {isRiposo ? '200g a secco (100g + 100g)' : '360g a secco (180g + 180g)'}.</b> In ammollo dal venerdi sera (6-8 ore), poi 50 min in acqua salata. Scola, pesa il cotto e dividilo a meta: una meta la mangi a pranzo, l'altra va in freezer in un contenitore chiuso e lunedi sera la passi in frigo per martedi.<br/>
-          <b>Domenica · sorgo.</b>{' '}
-          <b>Sorgo per lunedi e martedi a pranzo: {isRiposo ? '200g a secco (100g + 100g)' : '350g a secco (200g lunedi + 150g martedi)'}.</b> Una sola cottura. Sciacqualo, poi acqua salata abbondante a fuoco basso: integrale 40-50 min (l'ammollo di una notte e facoltativo e accorcia), decorticato 15-20 min dopo 2 ore di ammollo oppure circa 40 senza. Deve restare tenero ma consistente. Vale la confezione che compri.<br/>
-          <b>Come dividerlo:</b> scola, pesa tutto il cotto e fai due contenitori: {isRiposo ? 'meta per lunedi e meta per martedi' : 'per lunedi 4 parti su 7 (il 57% del peso), per martedi le altre 3 (il 43%)'}. Cosi i grammi a secco del piano tornano senza ripesare in settimana.<br/>
-          Fai raffreddare e metti in frigo in contenitori chiusi entro un'ora. Il sorgo va nei contenitori dei pranzi di lunedi e martedi cosi com'e, freddo: non serve scaldarlo.
+          <b>Sabato · farro decorticato per il pranzo: {isRiposo ? '100g' : '180g'} a secco.</b> In ammollo dal venerdi sera (6-8 ore), poi 50 min in acqua salata. Si mangia subito. Senza ammollo cuoce lo stesso, in 60-70 min.<br/>
+          <b>Domenica · farro decorticato per lunedi a cena: {isRiposo ? '100g' : '150g'} a secco.</b> In ammollo dal sabato sera, 50 min. Scola, fai raffreddare, in frigo: lunedi sera si scalda nel ragu di lenticchie.<br/>
+          <b>Domenica · sorgo per lunedi e martedi a pranzo: {isRiposo ? '200g a secco (100g + 100g)' : '350g a secco (200g lunedi + 150g martedi)'}.</b> Una sola cottura. Sciacqualo, poi acqua salata abbondante a fuoco basso: integrale 40-50 min (l'ammollo di una notte e facoltativo e accorcia), decorticato 15-20 min dopo 2 ore di ammollo oppure circa 40 senza. Deve restare tenero ma consistente. Vale la confezione che compri.<br/>
+          <b>Come dividere il sorgo:</b> scola, pesa tutto il cotto e fai due contenitori: {isRiposo ? 'meta per lunedi e meta per martedi' : 'per lunedi 4 parti su 7 (il 57% del peso), per martedi le altre 3 (il 43%)'}. Cosi i grammi a secco del piano tornano senza ripesare in settimana.<br/>
+          Tutto in frigo in contenitori chiusi entro un'ora dalla cottura, niente freezer. Il sorgo va nei contenitori dei pranzi cosi com'e, freddo. Da martedi sera in poi si cucina tutto al momento.
         </div>
       </div>
 
