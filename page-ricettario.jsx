@@ -677,6 +677,8 @@ function RicettarioPage() {
           <b>Domenica · sorgo per lunedi e martedi a pranzo: {isRiposo ? '200g a secco (100g + 100g)' : '350g a secco (200g lunedi + 150g martedi)'}.</b> Una sola cottura. Sciacqualo, poi acqua salata abbondante a fuoco basso: integrale 40-50 min (l'ammollo di una notte e facoltativo e accorcia), decorticato 15-20 min dopo 2 ore di ammollo oppure circa 40 senza. Deve restare tenero ma consistente. Vale la confezione che compri.<br/>
           <b>Come dividere il sorgo:</b> scola, pesa tutto il cotto e fai due contenitori: {isRiposo ? 'meta per lunedi e meta per martedi' : 'per lunedi 4 parti su 7 (il 57% del peso), per martedi le altre 3 (il 43%)'}. Cosi i grammi a secco del piano tornano senza ripesare in settimana.<br/>
           Tutto in frigo in contenitori chiusi entro un'ora dalla cottura, niente freezer. Il sorgo va nei contenitori dei pranzi cosi com'e, freddo. Da martedi sera in poi si cucina tutto al momento.
+          <br/>
+          <b>Per semplificare · una sola cottura di farro, il sabato.</b> Metti in ammollo il venerdi sera {isRiposo ? '200g a secco (100g + 100g)' : '330g a secco (180g sabato + 150g lunedi)'} e sabato cuoci tutto insieme, 50 min. Scola, pesa il cotto e dividilo: {isRiposo ? 'meta a pranzo, meta in frigo per lunedi a cena' : '6 parti su 11 a pranzo (il 55% del peso), le altre 5 (il 45%) in frigo per lunedi a cena'}. In frigo, in contenitore chiuso, fino a lunedi sera regge senza problemi. Cosi la domenica resta solo il sorgo e salti il secondo ammollo.
         </div>
       </div>
 
