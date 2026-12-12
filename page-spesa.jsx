@@ -1,66 +1,71 @@
 // LISTA SPESA — Piano Zappitelli 19/10/2026 · Telemetry style
+// Dal 13/12/2026 la lista e' tarata su una spesa OGNI 2 SETTIMANE (richiesta di Federico).
+// Ogni voce: [nome, quantita' per il piano di allenamento, quantita' per il piano riposo]. null = non serve in quel piano.
 
 var SPESA_DATA = [
   { code: 'FRUTTA_VERDURA', title: 'Frutta e Verdura', color: '#39E75F', items: [
-    ['Frutta fresca / fruttini (100% frutta)', '9 porz. da 150g (~14 fruttini da 100g)'],
-    ['Spinaci surgelati', '400g (Lun + Mer)'],
-    ['Funghi champignon a fette surgelati (solo funghi)', '200g (Lun; busta da 450g)'],
-    ['Carciofi a spicchi surgelati (Orogel TantoCuore)', '200g (Mar; busta da 300g)'],
-    ['Punte di asparagi surgelate (Carrefour Classic)', '200g (Ven; busta da 300g)'],
-    ['Zucchine', '400g (4 medie, Ven + Sab)'],
-    ['Peperoni misti', '400g (Mar + Dom)'],
-    ['Fagiolini (anche surgelati)', '200g'],
-    ['Finocchi', '200g (1 medio)'],
-    ['Lattughino / insalata mista', '400g (2 buste, Sab + Dom)'],
-    ['Limoni', '3-4'],
-    ['Aglio', '1 testa'],
-    ['Erbe fresche (basilico, prezzemolo)', 'a piacere'],
+    ['Frutta fresca / fruttini (100% frutta)', '18 porzioni da 150g (27 fruttini da 100g)', '28 porzioni da 150g (42 fruttini da 100g)'],
+    ['Spinaci surgelati', '800g', '1,2 kg'],
+    ['Funghi champignon a fette surgelati (solo funghi)', '400g (1 busta da 450g)', '400g (1 busta da 450g)'],
+    ['Carciofi a spicchi surgelati (Orogel TantoCuore)', '400g (2 buste da 300g)', '400g (2 buste da 300g)'],
+    ['Punte di asparagi surgelate (Carrefour Classic)', '400g (2 buste da 300g)', '400g (2 buste da 300g)'],
+    ['Fagiolini surgelati', '400g', '400g'],
+    ['Peperoni misti', '800g (4 grandi)', '800g (4 grandi)'],
+    ['Finocchi', '400g (2 medi)', '400g (2 medi)'],
+    ['Zucchine', '800g (8 medie): meta ora, meta la 2a settimana', '800g (8 medie): meta ora, meta la 2a settimana'],
+    ['Lattughino / insalata mista', '800g (4 buste): 2 ora, 2 la 2a settimana', '800g (4 buste): 2 ora, 2 la 2a settimana'],
+    ['Limoni', '6-8', '6-8'],
+    ['Aglio', '1 testa', '1 testa'],
+    ['Erbe fresche (basilico, prezzemolo)', 'a piacere', 'a piacere'],
   ]},
   { code: 'LATTICINI_FRESCO', title: 'Latticini e Fresco', color: '#FFB84D', items: [
-    ['Yogurt Greco 0%', '5 × 150g'],
-    ['Albume liquido', '1 kg (500 Lun + 250 Mer + 250 Sab)'],
-    ['Uova medie', '4 (2 Mer + 2 Sab)'],
-    ['Mozzarella light', '200g'],
-    ['Quark magro oppure skyr bianco', '200g (Ven; al posto della ricotta)'],
-    ['Fiocchi di latte', '200g'],
-    ['Grana / parmigiano', '210g (30g × 7 pasti)'],
-    ['Burro di arachidi', '120g (30g × 4 colazioni)'],
+    ['Yogurt Greco 0%', '10 vasetti da 150g', '14 vasetti da 150g'],
+    ['Albume liquido', '2 kg (4 brick da 500g)', '3 kg (6 brick da 500g)'],
+    ['Uova medie', '8', '8'],
+    ['Mozzarella light', '400g (2 pasti da 200g)', '400g (2 pasti da 200g)'],
+    ['Quark magro oppure skyr bianco', '400g (2 pasti da 200g)', '400g (2 pasti da 200g)'],
+    ['Fiocchi di latte', '400g (2 pasti da 200g)', '400g (2 pasti da 200g)'],
+    ['Grana / parmigiano', '420g (3 buste da 200g, ne avanza)', '420g (3 buste da 200g, ne avanza)'],
+    ['Burro di arachidi', '240g', '420g'],
   ]},
   { code: 'PROTEINE_VEG', title: 'Proteine Vegetali', color: '#58ADF7', items: [
-    ['Seitan', '200g (2 conf. da 110g)'],
-    ['Tempeh', '200g (2 conf. da 110g)'],
-    ['Tofu al naturale', '200g'],
+    ['Seitan', '400g (2 pasti da 200g)', '400g (2 pasti da 200g)'],
+    ['Tempeh', '400g (2 pasti da 200g)', '400g (2 pasti da 200g)'],
+    ['Tofu al naturale', '400g (2 pasti da 200g)', '400g (2 pasti da 200g)'],
+    ['Edamame Orogel surgelati (busta 330g)', '400g (2 buste)', '400g (2 buste)'],
   ]},
   { code: 'LEGUMI', title: 'Legumi (barattolo/precotti)', color: '#39E75F', items: [
-    ['Lenticchie precotte', '1 barattolo (400g) = 240g scolate'],
-    ['Ceci precotti', '1 barattolo (400g) = 240g scolati'],
-    ['Fagioli borlotti precotti', '1 barattolo (400g) = 240g scolati'],
-    ['Edamame Orogel surgelati (busta 330g)', '200g (Sab; al posto dei cannellini)'],
+    ['Lenticchie precotte', '2 barattoli da 400g', '2 barattoli da 400g'],
+    ['Ceci precotti', '2 barattoli da 400g', '2 barattoli da 400g'],
+    ['Fagioli borlotti precotti', '2 barattoli da 400g', '2 barattoli da 400g'],
   ]},
   { code: 'PANE_CEREALI_PRIMI', title: 'Pane, Cereali e Primi', color: '#FFB84D', items: [
-    ['Pane integrale', '1.1 kg (44 fette da 25g)'],
-    ['Cracker non salati in superficie', '120g (30g × 4)'],
-    ['Cereali da colazione (corn flakes o avena)', '250g (50g × 5)'],
-    ['Pasta integrale', '550g (200 Mer + 200 Gio cena + 150 Dom)'],
-    ['Farro decorticato', '360g (180 Sab + 180 Mar cena, si cuoce il sabato)'],
-    ['Sorgo in chicchi', '350g (200 Lun + 150 Mar, si cuoce la domenica)'],
-    ['Orzo perlato', '150g'],
-    ['Quinoa', '350g (200 Ven + 150 Dom cena)'],
-    ['Polenta Valsugana Integrale', '330g (1 conf.: Lun + Mer)'],
-    ['Polenta Valsugana Taragna', '150g'],
-    ['Pure Pfanni fiocchi SENZA LATTE (4×75g)', '1 confezione (solo Sab)'],
+    ['Pane integrale', '2,2 kg (88 fette; 6 conf. da 400g, da congelare)', '1,4 kg (56 fette; 4 conf. da 400g, da congelare)'],
+    ['Cracker non salati in superficie', '240g', null],
+    ['Cereali da colazione (corn flakes o avena)', '500g', null],
+    ['Pasta integrale', '1,1 kg (3 pacchi da 500g)', '600g (2 pacchi da 500g)'],
+    ['Farro decorticato', '720g', '400g'],
+    ['Sorgo in chicchi', '700g', '400g'],
+    ['Orzo perlato', '300g', '200g'],
+    ['Quinoa', '700g', '400g'],
+    ['Polenta Valsugana Integrale', '600g (2 conf. da 330g)', '400g (2 conf. da 330g)'],
+    ['Polenta Valsugana Taragna', '300g (1 conf.)', '200g (1 conf.)'],
+    ['Pure Pfanni fiocchi SENZA LATTE (4×75g)', '360g (2 conf. da 300g)', '200g (1 conf. da 300g)'],
   ]},
   { code: 'DISPENSA', title: 'Dispensa (verifica scorte)', color: '#6b6b75', items: [
-    ['Marmellata', '330g / sett. (30g × 11)'],
-    ['Whey protein isolate', '300g / sett. (30g × 6 + 40g × 3)'],
-    ['Olio EVO', '140g / sett. (10g × 14 pasti)'],
-    ['Passata di pomodoro', '1 bottiglia piccola'],
-    ['Salsa di soia', '1 bottiglietta'],
-    ['Capperi', '1 vasetto piccolo'],
+    ['Marmellata', '660g (2 vasetti)', null],
+    ['Whey protein isolate', '600g', '560g'],
+    ['Olio EVO', '280g', '280g'],
+    ['Passata di pomodoro', '1 bottiglia', '1 bottiglia'],
+    ['Salsa di soia', '1 bottiglietta', '1 bottiglietta'],
+    ['Capperi', '1 vasetto piccolo', '1 vasetto piccolo'],
   ]},
 ];
 
-var SPESA_STORAGE_KEY = 'spesa_zapp_2026_12e';
+// Come nel ricettario: finche' dura lo stop dagli allenamenti la pagina si apre sul piano riposo.
+var SPESA_RIPOSO_ATTIVO = true;
+
+var SPESA_STORAGE_KEY = 'spesa_zapp_2026_12f';
 
 // Foto dei prodotti (13/12/2026), nella cartella spesa-foto/: servono a riconoscerli sullo scaffale.
 // Ogni riga: inizio del nome della voce → elenco di foto (la prima fa da miniatura).
@@ -106,8 +111,19 @@ function SpesaPage() {
     try { localStorage.setItem(SPESA_STORAGE_KEY, JSON.stringify(next)); } catch(e) {}
   }
 
-  function toggle(si, ii) {
-    var k = si + '_' + ii;
+  // Piano mostrato (allenamento o riposo): quantita' diverse, spunte separate
+  var _p = React.useState(SPESA_RIPOSO_ATTIVO ? 'riposo' : 'allenamento');
+  var piano = _p[0];
+  var setPiano = _p[1];
+  var isRiposo = SPESA_RIPOSO_ATTIVO && piano === 'riposo';
+  var SEZIONI = SPESA_DATA.map(function(sec) {
+    return { code: sec.code, title: sec.title, color: sec.color,
+      items: sec.items.map(function(it) { return [it[0], isRiposo ? it[2] : it[1]]; }).filter(function(it) { return !!it[1]; }) };
+  });
+  function chiave(nome) { return (isRiposo ? 'r' : 'a') + '|' + nome; }
+
+  function toggle(nome) {
+    var k = chiave(nome);
     var next = Object.assign({}, checked);
     next[k] = !next[k];
     persist(next);
@@ -120,10 +136,10 @@ function SpesaPage() {
   // ── Counts ──
   var totalItems = 0;
   var checkedItems = 0;
-  SPESA_DATA.forEach(function(sec, si) {
-    sec.items.forEach(function(it, ii) {
+  SEZIONI.forEach(function(sec) {
+    sec.items.forEach(function(it) {
       totalItems++;
-      if (checked[si + '_' + ii]) checkedItems++;
+      if (checked[chiave(it[0])]) checkedItems++;
     });
   });
   var pct = totalItems > 0 ? Math.round((checkedItems / totalItems) * 100) : 0;
@@ -134,15 +150,32 @@ function SpesaPage() {
       {/* ── HERO ── */}
       <div style={{ border: '1px solid var(--line)', background: 'var(--bg-2)', padding: 24, marginBottom: 12 }}>
         <div style={{ fontSize: 11, color: 'var(--fg-3)', letterSpacing: '0.18em', marginBottom: 8 }}>
-          // GROCERY_LIST · PIANO ZAPPITELLI 19/10/2026 · S{ATHLETE.programWeek}
+          // GROCERY_LIST · SPESA PER 2 SETTIMANE · {isRiposo ? 'PIANO RIPOSO' : 'PIANO ZAPPITELLI 19/10/2026'} · S{ATHLETE.programWeek}
         </div>
         <div className="display r-display-hero" style={{ fontSize: 'var(--display-hero)', lineHeight: 0.9 }}>
           LIS<span style={{ color: 'var(--accent)' }}>TA.</span>
         </div>
         <div style={{ fontSize: 11, color: 'var(--fg-3)', letterSpacing: '0.1em', marginTop: 10 }}>
-          Clicca per spuntare · tocca la foto per vedere il prodotto · stato salvato nel browser
+          Quantita per 14 giorni · clicca per spuntare · tocca la foto per vedere il prodotto · stato salvato nel browser
         </div>
       </div>
+
+      {/* ── SELETTORE PIANO (solo finche' il piano riposo e' attivo) ── */}
+      {SPESA_RIPOSO_ATTIVO && (
+        <div style={{ display: 'flex', gap: 8, marginBottom: 12 }}>
+          {[['riposo', 'SPESA PIANO RIPOSO'], ['allenamento', 'SPESA PIANO ALLENAMENTO']].map(function(o) {
+            var on = piano === o[0];
+            return (
+              <button key={o[0]} onClick={function() { setPiano(o[0]); }} style={{
+                flex: 1, padding: '10px 0', cursor: 'pointer',
+                background: on ? 'var(--accent)' : 'transparent', color: on ? '#000' : 'var(--fg-3)',
+                border: '1px solid ' + (on ? 'var(--accent)' : 'var(--line)'),
+                fontFamily: 'var(--display)', fontSize: 12, letterSpacing: '0.08em', fontWeight: 700
+              }}>{o[1]}</button>
+            );
+          })}
+        </div>
+      )}
 
       {/* ── PROGRESS BAR ── */}
       <div style={{
@@ -172,10 +205,10 @@ function SpesaPage() {
       </div>
 
       {/* ── SECTIONS ── */}
-      {SPESA_DATA.map(function(sec, si) {
+      {SEZIONI.map(function(sec, si) {
         var secChecked = 0;
-        sec.items.forEach(function(it, ii) {
-          if (checked[si + '_' + ii]) secChecked++;
+        sec.items.forEach(function(it) {
+          if (checked[chiave(it[0])]) secChecked++;
         });
         var secDone = secChecked === sec.items.length;
 
@@ -203,10 +236,9 @@ function SpesaPage() {
 
             {/* Items */}
             {sec.items.map(function(it, ii) {
-              var k = si + '_' + ii;
-              var isChecked = !!checked[k];
+              var isChecked = !!checked[chiave(it[0])];
               return (
-                <div key={ii} onClick={function() { toggle(si, ii); }}
+                <div key={it[0]} onClick={function() { toggle(it[0]); }}
                   style={{
                     display: 'flex', alignItems: 'center', gap: 12,
                     padding: '10px 16px',
@@ -253,7 +285,7 @@ function SpesaPage() {
                   {/* Qty */}
                   <span style={{
                     fontSize: 12, fontFamily: 'var(--mono)', color: 'var(--fg-3)',
-                    whiteSpace: 'nowrap', letterSpacing: '0.04em'
+                    letterSpacing: '0.04em', textAlign: 'right', maxWidth: '46%', lineHeight: 1.35
                   }}>{it[1]}</span>
                 </div>
               );
@@ -313,11 +345,12 @@ function SpesaPage() {
       }}>
         <div style={{ fontSize: 10, color: 'var(--fg-3)', letterSpacing: '0.18em', marginBottom: 8 }}>// NOTE</div>
         <div style={{ fontSize: 11, color: 'var(--fg-3)', lineHeight: 1.7, fontFamily: 'var(--mono)' }}>
-          Pane integrale: 100g = 4 fette da 25g, serve 11 volte a settimana (colazioni + pre-allenamento).<br/>
-          Legumi: 1 barattolo da 400g scolato ≈ 240g = porzione intera (80g secchi).<br/>
-          Pure Pfanni fiocchi senza latte: solo sabato a cena, 180g. Una confezione da 300g basta (ne avanzano 120g).<br/>
-          Preparazione solo acqua: 150g → 600+400ml · 180g → 720+480ml · 200g → 800+530ml (bollente + fredda).<br/>
-          Polenta Valsugana Integrale: lunedi e mercoledi a cena, 300g. Una confezione da 330g basta.
+          Spesa per 14 giorni. I freschi che non durano due settimane (zucchine, insalata) vanno presi meta ora e meta a meta periodo.<br/>
+          Pane integrale: 100g = 4 fette da 25g. Tieni fuori una confezione e congela le altre: le fette si tostano da congelate.<br/>
+          Latticini, tofu, tempeh e seitan: controlla che la scadenza copra le due settimane.<br/>
+          Surgelati: le buste aperte tornano in freezer, quello che avanza serve per la spesa dopo.<br/>
+          Legumi: 1 barattolo da 400g scolato ≈ 240g = una porzione intera.<br/>
+          Pure Pfanni fiocchi senza latte, solo acqua: 100g → 400+270ml · 150g → 600+400ml · 180g → 720+480ml · 200g → 800+530ml.
         </div>
       </div>
     </TelemetryChrome>
