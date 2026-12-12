@@ -18,8 +18,8 @@ var SPESA_DATA = [
   ]},
   { code: 'LATTICINI_FRESCO', title: 'Latticini e Fresco', color: '#FFB84D', items: [
     ['Yogurt Greco 0%', '5 × 150g'],
-    ['Albume liquido', '500g (1 brick)'],
-    ['Uova medie', '8 (4 Mer + 4 Sab)'],
+    ['Albume liquido', '1 kg (500 Lun + 250 Mer + 250 Sab)'],
+    ['Uova medie', '4 (2 Mer + 2 Sab)'],
     ['Mozzarella light', '200g'],
     ['Ricotta magra', '200g'],
     ['Fiocchi di latte', '200g'],
