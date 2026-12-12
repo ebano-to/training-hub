@@ -560,6 +560,14 @@ function PastaKit(props) {
   );
 }
 
+// Colore dell'etichetta dei pasti senza ricetta (12/12/2026): prima erano grigio su scuro e si leggevano poco.
+// Colazione ambra, spuntini verde, pre/post allenamento grigio chiaro; pranzo e cena tengono il colore del giorno.
+function tipoColore(tipo) {
+  if (/COLAZIONE/.test(tipo)) return '#FFB84D';
+  if (/SPUNTINO/.test(tipo)) return '#39E75F';
+  return '#a1a1aa';
+}
+
 function RicettarioPage() {
   var ATHLETE = window.TRAINING.ATHLETE;
 
@@ -739,7 +747,7 @@ function RicettarioPage() {
                     <span style={{
                       display: 'inline-block', padding: '3px 10px', fontSize: 10,
                       letterSpacing: '0.14em', fontFamily: 'var(--mono)',
-                      border: '1px solid var(--line-2)', color: 'var(--fg-3)', whiteSpace: 'nowrap'
+                      border: '1px solid ' + tipoColore(meal.type), color: tipoColore(meal.type), whiteSpace: 'nowrap'
                     }}>{meal.type}</span>
                     <span style={{ fontSize: 13, color: 'var(--fg)', fontFamily: 'var(--sans)' }}>{meal.name}</span>
                     <span style={{ fontSize: 12, color: 'var(--fg-2)', fontFamily: 'var(--mono)', letterSpacing: '0.02em' }}>{meal.ing}</span>
