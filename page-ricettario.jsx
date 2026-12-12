@@ -9,9 +9,9 @@ var RICETTARIO = [
     { type: 'SPUNTINO MATTUTINO', name: 'Cracker e frutta',
       ing: 'Cracker non salati in superficie 30g · Frutta fresca o fruttino 150g', steps: [], tip: '' },
     { type: 'PRANZO · DA UFFICIO', name: 'Sorgo al limone con frittata al curry e grana',
-      ing: 'Sorgo 200g · Albume 500g · Spinaci 200g · Grana 30g · EVO 10g',
+      ing: 'Sorgo 200g · Albume 500g · Spinaci surgelati 200g · Grana 30g · EVO 10g',
       steps: [
-        'Domenica sera, mentre il sorgo si raffredda: schiaccia uno spicchio d\'aglio in padella antiaderente calda, butta gli spinaci, sale, 2 min.',
+        'Domenica sera, mentre il sorgo si raffredda: schiaccia uno spicchio d\'aglio in padella antiaderente calda, butta gli spinaci surgelati con un pizzico di sale: 5-6 min a fuoco vivo, finche l\'acqua e evaporata.',
         'Versa i 500g di albume sugli spinaci. Curry (o curcuma + pepe nero), sale. Copri, fuoco medio 5 min — con 500g la frittata e piu spessa. Falla raffreddare e tagliala a spicchi.',
         'Nel contenitore: la porzione di sorgo del lunedi, mezzo limone spremuto, grana 30g grattugiato, EVO 10g, la frittata sopra. Chiudi e metti in frigo.',
         'In ufficio: 1-2 min al microonde col coperchio appoggiato, non chiuso. E buono anche a temperatura ambiente. Se non hai ancora il sorgo: riso integrale Scotti, stessi grammi, 10 min.',
@@ -53,7 +53,7 @@ var RICETTARIO = [
       ing: 'Polenta Valsugana Integrale 180g · Mozzarella light 200g · Carciofi a spicchi surgelati 200g · EVO 10g',
       steps: [
         'Carciofi a spicchi surgelati Orogel TantoCuore (200g): in padella da congelati con meta dell\'olio, due cucchiai d\'acqua, uno spicchio d\'aglio e un pizzico di sale. Coperti, 8 min girando spesso. Prezzemolo a fine cottura.',
-        'Intanto la polenta. Valsugana Integrale: 710ml acqua salata a bollore, versa 180g a pioggia, mescola 8 min. (Se usi la Classica: stessa acqua, qualche cucchiaio in piu.)',
+        'Intanto la polenta. Valsugana Integrale: 710ml acqua salata a bollore, versa 180g a pioggia, mescola 8 min. (Classica: 720ml.)',
         'Mozzarella a fette sui carciofi caldi, copri 1 min — si ammorbidisce e fila.',
         'Polenta nel piatto, carciofi e mozzarella sopra. Il resto dell\'olio (10g in tutto), pepe nero.',
       ],
@@ -69,7 +69,7 @@ var RICETTARIO = [
     { type: 'PRANZO · DA UFFICIO', name: 'Pasta e ceci risottata con spinaci e peperoncino',
       ing: 'Pasta integrale 200g · Ceci precotti 240g (1 barattolo scolato) · Spinaci surgelati 200g · Grana 30g · EVO 10g',
       steps: [
-        'Martedi sera: cuoci la pasta 1 minuto in meno del tempo indicato, cosi il giorno dopo non e scotta. A 3 min dalla fine butta gli spinaci surgelati nella stessa pentola.',
+        'Martedi sera: cuoci la pasta 1 minuto in meno del tempo indicato (Girolomoni: 7 min invece di 8), cosi il giorno dopo non e scotta. A 3 min dalla fine butta gli spinaci surgelati nella stessa pentola.',
         'Padella: aglio + peperoncino 30s. Meta ceci (120g), schiacciali con forchetta. 1 mestolo acqua di cottura.',
         'Aggiungi i ceci interi rimasti.',
         'Scola pasta e spinaci (tieni un po\' d\'acqua), versa in padella. Manteca 1 min a fuoco vivo. EVO 10g, grana 30g grattugiato, pepe.',
@@ -81,14 +81,14 @@ var RICETTARIO = [
     { type: 'POST-ALLENAMENTO', name: 'Whey isolate',
       ing: 'Whey protein isolate 30g (1 porzione)', steps: [], tip: 'subito dopo l\'allenamento' },
     { type: 'CENA', name: 'Polenta con uova in camicia e fagiolini al limone',
-      ing: 'Polenta Valsugana Integrale 150g · Uova 2 medie + Albume 250g · Fagiolini 200g · EVO 10g',
+      ing: 'Polenta Valsugana Integrale 150g · Uova 2 medie + Albume 250g · Fagiolini surgelati 200g · EVO 10g',
       steps: [
         'Valsugana Integrale: 590ml acqua salata a bollore, versa 150g, mescola 8 min. (Classica: 600ml.)',
-        'Fagiolini in padella: sale, goccia d\'acqua, copri 4 min. Scoperchia, limone, pepe. Verdi e croccanti.',
+        'Fagiolini surgelati: in padella da congelati con mezzo bicchiere d\'acqua e sale, coperti 8-10 min. Scoperchia, fai asciugare 1 min, poi limone e pepe. Verdi e ancora sodi.',
         'Padella antiaderente: versa i 250g di albume, sale e pepe. Dopo 1 min, quando inizia a rapprendere, rompi sopra le 2 uova. Coperchio, fuoco bassissimo 3 min: albume cotto, tuorli morbidi.',
         'Polenta, uova sopra, fagiolini di lato. EVO 10g. Rompi i tuorli sulla polenta.',
       ],
-      tip: 'Il tuorlo morbido che cola sulla polenta calda diventa il condimento perfetto. Due uova intere piu albume: stesse calorie di 4 uova, piu proteine e meta dei grassi.' },
+      tip: 'Il tuorlo morbido che cola sulla polenta calda diventa il condimento perfetto. Due uova intere piu albume: un po\' meno calorie di 4 uova (circa 280 contro 315), piu proteine (40g contro 28) e meta dei grassi.' },
   ]},
   { day: 'GIOVEDI', schema: 'PRANZO 150g SOLO PRIMO (13:00) · CENA 200g', kcal: 3200, color: '#58ADF7', meals: [
     { type: 'COLAZIONE', name: 'Pane integrale, burro di arachidi e marmellata',
@@ -130,7 +130,7 @@ var RICETTARIO = [
         'Sciacqua la quinoa (toglie l\'amaro). Cuoci in acqua salata 12-13 min, scola, sgrana con forchetta.',
         'Tempeh a cubetti 1.5cm. Marinatura: 1 cucchiaino soia + 1 aceto di mele + zenzero + aglio in polvere.',
         'Padella ben calda: rosola tempeh 3 min per lato — scuro e croccante. Togli.',
-        'Stessa padella: zucchine a mezzaluna, sale, timo, fuoco vivo 3 min. Bowl: quinoa, zucchine, tempeh. EVO 10g, limone, grana 30g a scaglie sulle zucchine (o a parte).',
+        'Stessa padella: zucchine a mezzaluna, sale, timo, fuoco vivo 3 min. Bowl: quinoa ancora calda mescolata col grana 30g grattugiato (si scioglie e la lega), zucchine e tempeh sopra. EVO 10g e limone sulle zucchine.',
       ],
       tip: 'La marinatura express soia+aceto+zenzero trasforma il tempeh da cartone a qualcosa che vuoi rifare.' },
     { type: 'PRE-ALLENAMENTO', name: 'Pane integrale e marmellata',
@@ -153,12 +153,12 @@ var RICETTARIO = [
     { type: 'POST-ALLENAMENTO', name: 'Whey isolate',
       ing: 'Whey protein isolate 40g', steps: [], tip: 'subito dopo l\'allenamento' },
     { type: 'PRANZO', name: 'Insalata tiepida di farro ed edamame al basilico',
-      ing: 'Farro decorticato (integrale) 180g · Edamame Orogel surgelati 200g · Insalata mista 200g · Grana 30g · EVO 10g',
+      ing: 'Farro decorticato (integrale) 180g · Edamame Orogel surgelati 200g · Insalata mista 100g · Grana 30g · EVO 10g',
       steps: [
         'Farro decorticato (integrale): in ammollo dal venerdi sera, poi 50 min in acqua salata. Cuoci insieme anche la porzione di lunedi sera e mettila da parte (vedi PREPARAZIONE DEL WEEKEND in cima). Scola e fai intiepidire. Finche hai in casa riso Scotti o farro perlato: stessi grammi, cottura da confezione.',
         'Edamame Orogel surgelati (200g): in padella 5 min a fuoco medio con mezzo bicchiere d\'acqua e un pizzico di sale, coperti, girando ogni tanto. Devono restare un po\' croccanti. In alternativa 4 min al microonde nella busta chiusa. Ciotola: farro + edamame + limone + sale + pepe + basilico fresco + cipolla rossa tritata.',
         'Mescola, lascia insaporire 2 min.',
-        'Insalata mista nel piatto, farro ed edamame sopra. EVO 10g, limone, grana 30g a scaglie.',
+        'Insalata mista (100g, una busta: per Zappitelli 50g di insalata valgono 150g di ortaggi) nel piatto, farro ed edamame sopra. EVO 10g, limone, grana 30g a scaglie.',
       ],
       tip: 'Edamame = soia verde: 200g di Orogel danno 23g di proteine (i cannellini 15) e zero sale. Scorta pronta: Bonduelle sottovuoto, 3 vaschette gia cotte. Finche hai cannellini in casa: 240g scolati, stessa ricetta.' },
     { type: 'PRE-ALLENAMENTO', name: 'Yogurt greco, frutta e cereali',
@@ -166,7 +166,7 @@ var RICETTARIO = [
     { type: 'CENA', name: 'Nido di pure con uova al tegamino e zucchine alla scapece',
       ing: 'Pure Pfanni 180g polvere · Uova 2 medie + Albume 250g · Zucchine 200g · EVO 10g',
       steps: [
-        'Zucchine a rondelle sottili. Padella caldissima: griglia singolo strato, 2 min per lato. Condisci subito: aceto di vino bianco, aglio a fettine, basilico fresco, sale.',
+        'Zucchine a rondelle sottili. Padella caldissima: griglia singolo strato, 2 min per lato. Condisci subito: aceto di mele (o di vino bianco), aglio a fettine, basilico fresco, sale.',
         'Pure: 720ml bollente, 480ml fredda, 180g Pfanni (2 buste + 30g), mescola 1 min.',
         'Stessa padella: versa i 250g di albume, sale e pepe. Dopo 1 min rompi sopra le 2 uova, paprika affumicata. Coperchio, fuoco basso, 3 min: albume cotto, tuorli morbidi.',
         'Pure a nido (avvallamento al centro), uova nel nido, zucchine alla scapece intorno. EVO 10g.',
@@ -181,7 +181,7 @@ var RICETTARIO = [
     { type: 'PRANZO', name: 'Pasta integrale con tofu croccante e peperoni',
       ing: 'Pasta integrale 150g · Tofu 200g · Peperoni 200g · Grana 30g · EVO 10g',
       steps: [
-        'Pasta integrale 10 min. Tofu a cubetti 2cm, asciuga bene con carta.',
+        'Pasta integrale in acqua salata (Girolomoni: 8 min). Tofu a cubetti 2cm, asciuga bene con carta.',
         'Padella caldissima: tofu senza niente, fuoco alto, 2 min per lato senza toccare. A fine: 1 cucchiaino soia, mescola 10s. Togli.',
         'Stessa padella: peperoni a pezzi + aglio + origano, 4 min a fuoco vivo. Poi 2 cucchiai di passata, 1 min: fa il sughetto.',
         'Scola pasta (tieni acqua), versa nei peperoni, 1 min. Tofu sopra. EVO 10g, grana 30g grattugiato, basilico.',
@@ -190,11 +190,11 @@ var RICETTARIO = [
     { type: 'SPUNTINO POMERIDIANO', name: 'Yogurt greco, frutta e cereali',
       ing: 'Yogurt greco 0% 150g · Frutta fresca o fruttino 150g · Cereali da colazione 50g', steps: [], tip: '' },
     { type: 'CENA', name: 'Quinoa con fiocchi di latte all\'erba cipollina e lattughino',
-      ing: 'Quinoa 150g · Fiocchi di latte 200g · Lattughino 200g · EVO 10g',
+      ing: 'Quinoa 150g · Fiocchi di latte 200g · Lattughino 100g · EVO 10g',
       steps: [
         'Sciacqua la quinoa (toglie l\'amaro). Cuoci in acqua salata 12-13 min, scola, sgrana con la forchetta e lasciala intiepidire.',
         'Fiocchi di latte (200g) + pepe nero + erba cipollina + scorza di limone + paprika affumicata. Mescola delicatamente.',
-        'Lattughino: lava, condisci con EVO 10g + limone + sale + pepe.',
+        'Lattughino (100g, una busta): lava, condisci con EVO 10g + limone + sale + pepe.',
         'Lattughino nel piatto, quinoa sopra, fiocchi conditi in cima.',
       ],
       tip: 'I fiocchi di latte con paprika affumicata e limone diventano quasi un formaggio spalmabile.' },
@@ -218,9 +218,9 @@ var RICETTARIO_RIPOSO = [
   { day: 'LUNEDI', schema: 'RIPOSO · PRIMO 100g + 100g', kcal: '≈2450', color: RIPOSO_COL, meals: [
     R_COL, R_SP1,
     { type: 'PRANZO · DA UFFICIO', name: 'Sorgo al limone con frittata al curry e grana',
-      ing: 'Sorgo 100g · Albume 500g · Spinaci 200g · Grana 30g · EVO 10g',
+      ing: 'Sorgo 100g · Albume 500g · Spinaci surgelati 200g · Grana 30g · EVO 10g',
       steps: [
-        'Domenica sera, mentre il sorgo si raffredda: schiaccia uno spicchio d\'aglio in padella antiaderente calda, butta gli spinaci, sale, 2 min.',
+        'Domenica sera, mentre il sorgo si raffredda: schiaccia uno spicchio d\'aglio in padella antiaderente calda, butta gli spinaci surgelati con un pizzico di sale: 5-6 min a fuoco vivo, finche l\'acqua e evaporata.',
         'Versa i 500g di albume sugli spinaci. Curry (o curcuma + pepe nero), sale. Copri, fuoco medio 5 min — con 500g la frittata e piu spessa. Falla raffreddare e tagliala a spicchi.',
         'Nel contenitore: la porzione di sorgo del lunedi, mezzo limone spremuto, grana 30g grattugiato, EVO 10g, la frittata sopra. Chiudi e metti in frigo.',
         'In ufficio: 1-2 min al microonde col coperchio appoggiato, non chiuso. E buono anche a temperatura ambiente. Se non hai ancora il sorgo: riso integrale Scotti, stessi grammi, 10 min.',
@@ -255,7 +255,7 @@ var RICETTARIO_RIPOSO = [
       ing: 'Polenta Valsugana Integrale 100g · Mozzarella light 200g · Carciofi a spicchi surgelati 200g · EVO 10g',
       steps: [
         'Carciofi a spicchi surgelati Orogel TantoCuore (200g): in padella da congelati con meta dell\'olio, due cucchiai d\'acqua, uno spicchio d\'aglio e un pizzico di sale. Coperti, 8 min girando spesso. Prezzemolo a fine cottura.',
-        'Intanto la polenta. Valsugana Integrale: 395ml acqua salata a bollore, versa 100g a pioggia, mescola 8 min. (Se usi la Classica: stessa acqua, qualche cucchiaio in piu.)',
+        'Intanto la polenta. Valsugana Integrale: 395ml acqua salata a bollore, versa 100g a pioggia, mescola 8 min. (Classica: 400ml.)',
         'Mozzarella a fette sui carciofi caldi, copri 1 min — si ammorbidisce e fila.',
         'Polenta nel piatto, carciofi e mozzarella sopra. Il resto dell\'olio (10g in tutto), pepe nero.',
       ],
@@ -266,7 +266,7 @@ var RICETTARIO_RIPOSO = [
     { type: 'PRANZO · DA UFFICIO', name: 'Pasta e ceci risottata con spinaci e peperoncino',
       ing: 'Pasta integrale 100g · Ceci precotti 240g (1 barattolo scolato) · Spinaci surgelati 200g · Grana 30g · EVO 10g',
       steps: [
-        'Martedi sera: cuoci la pasta 1 minuto in meno del tempo indicato, cosi il giorno dopo non e scotta. A 3 min dalla fine butta gli spinaci surgelati nella stessa pentola.',
+        'Martedi sera: cuoci la pasta 1 minuto in meno del tempo indicato (Girolomoni: 7 min invece di 8), cosi il giorno dopo non e scotta. A 3 min dalla fine butta gli spinaci surgelati nella stessa pentola.',
         'Padella: aglio + peperoncino 30s. Meta ceci (120g), schiacciali con forchetta. 1 mestolo acqua di cottura.',
         'Aggiungi i ceci interi rimasti.',
         'Scola pasta e spinaci (tieni un po\' d\'acqua), versa in padella. Manteca 1 min a fuoco vivo. EVO 10g, grana 30g grattugiato, pepe.',
@@ -275,22 +275,22 @@ var RICETTARIO_RIPOSO = [
       tip: 'Con 100g di pasta i ceci sono protagonisti: e piu una zuppa asciutta che una pasta.' },
     R_SP2,
     { type: 'CENA', name: 'Polenta con uova in camicia e fagiolini al limone',
-      ing: 'Polenta Valsugana Integrale 100g · Uova 2 medie + Albume 250g · Fagiolini 200g · EVO 10g',
+      ing: 'Polenta Valsugana Integrale 100g · Uova 2 medie + Albume 250g · Fagiolini surgelati 200g · EVO 10g',
       steps: [
         'Valsugana Integrale: 395ml acqua salata a bollore, versa 100g, mescola 8 min. (Classica: 400ml.)',
-        'Fagiolini in padella: sale, goccia d\'acqua, copri 4 min. Scoperchia, limone, pepe. Verdi e croccanti.',
+        'Fagiolini surgelati: in padella da congelati con mezzo bicchiere d\'acqua e sale, coperti 8-10 min. Scoperchia, fai asciugare 1 min, poi limone e pepe. Verdi e ancora sodi.',
         'Padella antiaderente: versa i 250g di albume, sale e pepe. Dopo 1 min, quando inizia a rapprendere, rompi sopra le 2 uova. Coperchio, fuoco bassissimo 3 min: albume cotto, tuorli morbidi.',
         'Polenta, uova sopra, fagiolini di lato. EVO 10g. Rompi i tuorli sulla polenta.',
       ],
-      tip: 'Il tuorlo morbido che cola sulla polenta calda diventa il condimento perfetto. Due uova intere piu albume: stesse calorie di 4 uova, piu proteine e meta dei grassi.' },
+      tip: 'Il tuorlo morbido che cola sulla polenta calda diventa il condimento perfetto. Due uova intere piu albume: un po\' meno calorie di 4 uova (circa 280 contro 315), piu proteine (40g contro 28) e meta dei grassi.' },
   ]},
   { day: 'GIOVEDI', schema: 'RIPOSO · PRIMO 100g + 100g', kcal: '≈2450', color: RIPOSO_COL, meals: [
     R_COL, R_SP1,
     { type: 'PRANZO · DA UFFICIO', name: 'Orzotto alla curcuma con rotolo di frittata alle erbe',
-      ing: 'Orzo perlato 100g · Albume 500g · Spinaci 200g · Grana 30g · EVO 10g',
+      ing: 'Orzo perlato 100g · Albume 500g · Spinaci surgelati 200g · Grana 30g · EVO 10g',
       steps: [
         'Mercoledi sera: orzo in acqua bollente salata con curcuma e pepe nero, cottura da confezione. Scola lasciandolo umido.',
-        'Spinaci in padella: appassisci 2 min con aglio. Togli e strizza.',
+        'Spinaci surgelati in padella con uno spicchio d\'aglio: 5-6 min a fuoco vivo finche l\'acqua e evaporata. Togli e strizza.',
         'Stessa padella: albumi a crepe sottile, in due volte (250g l\'una). Sale, prezzemolo + erba cipollina. 3 min, gira, 1 min.',
         'Stendi le frittate, spinaci sopra, arrotola e taglia a rondelle di 3cm. Nel contenitore: orzotto con grana 30g ed EVO 10g, rondelle sopra. Chiudi e metti in frigo.',
         'In ufficio: 1-2 min al microonde col coperchio appoggiato. Le rondelle di frittata sono buone anche fredde.',
@@ -315,7 +315,7 @@ var RICETTARIO_RIPOSO = [
         'Sciacqua la quinoa (toglie l\'amaro). Cuoci in acqua salata 12-13 min, scola, sgrana con forchetta.',
         'Tempeh a cubetti 1.5cm. Marinatura: 1 cucchiaino soia + 1 aceto di mele + zenzero + aglio in polvere.',
         'Padella ben calda: rosola tempeh 3 min per lato — scuro e croccante. Togli.',
-        'Stessa padella: zucchine a mezzaluna, sale, timo, fuoco vivo 3 min. Bowl: quinoa, zucchine, tempeh. EVO 10g, limone, grana 30g a scaglie sulle zucchine (o a parte).',
+        'Stessa padella: zucchine a mezzaluna, sale, timo, fuoco vivo 3 min. Bowl: quinoa ancora calda mescolata col grana 30g grattugiato (si scioglie e la lega), zucchine e tempeh sopra. EVO 10g e limone sulle zucchine.',
       ],
       tip: 'La marinatura express soia+aceto+zenzero trasforma il tempeh da cartone a qualcosa che vuoi rifare.' },
     R_SP2,
@@ -332,19 +332,19 @@ var RICETTARIO_RIPOSO = [
   { day: 'SABATO', schema: 'RIPOSO · PRIMO 100g + 100g', kcal: '≈2450', color: RIPOSO_COL, meals: [
     R_COL, R_SP1,
     { type: 'PRANZO', name: 'Insalata tiepida di farro ed edamame al basilico',
-      ing: 'Farro decorticato (integrale) 100g · Edamame Orogel surgelati 200g · Insalata mista 200g · Grana 30g · EVO 10g',
+      ing: 'Farro decorticato (integrale) 100g · Edamame Orogel surgelati 200g · Insalata mista 100g · Grana 30g · EVO 10g',
       steps: [
         'Farro decorticato (integrale): in ammollo dal venerdi sera, poi 50 min in acqua salata. Cuoci insieme anche la porzione di lunedi sera e mettila da parte (vedi PREPARAZIONE DEL WEEKEND in cima). Scola e fai intiepidire. Finche hai in casa riso Scotti o farro perlato: stessi grammi, cottura da confezione.',
         'Edamame Orogel surgelati (200g): in padella 5 min a fuoco medio con mezzo bicchiere d\'acqua e un pizzico di sale, coperti, girando ogni tanto. Devono restare un po\' croccanti. In alternativa 4 min al microonde nella busta chiusa. Ciotola: farro + edamame + limone + sale + pepe + basilico fresco + cipolla rossa tritata.',
         'Mescola, lascia insaporire 2 min.',
-        'Insalata mista nel piatto, farro ed edamame sopra. EVO 10g, limone, grana 30g a scaglie.',
+        'Insalata mista (100g, una busta: per Zappitelli 50g di insalata valgono 150g di ortaggi) nel piatto, farro ed edamame sopra. EVO 10g, limone, grana 30g a scaglie.',
       ],
       tip: 'Edamame = soia verde: 200g di Orogel danno 23g di proteine (i cannellini 15) e zero sale. Scorta pronta: Bonduelle sottovuoto, 3 vaschette gia cotte. Finche hai cannellini in casa: 240g scolati, stessa ricetta.' },
     R_SP2,
     { type: 'CENA', name: 'Nido di pure con uova al tegamino e zucchine alla scapece',
       ing: 'Pure Pfanni 100g polvere · Uova 2 medie + Albume 250g · Zucchine 200g · EVO 10g',
       steps: [
-        'Zucchine a rondelle sottili. Padella caldissima: griglia singolo strato, 2 min per lato. Condisci subito: aceto di vino bianco, aglio a fettine, basilico fresco, sale.',
+        'Zucchine a rondelle sottili. Padella caldissima: griglia singolo strato, 2 min per lato. Condisci subito: aceto di mele (o di vino bianco), aglio a fettine, basilico fresco, sale.',
         'Pure: 400ml bollente, 270ml fredda, 100g Pfanni (1 busta + 25g), mescola 1 min.',
         'Stessa padella: versa i 250g di albume, sale e pepe. Dopo 1 min rompi sopra le 2 uova, paprika affumicata. Coperchio, fuoco basso, 3 min: albume cotto, tuorli morbidi.',
         'Pure a nido (avvallamento al centro), uova nel nido, zucchine alla scapece intorno. EVO 10g.',
@@ -356,7 +356,7 @@ var RICETTARIO_RIPOSO = [
     { type: 'PRANZO', name: 'Pasta integrale con tofu croccante e peperoni',
       ing: 'Pasta integrale 100g · Tofu 200g · Peperoni 200g · Grana 30g · EVO 10g',
       steps: [
-        'Pasta integrale 10 min. Tofu a cubetti 2cm, asciuga bene con carta.',
+        'Pasta integrale in acqua salata (Girolomoni: 8 min). Tofu a cubetti 2cm, asciuga bene con carta.',
         'Padella caldissima: tofu senza niente, fuoco alto, 2 min per lato senza toccare. A fine: 1 cucchiaino soia, mescola 10s. Togli.',
         'Stessa padella: peperoni a pezzi + aglio + origano, 4 min a fuoco vivo. Poi 2 cucchiai di passata, 1 min: fa il sughetto.',
         'Scola pasta (tieni acqua), versa nei peperoni, 1 min. Tofu sopra. EVO 10g, grana 30g grattugiato, basilico.',
@@ -364,11 +364,11 @@ var RICETTARIO_RIPOSO = [
       tip: 'Il tofu va asciugato e cotto a fuoco ALTO senza muoverlo. La soia a fine cottura lo glassa.' },
     R_SP2,
     { type: 'CENA', name: 'Quinoa con fiocchi di latte all\'erba cipollina e lattughino',
-      ing: 'Quinoa 100g · Fiocchi di latte 200g · Lattughino 200g · EVO 10g',
+      ing: 'Quinoa 100g · Fiocchi di latte 200g · Lattughino 100g · EVO 10g',
       steps: [
         'Sciacqua la quinoa (toglie l\'amaro). Cuoci in acqua salata 12-13 min, scola, sgrana con la forchetta e lasciala intiepidire.',
         'Fiocchi di latte (200g) + pepe nero + erba cipollina + scorza di limone + paprika affumicata. Mescola delicatamente.',
-        'Lattughino: lava, condisci con EVO 10g + limone + sale + pepe.',
+        'Lattughino (100g, una busta): lava, condisci con EVO 10g + limone + sale + pepe.',
         'Lattughino nel piatto, quinoa sopra, fiocchi conditi in cima.',
       ],
       tip: 'I fiocchi di latte con paprika affumicata e limone diventano quasi un formaggio spalmabile.' },
@@ -614,7 +614,7 @@ function RicettarioPage() {
         <div style={{ fontSize: 11, color: 'var(--fg-3)', letterSpacing: '0.1em', marginTop: 10 }}>
           {isRiposo
             ? 'Riposo forzato: colazione, due spuntini, pranzo e cena · ≈2450 Kcal · Primo 100g · Secondi interi · Grana 30g a pranzo · 10g EVO per pasto'
-            : 'Giornata completa: colazione, spuntini, pre/post allenamento, pranzo e cena · 3200 Kcal · Primo 150/180/200g · Grana 30g a pranzo · 10g EVO per pasto'}
+            : 'Giornata completa: colazione, spuntini, pre/post allenamento, pranzo e cena · 3200 Kcal · Primo 150/180/200g · Grana 30g a pranzo (giovedi a cena) · 10g EVO per pasto'}
         </div>
       </div>
 
@@ -640,7 +640,7 @@ function RicettarioPage() {
         <div style={{ border: '1px solid ' + RIPOSO_COL, background: 'var(--bg-2)', padding: 16, marginBottom: 12 }}>
           <div style={{ fontSize: 10, color: RIPOSO_COL, letterSpacing: '0.18em', marginBottom: 8 }}>// PIANO RIPOSO · STIMA PONTE, NON UN PIANO DI ZAPPITELLI</div>
           <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.6, fontFamily: 'var(--sans)' }}>
-            Stop dagli allenamenti dopo l'intervento del 09/12/2026. Consumo stimato da fermo 2200-2500 kcal al giorno (Garmin tarato sul bilancio del peso, giugno-dicembre 2026). Rispetto alla domenica del piano 19/10: via cereali, cracker e marmellata, primo da 150 a 100g; secondi, whey, yogurt, verdure ed EVO invariati. Stessi piatti di sempre. Proteine ≈168g; per tenerle a ≈185g, whey 30g al posto del grana.
+            Stop dagli allenamenti dopo l'intervento del 09/12/2026. Consumo stimato da fermo 2200-2500 kcal al giorno (Garmin tarato sul bilancio del peso, giugno-dicembre 2026). Rispetto alla domenica del piano 19/10: via cereali, cracker e marmellata, primo da 150 a 100g; secondi, whey, yogurt, verdure ed EVO invariati. Stessi piatti di sempre. Proteine ≈175g; per portarle a ≈190g, whey 30g al posto del grana.
           </div>
           <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.6, fontFamily: 'var(--sans)', marginTop: 8 }}>
             Correzione col peso (media a 7 giorni, soglia 0,3 kg a settimana, prima settimana esclusa): se sale, togli il burro di arachidi (≈2270 kcal); se scende, primo a 120g (≈2590 kcal).
@@ -654,7 +654,7 @@ function RicettarioPage() {
       }}>
         <div style={{ fontSize: 10, color: 'var(--fg-3)', letterSpacing: '0.18em', marginBottom: 8 }}>// DISPENSA · CALORIE ZERO</div>
         <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.6, fontFamily: 'var(--sans)' }}>
-          Sale, pepe nero, peperoncino, aglio, cipolla in polvere, curcuma, paprika dolce/affumicata, curry, noce moscata, origano, rosmarino, timo, salvia, basilico, prezzemolo, erba cipollina, limone, aceto di mele, salsa di soia (1 cucchiaino), passata di pomodoro, senape, capperi.
+          Sale, pepe nero, peperoncino, aglio (fresco e in polvere), cipolla in polvere, zenzero in polvere, curcuma, paprika dolce/affumicata, curry, noce moscata, origano, rosmarino, timo, salvia, basilico, prezzemolo, erba cipollina, limone, pepe rosa, aceto di mele, salsa di soia (1 cucchiaino), passata di pomodoro, senape, capperi.
         </div>
       </div>
 
