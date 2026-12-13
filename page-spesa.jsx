@@ -126,6 +126,14 @@ var SPESA_FOTO_NOTE = {
   'edamame-bonduelle-etichetta.jpg': 'Alternativa gia cotta: Bonduelle Legumeria, 3 vaschette',
   'polenta-taragna-molino-rossetto.jpg': 'Alternativa: Molino Rossetto taragna istantanea'
 };
+// Colori dei negozi (14/12/2026). Nessuno dei due marchi pubblica i codici ufficiali:
+// Lidl blu #0050AA e' il colore-tema del negozio Lidl su Everli; giallo #FFF000 e rosso #E60A14 sono i valori piu' citati.
+// Carrefour blu #004A97 (Pantone 286 C) e rosso #DA291C (Pantone 485 C).
+var SPESA_NEGOZI = {
+  C: { nome: 'CARREFOUR', bg: '#004A97', fg: '#FFFFFF', acc: '#DA291C' },
+  L: { nome: 'LIDL', bg: '#0050AA', fg: '#FFF000', acc: '#E60A14' },
+  O: { nome: 'ONLINE', bg: 'transparent', fg: '#a1a1aa', acc: '#6b6b75' }
+};
 // Foto da mostrare per prime quando e' scelto un negozio (la marca che si trova li').
 var SPESA_FOTO_PRIMA = { L: ['fiocchi-milbona-high-protein.jpg'] };
 function spesaFotoNegozio(foto, negozio) {
@@ -260,15 +268,17 @@ function SpesaPage() {
       {/* ── DOVE SONO: Carrefour o Lidl. Un tocco sceglie, un altro tocco sullo stesso toglie la scelta ── */}
       <div style={{ display: 'flex', gap: 8, marginBottom: 12, alignItems: 'center' }}>
         <span style={{ fontSize: 10, color: 'var(--fg-2)', letterSpacing: '0.14em', fontFamily: 'var(--mono)', whiteSpace: 'nowrap' }}>SONO DA</span>
-        {[['C', 'CARREFOUR'], ['L', 'LIDL']].map(function(o) {
-          var on = negozio === o[0];
+        {['C', 'L'].map(function(k) {
+          var n = SPESA_NEGOZI[k];
+          var on = negozio === k;
           return (
-            <button key={o[0]} onClick={function() { scegliNegozio(o[0]); }} style={{
+            <button key={k} onClick={function() { scegliNegozio(k); }} style={{
               flex: 1, padding: '10px 0', cursor: 'pointer',
-              background: on ? '#58ADF7' : 'transparent', color: on ? '#000' : 'var(--fg-2)',
-              border: '1px solid ' + (on ? '#58ADF7' : 'var(--line-2)'),
-              fontFamily: 'var(--display)', fontSize: 12, letterSpacing: '0.08em', fontWeight: 700
-            }}>{o[1]}</button>
+              background: n.bg, color: n.fg,
+              borderTop: '2px solid ' + (on ? '#FFFFFF' : n.bg), borderLeft: '2px solid ' + (on ? '#FFFFFF' : n.bg), borderRight: '2px solid ' + (on ? '#FFFFFF' : n.bg), borderBottom: '4px solid ' + n.acc,
+              opacity: (!negozio || on) ? 1 : 0.35,
+              fontFamily: 'var(--display)', fontSize: 13, letterSpacing: '0.08em', fontWeight: 700
+            }}>{n.nome}{on ? ' ✓' : ''}</button>
           );
         })}
       </div>
@@ -385,7 +395,7 @@ function SpesaPage() {
                     flex: 1, fontSize: 13, fontFamily: 'var(--sans)',
                     color: isChecked ? 'var(--fg-3)' : 'var(--fg-2)',
                     textDecoration: isChecked ? 'line-through' : 'none'
-                  }}>{it[3]}{!negozio && it[2] ? <span style={{ marginLeft: 8, fontSize: 9, letterSpacing: '0.1em', fontFamily: 'var(--mono)', color: '#58ADF7', border: '1px solid #58ADF7', padding: '1px 5px', whiteSpace: 'nowrap' }}>{it[2] === 'C' ? 'CARREFOUR' : it[2] === 'L' ? 'LIDL' : 'ONLINE'}</span> : null}</span>
+                  }}>{it[3]}{!negozio && it[2] ? <span style={{ marginLeft: 8, fontSize: 9, letterSpacing: '0.1em', fontFamily: 'var(--mono)', fontWeight: 700, textDecoration: 'none', display: 'inline-block', color: SPESA_NEGOZI[it[2]].fg, background: SPESA_NEGOZI[it[2]].bg, outline: it[2] === 'O' ? '1px solid ' + SPESA_NEGOZI.O.acc : 'none', borderLeft: '3px solid ' + SPESA_NEGOZI[it[2]].acc, padding: '1px 6px', whiteSpace: 'nowrap' }}>{SPESA_NEGOZI[it[2]].nome}</span> : null}</span>
                   {/* Foto del prodotto: miniatura, si apre a tutto schermo senza spuntare la voce */}
                   {(function() {
                     var f = spesaFotoNegozio(spesaFoto(it[0]), negozio);
