@@ -570,32 +570,32 @@ function tipoColore(tipo) {
 
 // ALTERNATIVE (13/12/2026): per ogni ingrediente, i prodotti che Federico ha in casa e che possono sostituirlo,
 // con il peso esatto e a quante confezioni corrisponde. Dal 13/12/2026 i secondi freschi vanno a CONFEZIONI INTERE.
+// Regola di Federico: la voce "meglio" e' la versione da ricomprare; "da finire" sono le scorte di qualita' minore, da usare man mano che si svuota casa.
 // Ogni riga: [inizio del nome dell'ingrediente, funzione(grammi) -> testo]. Per aggiungere un prodotto basta una riga.
 function altAcqua(g, rapporto) { return Math.round(g * rapporto / 5) * 5; }
-function altPfanni(g) { return g + 'g di polvere, ' + (g * 4) + 'ml di acqua bollente + ' + (Math.round(g * 2.667 / 10) * 10) + 'ml fredda'; }
 function altFette(n) { var m = Math.round(n * 2) / 2; return Math.floor(m) + (m % 1 ? ' fette e mezza' : ' fette'); }
 function altPrimi(g) { return 'altro primo che hai, sempre ' + g + 'g a crudo: pasta integrale, grano saraceno, quinoa, orzo precotto'; }
 var ALTERNATIVE = [
-  [/^Tempeh/, function(g) { return ['Tempeh', '1 confezione Vemondo da 150g (2 panetti da 75g) · Seitan Bio Vemondo: 1 confezione da 200g · Tofu Smoked Vemondo: 1 confezione da 180g']; }],
-  [/^Tofu/, function(g) { return ['Tofu', '1 confezione Tofu Smoked Vemondo da 180g; e gia salato: niente salsa di soia · Tempeh: 1 confezione da 150g · Seitan: 1 confezione da 200g']; }],
-  [/^Edamame/, function(g) { return ['Edamame', 'Bonduelle sottovuoto ' + g + 'g = 3 vaschette (195g) + 5g · Carrefour Bio in lattina ' + g + 'g sgocciolati = 1 lattina (140g) + 60g · cannellini o altri legumi in barattolo 240g sgocciolati']; }],
-  [/^(Lenticchie|Ceci|Borlotti)/, function(g) { return ['Legumi', 'lenticchie, ceci o borlotti: ' + g + 'g sgocciolati, cioe 1 barattolo da 400g']; }],
+  [/^Tempeh/, function(g) { return ['Tempeh', 'meglio: tempeh Vemondo, 1 confezione da 150g (2 panetti da 75g) · da finire: seitan Bio Vemondo, 1 confezione da 200g']; }],
+  [/^Tofu/, function(g) { return ['Tofu', 'tofu Smoked Vemondo, 1 confezione da 180g; e gia salato: niente salsa di soia · da finire: seitan Bio Vemondo, 1 confezione da 200g']; }],
+  [/^Edamame/, function(g) { return ['Edamame', 'meglio: Orogel surgelati ' + g + 'g · di scorta: Bonduelle sottovuoto, 3 vaschette (195g) + 5g; Carrefour Bio in lattina, 1 lattina (140g) + 60g; cannellini in barattolo, 240g sgocciolati']; }],
+  [/^(Lenticchie|Ceci|Borlotti)/, function(g) { return ['Legumi', 'lenticchie, ceci o borlotti si equivalgono: ' + g + 'g sgocciolati, cioe 1 barattolo da 400g']; }],
   [/^Albume 500g/, function(g) { return ['Albume', '1 brick da 500g · oppure 2 uova medie + 250g di albume · oppure 4 uova']; }],
   [/^Uova 2 medie \+ Albume 250g/, function(g) { return ['Uova', 'albume 500g = 1 brick · oppure 4 uova']; }],
-  [/^Mozzarella/, function(g) { return ['Mozzarella', 'High Protein Lidl: 2 buste (100g sgocciolati l\'una) · Santa Lucia La Leggera: 2 mozzarelle da 125g']; }],
-  [/^Fiocchi di latte/, function(g) { return ['Fiocchi di latte', 'Bayernland o Milbona High Protein: 2 vaschette da 150g']; }],
-  [/^Skyr/, function(g) { return ['Skyr', 'Skyr Danone 0%: 2 vasetti da 150g']; }],
-  [/^Yogurt greco/, function(g) { return ['Yogurt', 'Delta 0% o Zorbas 0%: ' + g + 'g = 1 vasetto · Skyr Danone 0% ' + g + 'g = 1 vasetto']; }],
-  [/^Pane integrale/, function(g) { return ['Pane', 'Pan Bauletto Lidl o 8 cereali U!: ' + g + 'g = ' + Math.round(g / 25) + ' fette · pane integrale Carrefour o Filone Rustico: ' + g + 'g pesati · Fette Integrali Mulino Bianco: ' + Math.round(g * 0.65) + 'g = ' + altFette(g * 0.65 / 8.8)]; }],
+  [/^Mozzarella/, function(g) { return ['Mozzarella', 'meglio: High Protein Lidl, 2 buste (100g sgocciolati l\'una) · da finire: Santa Lucia La Leggera, 2 mozzarelle da 125g']; }],
+  [/^Fiocchi di latte/, function(g) { return ['Fiocchi di latte', 'meglio: Bayernland, 2 vaschette da 150g · da finire: Milbona High Protein, 2 vaschette da 150g']; }],
+  [/^Skyr/, function(g) { return ['Skyr', 'Skyr Danone 0%, 2 vasetti da 150g']; }],
+  [/^Yogurt greco/, function(g) { return ['Yogurt', 'meglio: Delta 0%, ' + g + 'g = 1 vasetto · da finire: Zorbas 0%, 1 vasetto · va bene anche: Skyr Danone 0%, 1 vasetto']; }],
+  [/^Pane integrale/, function(g) { return ['Pane', 'meglio: Pan Bauletto Certossa Lidl, ' + g + 'g = ' + Math.round(g / 25) + ' fette · da finire: pane integrale Carrefour o Filone Rustico, ' + g + 'g pesati; 8 cereali U!, ' + Math.round(g / 25) + ' fette · oppure Fette Integrali Mulino Bianco, ' + Math.round(g * 0.65) + 'g = ' + altFette(g * 0.65 / 8.8)]; }],
   [/^Cracker/, function(g) { return ['Cracker', 'Galbusera Piu Integrali: ' + g + 'g = ' + Math.round(g / 7.6) + ' cracker (7,6g l\'uno; nel pacchetto ce ne sono 5)']; }],
-  [/^Cereali da colazione/, function(g) { return ['Cereali', 'Honey Hoops, Choco Balls o Choco Rice: ' + g + 'g, stesso peso per tutti e tre']; }],
-  [/^Polenta Valsugana Integrale/, function(g) { return ['Polenta', 'La Taragna Valsugana ' + g + 'g in ' + altAcqua(g, 4.5625) + 'ml · La 5 Cereali ' + g + 'g in ' + altAcqua(g, 4.2857) + 'ml · Molino Rossetto taragna ' + g + 'g, acqua 4 volte il volume della farina · Pure Pfanni ' + altPfanni(g)]; }],
-  [/^Polenta taragna/, function(g) { return ['Polenta', 'Valsugana Integrale ' + g + 'g in ' + altAcqua(g, 3.9375) + 'ml · La 5 Cereali ' + g + 'g in ' + altAcqua(g, 4.2857) + 'ml · Pure Pfanni ' + altPfanni(g)]; }],
-  [/^Pure Pfanni/, function(g) { return ['Pure', 'polenta Valsugana Integrale ' + g + 'g in ' + altAcqua(g, 3.9375) + 'ml · La Taragna ' + g + 'g in ' + altAcqua(g, 4.5625) + 'ml · La 5 Cereali ' + g + 'g in ' + altAcqua(g, 4.2857) + 'ml']; }],
+  [/^Cereali da colazione/, function(g) { return ['Cereali', 'da finire: Honey Hoops, Choco Balls o Choco Rice, ' + g + 'g, stesso peso per tutti e tre']; }],
+  [/^Polenta Valsugana Integrale/, function(g) { return ['Polenta', 'meglio: Valsugana Integrale, ' + g + 'g in ' + altAcqua(g, 3.9375) + 'ml · da finire: La Taragna Valsugana ' + g + 'g in ' + altAcqua(g, 4.5625) + 'ml; Molino Rossetto taragna ' + g + 'g, acqua 4 volte il volume della farina; La 5 Cereali ' + g + 'g in ' + altAcqua(g, 4.2857) + 'ml']; }],
+  [/^Polenta taragna/, function(g) { return ['Polenta', 'questa cena serve a finire le taragne (Valsugana o Molino Rossetto) · poi: Valsugana Integrale ' + g + 'g in ' + altAcqua(g, 3.9375) + 'ml · da finire per ultima: La 5 Cereali ' + g + 'g in ' + altAcqua(g, 4.2857) + 'ml']; }],
+  [/^Pure Pfanni/, function(g) { return ['Pure', 'al posto del pure: polenta Valsugana Integrale ' + g + 'g in ' + altAcqua(g, 3.9375) + 'ml']; }],
   [/^(Sorgo|Grano saraceno|Quinoa|Orzo|Pasta integrale)/, function(g) { return ['Primo', altPrimi(g)]; }],
-  [/^Funghi/, function(g) { return ['Funghi', 'porcini a cubetti Bosco Reale o champignon a fette Asiago Food: ' + g + 'g, stesso peso']; }],
-  [/^Carciofi/, function(g) { return ['Carciofi', 'Orogel TantoCuore o Casa Ottaviani: ' + g + 'g, stesso peso']; }],
-  [/^(Spinaci|Bieta|Erbette)/, function(g) { return ['Verdura a foglia', 'spinaci U!, bieta erbetta Orogel o erbette campagnole Lidl: ' + g + 'g, stesso peso']; }],
+  [/^Funghi/, function(g) { return ['Funghi', 'porcini a cubetti Bosco Reale o champignon a fette Asiago Food si equivalgono: ' + g + 'g']; }],
+  [/^Carciofi/, function(g) { return ['Carciofi', 'Orogel TantoCuore o Casa Ottaviani si equivalgono: ' + g + 'g']; }],
+  [/^(Spinaci|Bieta|Erbette)/, function(g) { return ['Verdura a foglia', 'spinaci U!, bieta erbetta Orogel o erbette campagnole Lidl si equivalgono: ' + g + 'g']; }],
 ];
 function alternativePer(ing) {
   var out = [];
@@ -613,7 +613,7 @@ function Alternative(props) {
   if (alt.length === 0) return null;
   return (
     <div style={{ flexBasis: '100%', borderLeft: '2px solid var(--line-2)', paddingLeft: 12, margin: props.compatto ? '2px 0 0' : '-2px 0 12px' }}>
-      <div style={{ fontSize: 9, letterSpacing: '0.16em', fontFamily: 'var(--mono)', color: '#FFB84D', marginBottom: 3 }}>ALTERNATIVE CON QUELLO CHE HAI IN CASA</div>
+      <div style={{ fontSize: 9, letterSpacing: '0.16em', fontFamily: 'var(--mono)', color: '#FFB84D', marginBottom: 3 }}>ALTERNATIVE · PRIMA LA VERSIONE MIGLIORE, POI QUELLE DA FINIRE</div>
       {alt.map(function(a, i) {
         return (
           <div key={i} style={{ fontSize: 11.5, color: 'var(--fg-2)', fontFamily: 'var(--sans)', lineHeight: 1.55 }}>

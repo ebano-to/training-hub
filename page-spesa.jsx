@@ -16,18 +16,18 @@ var SPESA_DATA = [
     ['Erbe fresche (basilico, prezzemolo, salvia, erba cipollina)', '1 vasetto o mazzetto ciascuna', '1 vasetto o mazzetto ciascuna'],
   ]},
   { code: 'LATTICINI_FRESCO', title: 'Latticini e Fresco', color: '#FFB84D', items: [
-    ['Yogurt Greco 0%', '10 vasetti da 150g', '14 vasetti da 150g'],
+    ['Yogurt greco 0% (meglio Delta; va bene Zorbas)', '10 vasetti da 150g', '14 vasetti da 150g'],
     ['Albume liquido', '2 kg (4 brick da 500g)', '3 kg (6 brick da 500g)'],
     ['Uova medie', '8', '8'],
     ['Mozzarella High Protein (Lidl) o Santa Lucia La Leggera', '4 buste High Protein, oppure 4 mozzarelle da 125g', '4 buste High Protein, oppure 4 mozzarelle da 125g'],
-    ['Skyr bianco 0%', '4 vasetti da 150g', '4 vasetti da 150g'],
-    ['Fiocchi di latte', '4 vaschette da 150g', '4 vaschette da 150g'],
+    ['Skyr bianco 0% (Danone)', '4 vasetti da 150g', '4 vasetti da 150g'],
+    ['Fiocchi di latte (meglio Bayernland; va bene Milbona High Protein)', '4 vaschette da 150g', '4 vaschette da 150g'],
     ['Grana / parmigiano', '420g (3 buste da 200g, ne avanza)', '420g (3 buste da 200g, ne avanza)'],
-    ['Burro di arachidi', '240g', '420g'],
+    ['Burro di arachidi 100% arachidi (Bulk)', '240g', '420g'],
   ]},
   { code: 'PROTEINE_VEG', title: 'Proteine Vegetali', color: '#58ADF7', items: [
-    ['Tempeh', '4 confezioni da 150g (Mar e Ven)', '4 confezioni da 150g (Mar e Ven)'],
-    ['Tofu', '2 confezioni da 180g', '2 confezioni da 180g'],
+    ['Tempeh (Vemondo bio, Lidl)', '4 confezioni da 150g (Mar e Ven)', '4 confezioni da 150g (Mar e Ven)'],
+    ['Tofu (Vemondo bio, Lidl: affumicato o al naturale)', '2 confezioni da 180g', '2 confezioni da 180g'],
   ]},
   { code: 'LEGUMI', title: 'Legumi (barattolo/precotti)', color: '#39E75F', items: [
     ['Lenticchie precotte', '2 barattoli da 400g', '2 barattoli da 400g'],
@@ -35,13 +35,13 @@ var SPESA_DATA = [
     ['Fagioli borlotti precotti', '2 barattoli da 400g', '2 barattoli da 400g'],
   ]},
   { code: 'PANE_CEREALI_PRIMI', title: 'Pane, Cereali e Primi', color: '#FFB84D', items: [
-    ['Pane integrale', '2,2 kg (88 fette; 6 conf. da 400g, da congelare)', '1,4 kg (56 fette; 4 conf. da 400g, da congelare)'],
+    ['Pane integrale (meglio Pan Bauletto Certossa, Lidl)', '2,2 kg (88 fette; 6 conf. da 400g, da congelare)', '1,4 kg (56 fette; 4 conf. da 400g, da congelare)'],
     ['Cracker integrali poco salati (Galbusera Piu Integrali)', '1 confezione da 380g (ne servono 32 cracker)', null],
-    ['Cereali da colazione (corn flakes o avena)', '500g', null],
-    ['Pasta integrale', '1,1 kg (3 pacchi da 500g)', '600g (2 pacchi da 500g)'],
+    ['Cereali da colazione (vanno bene i Crownfield)', '500g', null],
+    ['Pasta integrale (Girolomoni)', '1,1 kg (3 pacchi da 500g)', '600g (2 pacchi da 500g)'],
     ['Grano saraceno decorticato', '660g (2 conf. da 500g)', '400g (1 conf. da 500g)'],
     ['Sorgo in chicchi', '700g', '400g'],
-    ['Orzo perlato', '300g', '200g'],
+    ['Orzo perlato (anche precotto, 10 minuti)', '300g', '200g'],
     ['Quinoa', '700g (3 buste da 300g)', '400g (2 buste da 300g)'],
     ['Polenta Valsugana Integrale', '660g (2 conf. da 330g)', '400g (2 conf. da 330g)'],
     ['Polenta Valsugana Taragna', '300g (1 conf.)', '200g (1 conf.)'],
@@ -56,8 +56,8 @@ var SPESA_DATA = [
     ['Edamame Orogel surgelati (busta 330g)', '400g (2 buste)', '400g (2 buste)'],
   ]},
   { code: 'DISPENSA', title: 'Dispensa (verifica scorte)', color: '#6b6b75', items: [
-    ['Marmellata', '660g (2 vasetti)', null],
-    ['Whey protein isolate', '600g', '560g'],
+    ['Marmellata (Fiordifrutta Rigoni)', '660g (2 vasetti)', null],
+    ['Whey protein isolate (solo siero isolato, senza aminoacidi aggiunti)', '600g', '560g'],
     ['Olio EVO', '280g', '280g'],
     ['Polpa fine o passata di pomodoro', '2 brick da 390g (aperta dura 3-4 giorni in frigo)', '2 brick da 390g (aperta dura 3-4 giorni in frigo)'],
     ['Salsa di soia', '1 bottiglietta', '1 bottiglietta'],
@@ -87,13 +87,30 @@ var SPESA_FOTO = [
   ['Polpa fine', ['polpa-valfrutta-fronte.jpg', 'polpa-valfrutta-etichetta.jpg']],
   ['Punte di asparagi', ['asparagi-carrefour-fronte.jpg', 'asparagi-carrefour-etichetta.jpg']],
   ['Grana', ['grana-antichi-maestri.jpg']],
-  ['Pane integrale', ['pan-bauletto-integrale-fronte.jpg', 'pan-bauletto-integrale-etichetta.jpg']],
+  ['Pane integrale', ['pan-bauletto-integrale-fronte.jpg', 'pan-bauletto-integrale-etichetta.jpg', 'pane-integrale-carrefour.jpg']],
+  ['Yogurt greco', ['yogurt-delta.jpg', 'yogurt-zorbas.jpg']],
+  ['Skyr', ['skyr-danone.jpg']],
+  ['Fiocchi di latte', ['fiocchi-bayernland.jpg', 'fiocchi-milbona-high-protein.jpg']],
+  ['Mozzarella', ['mozzarella-high-protein-lidl.jpg', 'mozzarella-santa-lucia-leggera.jpg']],
+  ['Burro di arachidi', ['burro-arachidi-bulk.jpg']],
+  ['Tempeh', ['tempeh-vemondo.jpg']],
+  ['Tofu', ['tofu-smoked-vemondo.jpg']],
+  ['Lenticchie', ['lenticchie-carrefour-bio.jpg']],
+  ['Ceci', ['ceci-u.jpg']],
+  ['Fagioli borlotti', ['borlotti-carrefour-bio.jpg']],
+  ['Cracker', ['cracker-galbusera-piu-integrali.jpg']],
+  ['Cereali da colazione', ['cereali-honey-hoops.jpg', 'cereali-choco-balls.jpg', 'cereali-choco-rice.jpg']],
+  ['Orzo', ['orzo-precotto-carrefour.jpg']],
   ['Pure Pfanni', ['pure-pfanni-fronte.jpg', 'pure-pfanni-etichetta.jpg']],
   ['Polenta Valsugana Integrale', ['polenta-valsugana-integrale.jpg']],
   ['Polenta Valsugana Taragna', ['polenta-valsugana-taragna.jpg', 'polenta-taragna-molino-rossetto.jpg']],
   ['Salsa di soia', ['salsa-di-soia.jpg']],
 ];
 var SPESA_FOTO_NOTE = {
+  'pane-integrale-carrefour.jpg': 'Alternativa: pane integrale Carrefour Classic (va pesato)',
+  'yogurt-zorbas.jpg': 'Alternativa: Zorbas 0% bio',
+  'fiocchi-milbona-high-protein.jpg': 'Alternativa: Milbona High Protein',
+  'mozzarella-santa-lucia-leggera.jpg': 'Alternativa: Santa Lucia La Leggera, 2 pezzi a pasto',
   'funghi-asiago-food-etichetta.jpg': 'Alternativa: champignon a fette Asiago Food',
   'carciofi-orogel-fronte.jpg': 'Alternativa: Orogel TantoCuore',
   'carciofi-orogel-etichetta.jpg': 'Alternativa: Orogel TantoCuore',
@@ -364,7 +381,7 @@ function SpesaPage() {
             {SPESA_FOTO_NOTE[zoom.foto[zoom.i]] ? ' · ' + SPESA_FOTO_NOTE[zoom.foto[zoom.i]] : ''}
           </div>
           <img src={'spesa-foto/' + zoom.foto[zoom.i]} alt={zoom.nome}
-            style={{ maxWidth: '96vw', maxHeight: '76vh', objectFit: 'contain', background: '#fff' }} />
+            style={{ height: '76vh', maxWidth: '96vw', objectFit: 'contain', background: '#fff' }} />
           <div style={{ display: 'flex', gap: 10, marginTop: 12 }}>
             {zoom.foto.length > 1 && (
               <button onClick={function(e) { e.stopPropagation(); setZoom({ foto: zoom.foto, i: (zoom.i + zoom.foto.length - 1) % zoom.foto.length, nome: zoom.nome }); }}
