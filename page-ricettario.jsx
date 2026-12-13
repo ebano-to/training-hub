@@ -127,7 +127,7 @@ var RICETTARIO = [
     { type: 'PRANZO', name: 'Bowl di quinoa con tempeh teriyaki e zucchine',
       ing: 'Quinoa 200g · Tempeh 200g · Zucchine 200g · Grana 30g · EVO 10g',
       steps: [
-        'Sciacqua la quinoa (toglie l\'amaro). Cuoci in acqua salata 12-13 min, scola, sgrana con forchetta.',
+        'Sciacqua la quinoa (toglie l\'amaro). Cuoci in acqua salata 15 min dalla bollitura (tempo della confezione Carrefour), scola, sgrana con forchetta.',
         'Tempeh a cubetti 1.5cm. Marinatura: 1 cucchiaino soia + 1 aceto di mele + zenzero + aglio in polvere.',
         'Padella ben calda: rosola tempeh 3 min per lato — scuro e croccante. Togli.',
         'Stessa padella: zucchine a mezzaluna, sale, timo, fuoco vivo 3 min. Bowl: quinoa ancora calda mescolata col grana 30g grattugiato (si scioglie e la lega), zucchine e tempeh sopra. EVO 10g e limone sulle zucchine.',
@@ -140,7 +140,7 @@ var RICETTARIO = [
     { type: 'CENA', name: 'Polenta taragna con quark (o skyr) montato alle erbe e asparagi',
       ing: 'Polenta taragna 150g (Valsugana La Taragna oppure Molino Rossetto istantanea) · Quark magro oppure skyr bianco 200g · Punte di asparagi surgelate 200g · EVO 10g',
       steps: [
-        'Valsugana La Taragna: 685ml acqua salata a bollore, versa 150g, mescola 8 min. Molino Rossetto Taragna istantanea: ~600ml, 5 min.',
+        'Valsugana La Taragna: 685ml acqua salata a bollore, versa 150g, mescola 8 min. Molino Rossetto Taragna istantanea: l\'etichetta da solo i volumi, 1 parte di farina e 4 d\'acqua. Versa la farina pesata in un bicchiere per vedere quanto volume occupa, usa 4 volte quel volume d\'acqua, 5 min.',
         'Quark magro o skyr bianco (200g, quello che trovi: sono alternativi) + sale + pepe nero + erba cipollina + scorza di limone. Mescola con la forchetta finche e soffice e cremoso.',
         'Punte di asparagi surgelate (200g): in acqua bollente salata 7-8 min da quando riprende il bollore, poi scola. Devono restare sode.',
         'Polenta calda, cucchiaiate di quark montato sopra, asparagi di lato conditi con l\'olio (10g) e limone.',
@@ -192,7 +192,7 @@ var RICETTARIO = [
     { type: 'CENA', name: 'Quinoa con fiocchi di latte all\'erba cipollina e lattughino',
       ing: 'Quinoa 150g · Fiocchi di latte 200g · Lattughino 100g · EVO 10g',
       steps: [
-        'Sciacqua la quinoa (toglie l\'amaro). Cuoci in acqua salata 12-13 min, scola, sgrana con la forchetta e lasciala intiepidire.',
+        'Sciacqua la quinoa (toglie l\'amaro). Cuoci in acqua salata 15 min dalla bollitura (tempo della confezione Carrefour), scola, sgrana con la forchetta e lasciala intiepidire.',
         'Fiocchi di latte (200g) + pepe nero + erba cipollina + scorza di limone + paprika affumicata. Mescola delicatamente.',
         'Lattughino (100g, una busta): lava, condisci con EVO 10g + limone + sale + pepe.',
         'Lattughino nel piatto, quinoa sopra, fiocchi conditi in cima.',
@@ -312,7 +312,7 @@ var RICETTARIO_RIPOSO = [
     { type: 'PRANZO', name: 'Bowl di quinoa con tempeh teriyaki e zucchine',
       ing: 'Quinoa 100g · Tempeh 200g · Zucchine 200g · Grana 30g · EVO 10g',
       steps: [
-        'Sciacqua la quinoa (toglie l\'amaro). Cuoci in acqua salata 12-13 min, scola, sgrana con forchetta.',
+        'Sciacqua la quinoa (toglie l\'amaro). Cuoci in acqua salata 15 min dalla bollitura (tempo della confezione Carrefour), scola, sgrana con forchetta.',
         'Tempeh a cubetti 1.5cm. Marinatura: 1 cucchiaino soia + 1 aceto di mele + zenzero + aglio in polvere.',
         'Padella ben calda: rosola tempeh 3 min per lato — scuro e croccante. Togli.',
         'Stessa padella: zucchine a mezzaluna, sale, timo, fuoco vivo 3 min. Bowl: quinoa ancora calda mescolata col grana 30g grattugiato (si scioglie e la lega), zucchine e tempeh sopra. EVO 10g e limone sulle zucchine.',
@@ -322,7 +322,7 @@ var RICETTARIO_RIPOSO = [
     { type: 'CENA', name: 'Polenta taragna con quark (o skyr) montato alle erbe e asparagi',
       ing: 'Polenta taragna 100g (Valsugana La Taragna oppure Molino Rossetto istantanea) · Quark magro oppure skyr bianco 200g · Punte di asparagi surgelate 200g · EVO 10g',
       steps: [
-        'Valsugana La Taragna: 455ml acqua salata a bollore, versa 100g, mescola 8 min. Molino Rossetto Taragna istantanea: ~400ml, 5 min.',
+        'Valsugana La Taragna: 455ml acqua salata a bollore, versa 100g, mescola 8 min. Molino Rossetto Taragna istantanea: l\'etichetta da solo i volumi, 1 parte di farina e 4 d\'acqua. Versa la farina pesata in un bicchiere per vedere quanto volume occupa, usa 4 volte quel volume d\'acqua, 5 min.',
         'Quark magro o skyr bianco (200g, quello che trovi: sono alternativi) + sale + pepe nero + erba cipollina + scorza di limone. Mescola con la forchetta finche e soffice e cremoso.',
         'Punte di asparagi surgelate (200g): in acqua bollente salata 7-8 min da quando riprende il bollore, poi scola. Devono restare sode.',
         'Polenta calda, cucchiaiate di quark montato sopra, asparagi di lato conditi con l\'olio (10g) e limone.',
@@ -366,7 +366,7 @@ var RICETTARIO_RIPOSO = [
     { type: 'CENA', name: 'Quinoa con fiocchi di latte all\'erba cipollina e lattughino',
       ing: 'Quinoa 100g · Fiocchi di latte 200g · Lattughino 100g · EVO 10g',
       steps: [
-        'Sciacqua la quinoa (toglie l\'amaro). Cuoci in acqua salata 12-13 min, scola, sgrana con la forchetta e lasciala intiepidire.',
+        'Sciacqua la quinoa (toglie l\'amaro). Cuoci in acqua salata 15 min dalla bollitura (tempo della confezione Carrefour), scola, sgrana con la forchetta e lasciala intiepidire.',
         'Fiocchi di latte (200g) + pepe nero + erba cipollina + scorza di limone + paprika affumicata. Mescola delicatamente.',
         'Lattughino (100g, una busta): lava, condisci con EVO 10g + limone + sale + pepe.',
         'Lattughino nel piatto, quinoa sopra, fiocchi conditi in cima.',
@@ -834,7 +834,7 @@ function RicettarioPage() {
           {isRiposo ? 'GRANA 30g A PRANZO tutti i giorni · Solo 10g EVO per pasto · Spezie, erbe, limone, aceto: liberi' : 'GRANA 30g A PRANZO (giovedi a cena) e nel piano, non un extra · Solo 10g EVO per pasto · Spezie, erbe, limone, aceto: liberi'}<br/>
           Legumi: 1 barattolo da 400g scolato ≈ 240g = porzione intera (80g secchi)<br/>
           {isRiposo
-            ? 'Dosi per 100g: Pure Pfanni 400+270ml (1 busta + 25g) · Valsugana Integrale 395ml · La Taragna 455ml · Molino Rossetto ~400ml'
+            ? 'Dosi per 100g: Pure Pfanni 400+270ml (1 busta + 25g) · Valsugana Integrale 395ml · La Taragna 455ml · Molino Rossetto: acqua 4 volte il volume della farina'
             : 'Pure Pfanni fiocchi (senza latte), solo acqua: 150g → 600+400ml · 180g → 720+480ml · 200g → 800+530ml. Meno acqua = pure piu denso, i carbo non cambiano'}
         </div>
       </div>
