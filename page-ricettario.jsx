@@ -9,10 +9,10 @@ var RICETTARIO = [
     { type: 'SPUNTINO MATTUTINO', name: 'Cracker e frutta',
       ing: 'Cracker non salati in superficie 30g · Frutta fresca o fruttino 150g', steps: [], tip: '' },
     { type: 'PRANZO · DA UFFICIO', name: 'Sorgo al limone con frittata al curry e grana',
-      ing: 'Sorgo 200g · Albume 500g · Spinaci surgelati 200g · Grana 30g · EVO 10g',
+      ing: 'Sorgo 200g · Albume 500g · Bieta erbetta o spinaci surgelati 200g · Grana 30g · EVO 10g',
       steps: [
-        'Domenica sera, mentre il sorgo si raffredda: schiaccia uno spicchio d\'aglio in padella antiaderente calda, butta gli spinaci surgelati con un pizzico di sale: 5-6 min a fuoco vivo, finche l\'acqua e evaporata.',
-        'Versa i 500g di albume sugli spinaci. Curry (o curcuma + pepe nero), sale. Copri, fuoco medio 5 min — con 500g la frittata e piu spessa. Falla raffreddare e tagliala a spicchi.',
+        'Domenica sera, mentre il sorgo si raffredda: schiaccia uno spicchio d\'aglio in padella antiaderente calda, butta la bieta (o gli spinaci) ancora surgelata: 5-6 min a fuoco vivo, finche l\'acqua e evaporata.',
+        'Versa i 500g di albume sulla verdura. Curry (o curcuma + pepe nero). Poco sale: l\'albume in brick ne ha gia 2g ogni 500g. Copri, fuoco medio 5 min — con 500g la frittata e piu spessa. Falla raffreddare e tagliala a spicchi.',
         'Nel contenitore: la porzione di sorgo del lunedi, mezzo limone spremuto, grana 30g grattugiato, EVO 10g, la frittata sopra. Chiudi e metti in frigo.',
         'In ufficio: 1-2 min al microonde col coperchio appoggiato, non chiuso. E buono anche a temperatura ambiente. Se non hai ancora il sorgo: riso integrale Scotti, stessi grammi, 10 min.',
       ],
@@ -21,20 +21,20 @@ var RICETTARIO = [
       ing: 'Pane integrale 100g (4 fette) · Marmellata 30g (1 cucchiaio)', steps: [], tip: '60 minuti prima dell\'allenamento' },
     { type: 'POST-ALLENAMENTO', name: 'Whey isolate',
       ing: 'Whey protein isolate 30g (1 porzione)', steps: [], tip: 'subito dopo l\'allenamento' },
-    { type: 'CENA', name: 'Farro con ragu di lenticchie al rosmarino e funghi trifolati',
-      ing: 'Farro decorticato (integrale) 150g · Lenticchie precotte 240g (1 barattolo scolato) · Funghi champignon surgelati 200g · EVO 10g',
+    { type: 'CENA', name: 'Grano saraceno ai porcini con lenticchie al rosmarino',
+      ing: 'Grano saraceno 150g · Lenticchie precotte 240g (1 barattolo scolato) · Funghi porcini surgelati 200g · EVO 10g',
       steps: [
-        'Farro decorticato (integrale) gia cotto sabato, la porzione del lunedi (vedi PREPARAZIONE DEL WEEKEND in cima): toglilo dal frigo. Finche hai in casa il farro perlato: stessi grammi, cottura da confezione.',
-        'Padella: aglio + rosmarino 30s. Lenticchie (barattolo intero, scolato e sciacquato), 3 cucchiai passata, peperoncino. 3-4 min, schiaccia un po\' col cucchiaio.',
-        'Aggiungi il farro al ragu con un goccio d\'acqua: 2 min a fuoco medio, si scalda e prende il sugo.',
-        'Funghi champignon surgelati (200g): in un\'altra padella da congelati con uno spicchio d\'aglio e meta dell\'olio, 10 min a fuoco medio. Sale, pepe e prezzemolo a fine cottura.',
-        'Farro e lenticchie nel piatto, funghi di lato, il resto dell\'olio a crudo (10g in tutto).',
+        'Grano saraceno (150g): sciacqualo, tostalo 2 min in un pentolino asciutto, poi coprilo di acqua bollente salata e cuoci 12 min. Niente ammollo. Scola: i chicchi devono restare interi.',
+        'Padella: aglio + rosmarino 30s. Lenticchie (barattolo intero, scolato e sciacquato), 3 cucchiai di polpa di pomodoro, peperoncino. 3-4 min, schiaccia un po\' col cucchiaio.',
+        'Funghi porcini a cubetti surgelati (200g): in un\'altra padella da congelati con uno spicchio d\'aglio e meta dell\'olio, 8-10 min a fuoco vivo: devono asciugarsi e dorare. Sale, pepe e prezzemolo a fine cottura. Vanno bene anche gli champignon a fette.',
+        'Versa il grano saraceno nelle lenticchie, 1 min a fuoco medio: prende il sugo.',
+        'Nel piatto grano saraceno e lenticchie, porcini sopra, il resto dell\'olio a crudo (10g in tutto).',
       ],
-      tip: 'Farro e lenticchie e una zuppa asciutta classica. Schiacciare meta lenticchie col cucchiaio fa la cremina che lega i chicchi.' },
+      tip: 'Grano saraceno e funghi stanno bene insieme: il chicco tostato sa di nocciola e il porcino lo completa. Le lenticchie schiacciate fanno la cremina che lega.' },
   ]},
   { day: 'MARTEDI', schema: 'PRANZO 150g · CENA 180g', kcal: 3200, color: '#FFB84D', meals: [
     { type: 'COLAZIONE', name: 'Pane integrale, burro di arachidi e marmellata',
-      ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g · Marmellata 30g (1 cucchiaio)', steps: [], tip: 'in alternativa al pane: 65g di fette biscottate integrali (7-8 fette, pesale)' },
+      ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g · Marmellata 30g (1 cucchiaio)', steps: [], tip: 'in alternativa al pane: 65g di fette biscottate integrali (Mulino Bianco Fette Integrali: 7 fette e mezza)' },
     { type: 'SPUNTINO MATTUTINO', name: 'Yogurt greco, frutta e cereali',
       ing: 'Yogurt greco 0% 150g · Frutta fresca o fruttino 150g · Cereali da colazione 50g', steps: [], tip: '' },
     { type: 'PRANZO · DA UFFICIO', name: 'Sorgo con tempeh alla pizzaiola e peperoni',
@@ -42,7 +42,7 @@ var RICETTARIO = [
       steps: [
         'Lunedi sera: tempeh a fette di mezzo centimetro. Padella ben calda: rosola 2-3 min per lato finche e dorato. Togli.',
         'Stessa padella: peperoni a listarelle + aglio, sale, origano. 4 min fuoco vivo (croccanti).',
-        'Rimetti il tempeh, 2 cucchiai passata, capperi. 1 min.',
+        'Rimetti il tempeh, 2 cucchiai di polpa di pomodoro, capperi. 1 min.',
         'Nel contenitore: la porzione di sorgo del martedi (cotto domenica), EVO 10g, pizzaiola sopra, grana 30g a scaglie. Chiudi e metti in frigo.',
         'In ufficio: 2 min al microonde col coperchio appoggiato, mescola a meta. Finche hai in casa il farro perlato puoi usarlo al posto del sorgo: stessi grammi.',
       ],
@@ -52,7 +52,7 @@ var RICETTARIO = [
     { type: 'CENA', name: 'Polenta con mozzarella filante e carciofi',
       ing: 'Polenta Valsugana Integrale 180g · Mozzarella light 200g · Carciofi a spicchi surgelati 200g · EVO 10g',
       steps: [
-        'Carciofi a spicchi surgelati Orogel TantoCuore (200g): in padella da congelati con meta dell\'olio, due cucchiai d\'acqua, uno spicchio d\'aglio e un pizzico di sale. Coperti, 8 min girando spesso. Prezzemolo a fine cottura.',
+        'Carciofi a spicchi surgelati (200g): in padella da congelati con meta dell\'olio, due cucchiai d\'acqua, uno spicchio d\'aglio e un pizzico di sale. Coperti, 8 min girando spesso. Prezzemolo a fine cottura.',
         'Intanto la polenta. Valsugana Integrale: 710ml acqua salata a bollore, versa 180g a pioggia, mescola 8 min. (Classica: 720ml.)',
         'Mozzarella a fette sui carciofi caldi, copri 1 min — si ammorbidisce e fila.',
         'Polenta nel piatto, carciofi e mozzarella sopra. Il resto dell\'olio (10g in tutto), pepe nero.',
@@ -66,13 +66,13 @@ var RICETTARIO = [
       ing: 'Whey protein isolate 30g (1 porzione)', steps: [], tip: 'subito dopo l\'allenamento' },
     { type: 'SPUNTINO MATTUTINO', name: 'Cracker e frutta',
       ing: 'Cracker non salati in superficie 30g · Frutta fresca o fruttino 150g', steps: [], tip: '' },
-    { type: 'PRANZO · DA UFFICIO', name: 'Pasta e ceci risottata con spinaci e peperoncino',
-      ing: 'Pasta integrale 200g · Ceci precotti 240g (1 barattolo scolato) · Spinaci surgelati 200g · Grana 30g · EVO 10g',
+    { type: 'PRANZO · DA UFFICIO', name: 'Pasta e ceci risottata con erbette e peperoncino',
+      ing: 'Pasta integrale 200g · Ceci precotti 240g (1 barattolo scolato) · Erbette campagnole o spinaci surgelati 200g · Grana 30g · EVO 10g',
       steps: [
-        'Martedi sera: cuoci la pasta 1 minuto in meno del tempo indicato (Girolomoni: 7 min invece di 8), cosi il giorno dopo non e scotta. A 3 min dalla fine butta gli spinaci surgelati nella stessa pentola.',
+        'Martedi sera: cuoci la pasta 1 minuto in meno del tempo indicato (Girolomoni: 7 min invece di 8), cosi il giorno dopo non e scotta. Dopo 2 min di cottura butta nella stessa pentola le erbette (o gli spinaci) ancora surgelate.',
         'Padella: aglio + peperoncino 30s. Meta ceci (120g), schiacciali con forchetta. 1 mestolo acqua di cottura.',
         'Aggiungi i ceci interi rimasti.',
-        'Scola pasta e spinaci (tieni un po\' d\'acqua), versa in padella. Manteca 1 min a fuoco vivo. EVO 10g, grana 30g grattugiato, pepe.',
+        'Scola pasta e verdura (tieni un po\' d\'acqua), versa in padella. Manteca 1 min a fuoco vivo. EVO 10g, grana 30g grattugiato, pepe.',
         'Nel contenitore con due cucchiai d\'acqua di cottura in piu: raffreddando la pasta asciuga. Chiudi e metti in frigo. In ufficio: 2 min al microonde col coperchio appoggiato, mescola a meta: torna cremosa.',
       ],
       tip: 'Schiacciare meta ceci e il segreto della risottatura — il grana a fine cottura la completa.' },
@@ -92,7 +92,7 @@ var RICETTARIO = [
   ]},
   { day: 'GIOVEDI', schema: 'PRANZO 150g SOLO PRIMO (13:00) · CENA 200g', kcal: 3200, color: '#58ADF7', meals: [
     { type: 'COLAZIONE', name: 'Pane integrale, burro di arachidi e marmellata',
-      ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g · Marmellata 30g (1 cucchiaio)', steps: [], tip: 'in alternativa al pane: 65g di fette biscottate integrali (7-8 fette, pesale)' },
+      ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g · Marmellata 30g (1 cucchiaio)', steps: [], tip: 'in alternativa al pane: 65g di fette biscottate integrali (Mulino Bianco Fette Integrali: 7 fette e mezza)' },
     { type: 'SPUNTINO MATTUTINO', name: 'Yogurt greco, frutta e cereali',
       ing: 'Yogurt greco 0% 150g · Frutta fresca o fruttino 150g · Cereali da colazione 50g', steps: [], tip: '' },
     { type: 'PRANZO 13:00 · DA UFFICIO', name: 'Orzotto alla curcuma',
@@ -111,7 +111,7 @@ var RICETTARIO = [
       ing: 'Pasta integrale 200g · Borlotti precotti 240g (1 barattolo scolato) · Finocchi 200g · Grana 30g · EVO 10g',
       steps: [
         'Cuoci la pasta integrale in acqua salata (Girolomoni: 8 min). Tieni da parte un mestolo d\'acqua di cottura.',
-        'Padella: 4-5 foglie salvia fresca, tosta 30s. Borlotti (barattolo intero scolato), sale, pepe, 2 cucchiai passata. 3 min, schiaccia un terzo.',
+        'Padella: 4-5 foglie salvia fresca, tosta 30s. Borlotti (barattolo intero scolato), sale, pepe, 2 cucchiai di polpa di pomodoro. 3 min, schiaccia un terzo.',
         'Scola la pasta e versala in padella coi borlotti. Manteca 1 min con un mestolo d\'acqua di cottura e il grana 30g grattugiato.',
         'Finocchi affettati sottilissimi di lato: limone, sale, pepe rosa, EVO 10g. Crudi e croccanti.',
       ],
@@ -149,16 +149,16 @@ var RICETTARIO = [
   ]},
   { day: 'SABATO', schema: 'PRANZO 180g · CENA 180g', kcal: 3200, color: '#FFB84D', meals: [
     { type: 'COLAZIONE', name: 'Pane integrale, burro di arachidi e marmellata',
-      ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g · Marmellata 30g (1 cucchiaio)', steps: [], tip: 'in alternativa al pane: 65g di fette biscottate integrali (7-8 fette, pesale)' },
+      ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g · Marmellata 30g (1 cucchiaio)', steps: [], tip: 'in alternativa al pane: 65g di fette biscottate integrali (Mulino Bianco Fette Integrali: 7 fette e mezza)' },
     { type: 'POST-ALLENAMENTO', name: 'Whey isolate',
       ing: 'Whey protein isolate 40g', steps: [], tip: 'subito dopo l\'allenamento' },
-    { type: 'PRANZO', name: 'Insalata tiepida di farro ed edamame al basilico',
-      ing: 'Farro decorticato (integrale) 180g · Edamame Orogel surgelati 200g · Insalata mista 100g · Grana 30g · EVO 10g',
+    { type: 'PRANZO', name: 'Insalata tiepida di grano saraceno ed edamame al basilico',
+      ing: 'Grano saraceno 180g · Edamame Orogel surgelati 200g · Insalata mista 100g · Grana 30g · EVO 10g',
       steps: [
-        'Farro decorticato (integrale): in ammollo dal venerdi sera, poi 50 min in acqua salata. Cuoci insieme anche la porzione di lunedi sera e mettila da parte (vedi PREPARAZIONE DEL WEEKEND in cima). Scola e fai intiepidire. Finche hai in casa riso Scotti o farro perlato: stessi grammi, cottura da confezione.',
-        'Edamame Orogel surgelati (200g): in padella 5 min a fuoco medio con mezzo bicchiere d\'acqua e un pizzico di sale, coperti, girando ogni tanto. Devono restare un po\' croccanti. In alternativa 4 min al microonde nella busta chiusa. Ciotola: farro + edamame + limone + sale + pepe + basilico fresco + cipolla rossa tritata.',
+        'Grano saraceno: sciacqualo, tostalo 2 min in un pentolino asciutto, poi acqua bollente salata per 12 min. Niente ammollo. Scola e passalo un attimo sotto l\'acqua fredda: resta sgranato e tiepido.',
+        'Edamame Orogel surgelati (200g): in padella 5 min a fuoco medio con mezzo bicchiere d\'acqua e un pizzico di sale, coperti, girando ogni tanto. Devono restare un po\' croccanti. In alternativa 4 min al microonde nella busta chiusa. Ciotola: grano saraceno + edamame + limone + sale + pepe + basilico fresco + cipolla rossa tritata.',
         'Mescola, lascia insaporire 2 min.',
-        'Insalata mista (100g, una busta: per Zappitelli 50g di insalata valgono 150g di ortaggi) nel piatto, farro ed edamame sopra. EVO 10g, limone, grana 30g a scaglie.',
+        'Insalata mista (100g, una busta: per Zappitelli 50g di insalata valgono 150g di ortaggi) nel piatto, grano saraceno ed edamame sopra. EVO 10g, limone, grana 30g a scaglie.',
       ],
       tip: 'Edamame = soia verde: 200g di Orogel danno 23g di proteine (i cannellini 15) e zero sale. Scorta pronta: Bonduelle sottovuoto, 3 vaschette gia cotte. Finche hai cannellini in casa: 240g scolati, stessa ricetta.' },
     { type: 'PRE-ALLENAMENTO', name: 'Yogurt greco, frutta e cereali',
@@ -175,7 +175,7 @@ var RICETTARIO = [
   ]},
   { day: 'DOMENICA', schema: 'PRANZO 150g · CENA 150g', kcal: 3200, color: '#58ADF7', meals: [
     { type: 'COLAZIONE', name: 'Pane integrale, burro di arachidi e marmellata',
-      ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g · Marmellata 30g (1 cucchiaio)', steps: [], tip: 'in alternativa al pane: 65g di fette biscottate integrali (7-8 fette, pesale)' },
+      ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g · Marmellata 30g (1 cucchiaio)', steps: [], tip: 'in alternativa al pane: 65g di fette biscottate integrali (Mulino Bianco Fette Integrali: 7 fette e mezza)' },
     { type: 'SPUNTINO MATTUTINO', name: 'Cracker, frutta e whey',
       ing: 'Cracker non salati in superficie 30g · Frutta fresca o fruttino 150g · Whey protein isolate 40g', steps: [], tip: '' },
     { type: 'PRANZO', name: 'Pasta integrale con tofu croccante e peperoni',
@@ -183,7 +183,7 @@ var RICETTARIO = [
       steps: [
         'Pasta integrale in acqua salata (Girolomoni: 8 min). Tofu a cubetti 2cm, asciuga bene con carta.',
         'Padella caldissima: tofu senza niente, fuoco alto, 2 min per lato senza toccare. A fine: 1 cucchiaino soia, mescola 10s. Togli.',
-        'Stessa padella: peperoni a pezzi + aglio + origano, 4 min a fuoco vivo. Poi 2 cucchiai di passata, 1 min: fa il sughetto.',
+        'Stessa padella: peperoni a pezzi + aglio + origano, 4 min a fuoco vivo. Poi 2 cucchiai di polpa di pomodoro, 1 min: fa il sughetto.',
         'Scola pasta (tieni acqua), versa nei peperoni, 1 min. Tofu sopra. EVO 10g, grana 30g grattugiato, basilico.',
       ],
       tip: 'Il tofu va asciugato e cotto a fuoco ALTO senza muoverlo. La soia a fine cottura lo glassa.' },
@@ -208,7 +208,7 @@ var RICETTARIO = [
 var RIPOSO_ATTIVO = true;
 var RIPOSO_COL = '#58ADF7';
 var R_COL = { type: 'COLAZIONE', name: 'Pane integrale e burro di arachidi',
-  ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g', steps: [], tip: 'senza marmellata nel periodo di riposo · in alternativa al pane: 65g di fette biscottate integrali (7-8 fette, pesale)' };
+  ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g', steps: [], tip: 'senza marmellata nel periodo di riposo · in alternativa al pane: 65g di fette biscottate integrali (Mulino Bianco Fette Integrali: 7 fette e mezza)' };
 var R_SP1 = { type: 'SPUNTINO MATTUTINO', name: 'Frutta e whey',
   ing: 'Frutta fresca o fruttino 150g · Whey protein isolate 40g', steps: [], tip: 'senza cracker' };
 var R_SP2 = { type: 'SPUNTINO POMERIDIANO', name: 'Yogurt greco e frutta',
@@ -218,25 +218,25 @@ var RICETTARIO_RIPOSO = [
   { day: 'LUNEDI', schema: 'RIPOSO · PRIMO 100g + 100g', kcal: '≈2450', color: RIPOSO_COL, meals: [
     R_COL, R_SP1,
     { type: 'PRANZO · DA UFFICIO', name: 'Sorgo al limone con frittata al curry e grana',
-      ing: 'Sorgo 100g · Albume 500g · Spinaci surgelati 200g · Grana 30g · EVO 10g',
+      ing: 'Sorgo 100g · Albume 500g · Bieta erbetta o spinaci surgelati 200g · Grana 30g · EVO 10g',
       steps: [
-        'Domenica sera, mentre il sorgo si raffredda: schiaccia uno spicchio d\'aglio in padella antiaderente calda, butta gli spinaci surgelati con un pizzico di sale: 5-6 min a fuoco vivo, finche l\'acqua e evaporata.',
-        'Versa i 500g di albume sugli spinaci. Curry (o curcuma + pepe nero), sale. Copri, fuoco medio 5 min — con 500g la frittata e piu spessa. Falla raffreddare e tagliala a spicchi.',
+        'Domenica sera, mentre il sorgo si raffredda: schiaccia uno spicchio d\'aglio in padella antiaderente calda, butta la bieta (o gli spinaci) ancora surgelata: 5-6 min a fuoco vivo, finche l\'acqua e evaporata.',
+        'Versa i 500g di albume sulla verdura. Curry (o curcuma + pepe nero). Poco sale: l\'albume in brick ne ha gia 2g ogni 500g. Copri, fuoco medio 5 min — con 500g la frittata e piu spessa. Falla raffreddare e tagliala a spicchi.',
         'Nel contenitore: la porzione di sorgo del lunedi, mezzo limone spremuto, grana 30g grattugiato, EVO 10g, la frittata sopra. Chiudi e metti in frigo.',
         'In ufficio: 1-2 min al microonde col coperchio appoggiato, non chiuso. E buono anche a temperatura ambiente. Se non hai ancora il sorgo: riso integrale Scotti, stessi grammi, 10 min.',
       ],
       tip: 'Il curry sulla frittata di albume toglie il sapore "di niente" tipico dell\'albume, e la frittata regge benissimo fino al giorno dopo.' },
     R_SP2,
-    { type: 'CENA', name: 'Farro con ragu di lenticchie al rosmarino e funghi trifolati',
-      ing: 'Farro decorticato (integrale) 100g · Lenticchie precotte 240g (1 barattolo scolato) · Funghi champignon surgelati 200g · EVO 10g',
+    { type: 'CENA', name: 'Grano saraceno ai porcini con lenticchie al rosmarino',
+      ing: 'Grano saraceno 100g · Lenticchie precotte 240g (1 barattolo scolato) · Funghi porcini surgelati 200g · EVO 10g',
       steps: [
-        'Farro decorticato (integrale) gia cotto sabato, la porzione del lunedi (vedi PREPARAZIONE DEL WEEKEND in cima): toglilo dal frigo. Finche hai in casa il farro perlato: stessi grammi, cottura da confezione.',
-        'Padella: aglio + rosmarino 30s. Lenticchie (barattolo intero, scolato e sciacquato), 3 cucchiai passata, peperoncino. 3-4 min, schiaccia un po\' col cucchiaio.',
-        'Aggiungi il farro al ragu con un goccio d\'acqua: 2 min a fuoco medio, si scalda e prende il sugo.',
-        'Funghi champignon surgelati (200g): in un\'altra padella da congelati con uno spicchio d\'aglio e meta dell\'olio, 10 min a fuoco medio. Sale, pepe e prezzemolo a fine cottura.',
-        'Farro e lenticchie nel piatto, funghi di lato, il resto dell\'olio a crudo (10g in tutto).',
+        'Grano saraceno (100g): sciacqualo, tostalo 2 min in un pentolino asciutto, poi coprilo di acqua bollente salata e cuoci 12 min. Niente ammollo. Scola: i chicchi devono restare interi.',
+        'Padella: aglio + rosmarino 30s. Lenticchie (barattolo intero, scolato e sciacquato), 3 cucchiai di polpa di pomodoro, peperoncino. 3-4 min, schiaccia un po\' col cucchiaio.',
+        'Funghi porcini a cubetti surgelati (200g): in un\'altra padella da congelati con uno spicchio d\'aglio e meta dell\'olio, 8-10 min a fuoco vivo: devono asciugarsi e dorare. Sale, pepe e prezzemolo a fine cottura. Vanno bene anche gli champignon a fette.',
+        'Versa il grano saraceno nelle lenticchie, 1 min a fuoco medio: prende il sugo.',
+        'Nel piatto grano saraceno e lenticchie, porcini sopra, il resto dell\'olio a crudo (10g in tutto).',
       ],
-      tip: 'Farro e lenticchie e una zuppa asciutta classica. Schiacciare meta lenticchie col cucchiaio fa la cremina che lega i chicchi.' },
+      tip: 'Grano saraceno e funghi stanno bene insieme: il chicco tostato sa di nocciola e il porcino lo completa. Le lenticchie schiacciate fanno la cremina che lega.' },
   ]},
   { day: 'MARTEDI', schema: 'RIPOSO · PRIMO 100g + 100g', kcal: '≈2450', color: RIPOSO_COL, meals: [
     R_COL, R_SP1,
@@ -245,7 +245,7 @@ var RICETTARIO_RIPOSO = [
       steps: [
         'Lunedi sera: tempeh a fette di mezzo centimetro. Padella ben calda: rosola 2-3 min per lato finche e dorato. Togli.',
         'Stessa padella: peperoni a listarelle + aglio, sale, origano. 4 min fuoco vivo (croccanti).',
-        'Rimetti il tempeh, 2 cucchiai passata, capperi. 1 min.',
+        'Rimetti il tempeh, 2 cucchiai di polpa di pomodoro, capperi. 1 min.',
         'Nel contenitore: la porzione di sorgo del martedi (cotto domenica), EVO 10g, pizzaiola sopra, grana 30g a scaglie. Chiudi e metti in frigo.',
         'In ufficio: 2 min al microonde col coperchio appoggiato, mescola a meta. Finche hai in casa il farro perlato puoi usarlo al posto del sorgo: stessi grammi.',
       ],
@@ -254,7 +254,7 @@ var RICETTARIO_RIPOSO = [
     { type: 'CENA', name: 'Polenta con mozzarella filante e carciofi',
       ing: 'Polenta Valsugana Integrale 100g · Mozzarella light 200g · Carciofi a spicchi surgelati 200g · EVO 10g',
       steps: [
-        'Carciofi a spicchi surgelati Orogel TantoCuore (200g): in padella da congelati con meta dell\'olio, due cucchiai d\'acqua, uno spicchio d\'aglio e un pizzico di sale. Coperti, 8 min girando spesso. Prezzemolo a fine cottura.',
+        'Carciofi a spicchi surgelati (200g): in padella da congelati con meta dell\'olio, due cucchiai d\'acqua, uno spicchio d\'aglio e un pizzico di sale. Coperti, 8 min girando spesso. Prezzemolo a fine cottura.',
         'Intanto la polenta. Valsugana Integrale: 395ml acqua salata a bollore, versa 100g a pioggia, mescola 8 min. (Classica: 400ml.)',
         'Mozzarella a fette sui carciofi caldi, copri 1 min — si ammorbidisce e fila.',
         'Polenta nel piatto, carciofi e mozzarella sopra. Il resto dell\'olio (10g in tutto), pepe nero.',
@@ -263,13 +263,13 @@ var RICETTARIO_RIPOSO = [
   ]},
   { day: 'MERCOLEDI', schema: 'RIPOSO · PRIMO 100g + 100g', kcal: '≈2450', color: RIPOSO_COL, meals: [
     R_COL, R_SP1,
-    { type: 'PRANZO · DA UFFICIO', name: 'Pasta e ceci risottata con spinaci e peperoncino',
-      ing: 'Pasta integrale 100g · Ceci precotti 240g (1 barattolo scolato) · Spinaci surgelati 200g · Grana 30g · EVO 10g',
+    { type: 'PRANZO · DA UFFICIO', name: 'Pasta e ceci risottata con erbette e peperoncino',
+      ing: 'Pasta integrale 100g · Ceci precotti 240g (1 barattolo scolato) · Erbette campagnole o spinaci surgelati 200g · Grana 30g · EVO 10g',
       steps: [
-        'Martedi sera: cuoci la pasta 1 minuto in meno del tempo indicato (Girolomoni: 7 min invece di 8), cosi il giorno dopo non e scotta. A 3 min dalla fine butta gli spinaci surgelati nella stessa pentola.',
+        'Martedi sera: cuoci la pasta 1 minuto in meno del tempo indicato (Girolomoni: 7 min invece di 8), cosi il giorno dopo non e scotta. Dopo 2 min di cottura butta nella stessa pentola le erbette (o gli spinaci) ancora surgelate.',
         'Padella: aglio + peperoncino 30s. Meta ceci (120g), schiacciali con forchetta. 1 mestolo acqua di cottura.',
         'Aggiungi i ceci interi rimasti.',
-        'Scola pasta e spinaci (tieni un po\' d\'acqua), versa in padella. Manteca 1 min a fuoco vivo. EVO 10g, grana 30g grattugiato, pepe.',
+        'Scola pasta e verdura (tieni un po\' d\'acqua), versa in padella. Manteca 1 min a fuoco vivo. EVO 10g, grana 30g grattugiato, pepe.',
         'Nel contenitore con due cucchiai d\'acqua di cottura in piu: raffreddando la pasta asciuga. Chiudi e metti in frigo. In ufficio: 2 min al microonde col coperchio appoggiato, mescola a meta: torna cremosa.',
       ],
       tip: 'Con 100g di pasta i ceci sono protagonisti: e piu una zuppa asciutta che una pasta.' },
@@ -301,7 +301,7 @@ var RICETTARIO_RIPOSO = [
       ing: 'Pasta integrale 100g · Borlotti precotti 240g (1 barattolo scolato) · Finocchi 200g · EVO 10g',
       steps: [
         'Cuoci la pasta integrale in acqua salata (Girolomoni: 8 min). Tieni da parte un mestolo d\'acqua di cottura.',
-        'Padella: 4-5 foglie salvia fresca, tosta 30s. Borlotti (barattolo intero scolato), sale, pepe, 2 cucchiai passata. 3 min, schiaccia un terzo.',
+        'Padella: 4-5 foglie salvia fresca, tosta 30s. Borlotti (barattolo intero scolato), sale, pepe, 2 cucchiai di polpa di pomodoro. 3 min, schiaccia un terzo.',
         'Scola la pasta e versala in padella coi borlotti. Manteca 1 min con un mestolo d\'acqua di cottura.',
         'Finocchi affettati sottilissimi di lato: limone, sale, pepe rosa, EVO 10g. Crudi e croccanti.',
       ],
@@ -331,13 +331,13 @@ var RICETTARIO_RIPOSO = [
   ]},
   { day: 'SABATO', schema: 'RIPOSO · PRIMO 100g + 100g', kcal: '≈2450', color: RIPOSO_COL, meals: [
     R_COL, R_SP1,
-    { type: 'PRANZO', name: 'Insalata tiepida di farro ed edamame al basilico',
-      ing: 'Farro decorticato (integrale) 100g · Edamame Orogel surgelati 200g · Insalata mista 100g · Grana 30g · EVO 10g',
+    { type: 'PRANZO', name: 'Insalata tiepida di grano saraceno ed edamame al basilico',
+      ing: 'Grano saraceno 100g · Edamame Orogel surgelati 200g · Insalata mista 100g · Grana 30g · EVO 10g',
       steps: [
-        'Farro decorticato (integrale): in ammollo dal venerdi sera, poi 50 min in acqua salata. Cuoci insieme anche la porzione di lunedi sera e mettila da parte (vedi PREPARAZIONE DEL WEEKEND in cima). Scola e fai intiepidire. Finche hai in casa riso Scotti o farro perlato: stessi grammi, cottura da confezione.',
-        'Edamame Orogel surgelati (200g): in padella 5 min a fuoco medio con mezzo bicchiere d\'acqua e un pizzico di sale, coperti, girando ogni tanto. Devono restare un po\' croccanti. In alternativa 4 min al microonde nella busta chiusa. Ciotola: farro + edamame + limone + sale + pepe + basilico fresco + cipolla rossa tritata.',
+        'Grano saraceno: sciacqualo, tostalo 2 min in un pentolino asciutto, poi acqua bollente salata per 12 min. Niente ammollo. Scola e passalo un attimo sotto l\'acqua fredda: resta sgranato e tiepido.',
+        'Edamame Orogel surgelati (200g): in padella 5 min a fuoco medio con mezzo bicchiere d\'acqua e un pizzico di sale, coperti, girando ogni tanto. Devono restare un po\' croccanti. In alternativa 4 min al microonde nella busta chiusa. Ciotola: grano saraceno + edamame + limone + sale + pepe + basilico fresco + cipolla rossa tritata.',
         'Mescola, lascia insaporire 2 min.',
-        'Insalata mista (100g, una busta: per Zappitelli 50g di insalata valgono 150g di ortaggi) nel piatto, farro ed edamame sopra. EVO 10g, limone, grana 30g a scaglie.',
+        'Insalata mista (100g, una busta: per Zappitelli 50g di insalata valgono 150g di ortaggi) nel piatto, grano saraceno ed edamame sopra. EVO 10g, limone, grana 30g a scaglie.',
       ],
       tip: 'Edamame = soia verde: 200g di Orogel danno 23g di proteine (i cannellini 15) e zero sale. Scorta pronta: Bonduelle sottovuoto, 3 vaschette gia cotte. Finche hai cannellini in casa: 240g scolati, stessa ricetta.' },
     R_SP2,
@@ -358,7 +358,7 @@ var RICETTARIO_RIPOSO = [
       steps: [
         'Pasta integrale in acqua salata (Girolomoni: 8 min). Tofu a cubetti 2cm, asciuga bene con carta.',
         'Padella caldissima: tofu senza niente, fuoco alto, 2 min per lato senza toccare. A fine: 1 cucchiaino soia, mescola 10s. Togli.',
-        'Stessa padella: peperoni a pezzi + aglio + origano, 4 min a fuoco vivo. Poi 2 cucchiai di passata, 1 min: fa il sughetto.',
+        'Stessa padella: peperoni a pezzi + aglio + origano, 4 min a fuoco vivo. Poi 2 cucchiai di polpa di pomodoro, 1 min: fa il sughetto.',
         'Scola pasta (tieni acqua), versa nei peperoni, 1 min. Tofu sopra. EVO 10g, grana 30g grattugiato, basilico.',
       ],
       tip: 'Il tofu va asciugato e cotto a fuoco ALTO senza muoverlo. La soia a fine cottura lo glassa.' },
@@ -662,7 +662,7 @@ function RicettarioPage() {
       }}>
         <div style={{ fontSize: 10, color: 'var(--fg-3)', letterSpacing: '0.18em', marginBottom: 8 }}>// DISPENSA · CALORIE ZERO</div>
         <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.6, fontFamily: 'var(--sans)' }}>
-          Sale, pepe nero, peperoncino, aglio (fresco e in polvere), cipolla in polvere, zenzero in polvere, curcuma, paprika dolce/affumicata, curry, noce moscata, origano, rosmarino, timo, salvia, basilico, prezzemolo, erba cipollina, limone, pepe rosa, aceto di mele, salsa di soia (1 cucchiaino), passata di pomodoro, senape, capperi.
+          Sale, pepe nero, peperoncino, aglio (fresco e in polvere), cipolla in polvere, zenzero in polvere, curcuma, paprika dolce/affumicata, curry, noce moscata, origano, rosmarino, timo, salvia, basilico, prezzemolo, erba cipollina, limone, pepe rosa, aceto di mele, salsa di soia (1 cucchiaino), polpa o passata di pomodoro, senape, capperi.
         </div>
       </div>
 
@@ -676,13 +676,13 @@ function RicettarioPage() {
         </div>
       </div>
 
-      {/* ── PREPARAZIONE DEL WEEKEND (13/12/2026): cereali a cottura lunga, cotti una volta sola ── */}
+      {/* ── PREPARAZIONE DEL WEEKEND (aggiornato 13/12/2026): resta solo il sorgo, il grano saraceno cuoce in 12 minuti ── */}
       <div style={{ border: '1px solid var(--line)', background: 'var(--bg-2)', padding: 16, marginBottom: 12 }}>
-        <div style={{ fontSize: 10, color: 'var(--accent)', letterSpacing: '0.18em', marginBottom: 8 }}>// PREPARAZIONE DEL WEEKEND · SABATO IL FARRO, DOMENICA IL SORGO</div>
+        <div style={{ fontSize: 10, color: 'var(--accent)', letterSpacing: '0.18em', marginBottom: 8 }}>// PREPARAZIONE DEL WEEKEND · DOMENICA IL SORGO</div>
         <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.7, fontFamily: 'var(--sans)' }}>
-          <b>Sabato · farro decorticato (integrale), una cottura per sabato a pranzo e lunedi a cena: {isRiposo ? '200g a secco (100g + 100g)' : '330g a secco (180g sabato + 150g lunedi)'}.</b> In ammollo dal venerdi sera (6-8 ore), poi 50 min in acqua salata. Senza ammollo cuoce lo stesso, in 60-70 min. Scola, pesa il cotto e dividilo: {isRiposo ? 'meta a pranzo, meta per lunedi a cena' : '6 parti su 11 a pranzo (il 55% del peso), le altre 5 (il 45%) per lunedi a cena'}. La porzione di lunedi va in frigo in un contenitore chiuso.<br/>
           <b>Domenica · sorgo, una cottura per lunedi e martedi a pranzo: {isRiposo ? '200g a secco (100g + 100g)' : '350g a secco (200g lunedi + 150g martedi)'}.</b> Sciacqualo, poi acqua salata abbondante a fuoco basso: integrale 40-50 min (l'ammollo di una notte e facoltativo e accorcia), decorticato 15-20 min dopo 2 ore di ammollo oppure circa 40 senza. Deve restare tenero ma consistente. Vale la confezione che compri. Scola, pesa il cotto e fai due contenitori: {isRiposo ? 'meta per lunedi e meta per martedi' : 'per lunedi 4 parti su 7 (il 57% del peso), per martedi le altre 3 (il 43%)'}.<br/>
-          Pesando il cotto e dividendolo cosi, i grammi a secco del piano tornano senza ripesare in settimana. Tutto in frigo entro un'ora dalla cottura, niente freezer. Il sorgo va nei contenitori dei pranzi cosi com'e, freddo. Da martedi sera in poi si cucina tutto al momento.
+          Pesando il cotto e dividendolo cosi, i grammi a secco del piano tornano senza ripesare in settimana. In frigo entro un'ora dalla cottura, niente freezer. Il sorgo va nei contenitori dei pranzi cosi com'e, freddo.<br/>
+          Tutto il resto si cucina al momento. Il grano saraceno (sabato a pranzo e lunedi a cena) non va preparato prima: 12 minuti, senza ammollo.
         </div>
       </div>
 
