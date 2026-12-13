@@ -38,7 +38,7 @@ var RICETTARIO = [
     { type: 'SPUNTINO MATTUTINO', name: 'Yogurt greco, frutta e cereali',
       ing: 'Yogurt greco 0% 150g · Frutta fresca o fruttino 150g · Cereali da colazione 50g', steps: [], tip: '' },
     { type: 'PRANZO · DA UFFICIO', name: 'Sorgo con tempeh alla pizzaiola e peperoni',
-      ing: 'Sorgo 150g · Tempeh 200g · Peperoni 200g · Grana 30g · EVO 10g',
+      ing: 'Sorgo 150g · Tempeh 150g (1 confezione) · Peperoni 200g · Grana 30g · EVO 10g',
       steps: [
         'Lunedi sera: tempeh a fette di mezzo centimetro. Padella ben calda: rosola 2-3 min per lato finche e dorato. Togli.',
         'Stessa padella: peperoni a listarelle + aglio, sale, origano. 4 min fuoco vivo (croccanti).',
@@ -50,7 +50,7 @@ var RICETTARIO = [
     { type: 'PRE-ALLENAMENTO', name: 'Pane integrale e marmellata',
       ing: 'Pane integrale 100g (4 fette) · Marmellata 30g (1 cucchiaio)', steps: [], tip: '60 minuti prima dell\'allenamento' },
     { type: 'CENA', name: 'Polenta con mozzarella filante e carciofi',
-      ing: 'Polenta Valsugana Integrale 180g · Mozzarella light 200g · Carciofi a spicchi surgelati 200g · EVO 10g',
+      ing: 'Polenta Valsugana Integrale 180g · Mozzarella 200g (2 buste High Protein) · Carciofi a spicchi surgelati 200g · EVO 10g',
       steps: [
         'Carciofi a spicchi surgelati (200g): in padella da congelati con meta dell\'olio, due cucchiai d\'acqua, uno spicchio d\'aglio e un pizzico di sale. Coperti, 8 min girando spesso. Prezzemolo a fine cottura.',
         'Intanto la polenta. Valsugana Integrale: 710ml acqua salata a bollore, versa 180g a pioggia, mescola 8 min. (Classica: 720ml.)',
@@ -125,7 +125,7 @@ var RICETTARIO = [
     { type: 'SPUNTINO MATTUTINO', name: 'Cracker e frutta',
       ing: 'Cracker non salati in superficie 30g · Frutta fresca o fruttino 150g', steps: [], tip: '' },
     { type: 'PRANZO', name: 'Bowl di quinoa con tempeh teriyaki e zucchine',
-      ing: 'Quinoa 200g · Tempeh 200g · Zucchine 200g · Grana 30g · EVO 10g',
+      ing: 'Quinoa 200g · Tempeh 150g (1 confezione) · Zucchine 200g · Grana 30g · EVO 10g',
       steps: [
         'Sciacqua la quinoa (toglie l\'amaro). Cuoci in acqua salata 15 min dalla bollitura (tempo della confezione Carrefour), scola, sgrana con forchetta.',
         'Tempeh a cubetti 1.5cm. Marinatura: 1 cucchiaino soia + 1 aceto di mele + zenzero + aglio in polvere.',
@@ -137,15 +137,15 @@ var RICETTARIO = [
       ing: 'Pane integrale 100g (4 fette) · Marmellata 30g (1 cucchiaio)', steps: [], tip: '60 minuti prima dell\'allenamento' },
     { type: 'POST-ALLENAMENTO', name: 'Whey isolate',
       ing: 'Whey protein isolate 30g (1 porzione)', steps: [], tip: 'subito dopo l\'allenamento' },
-    { type: 'CENA', name: 'Polenta taragna con quark (o skyr) montato alle erbe e asparagi',
-      ing: 'Polenta taragna 150g (Valsugana La Taragna oppure Molino Rossetto istantanea) · Quark magro oppure skyr bianco 200g · Punte di asparagi surgelate 200g · EVO 10g',
+    { type: 'CENA', name: 'Polenta taragna con skyr montato alle erbe e asparagi',
+      ing: 'Polenta taragna 150g (Valsugana La Taragna oppure Molino Rossetto istantanea) · Skyr bianco 300g (2 vasetti) · Punte di asparagi surgelate 200g · EVO 10g',
       steps: [
         'Valsugana La Taragna: 685ml acqua salata a bollore, versa 150g, mescola 8 min. Molino Rossetto Taragna istantanea: l\'etichetta da solo i volumi, 1 parte di farina e 4 d\'acqua. Versa la farina pesata in un bicchiere per vedere quanto volume occupa, usa 4 volte quel volume d\'acqua, 5 min.',
-        'Quark magro o skyr bianco (200g, quello che trovi: sono alternativi) + sale + pepe nero + erba cipollina + scorza di limone. Mescola con la forchetta finche e soffice e cremoso.',
+        'Skyr bianco (300g, cioe 2 vasetti da 150g) + sale + pepe nero + erba cipollina + scorza di limone. Mescola con la forchetta finche e soffice e cremoso.',
         'Punte di asparagi surgelate (200g): in acqua bollente salata 7-8 min da quando riprende il bollore, poi scola. Devono restare sode.',
-        'Polenta calda, cucchiaiate di quark montato sopra, asparagi di lato conditi con l\'olio (10g) e limone.',
+        'Polenta calda, cucchiaiate di skyr montato sopra, asparagi di lato conditi con l\'olio (10g) e limone.',
       ],
-      tip: 'Quark e skyr hanno piu proteine e quasi zero grassi rispetto alla ricotta; montati con limone ed erbe prendono la stessa cremosita. Se sono molto acidi, un pizzico di sale in piu.' },
+      tip: 'Lo skyr ha quasi zero grassi; montato con limone ed erbe diventa cremoso come una ricotta. Due vasetti interi: e il secondo piu leggero della settimana. Se e molto acido, un pizzico di sale in piu.' },
   ]},
   { day: 'SABATO', schema: 'PRANZO 180g · CENA 180g', kcal: 3200, color: '#FFB84D', meals: [
     { type: 'COLAZIONE', name: 'Pane integrale, burro di arachidi e marmellata',
@@ -179,10 +179,10 @@ var RICETTARIO = [
     { type: 'SPUNTINO MATTUTINO', name: 'Cracker, frutta e whey',
       ing: 'Cracker non salati in superficie 30g · Frutta fresca o fruttino 150g · Whey protein isolate 40g', steps: [], tip: '' },
     { type: 'PRANZO', name: 'Pasta integrale con tofu croccante e peperoni',
-      ing: 'Pasta integrale 150g · Tofu 200g · Peperoni 200g · Grana 30g · EVO 10g',
+      ing: 'Pasta integrale 150g · Tofu 180g (1 confezione) · Peperoni 200g · Grana 30g · EVO 10g',
       steps: [
         'Pasta integrale in acqua salata (Girolomoni: 8 min). Tofu a cubetti 2cm, asciuga bene con carta.',
-        'Padella caldissima: tofu senza niente, fuoco alto, 2 min per lato senza toccare. A fine: 1 cucchiaino soia, mescola 10s. Togli.',
+        'Padella caldissima: tofu senza niente, fuoco alto, 2 min per lato senza toccare. A fine: 1 cucchiaino soia, mescola 10s (col tofu affumicato niente soia: e gia salato). Togli.',
         'Stessa padella: peperoni a pezzi + aglio + origano, 4 min a fuoco vivo. Poi 2 cucchiai di polpa di pomodoro, 1 min: fa il sughetto.',
         'Scola pasta (tieni acqua), versa nei peperoni, 1 min. Tofu sopra. EVO 10g, grana 30g grattugiato, basilico.',
       ],
@@ -190,10 +190,10 @@ var RICETTARIO = [
     { type: 'SPUNTINO POMERIDIANO', name: 'Yogurt greco, frutta e cereali',
       ing: 'Yogurt greco 0% 150g · Frutta fresca o fruttino 150g · Cereali da colazione 50g', steps: [], tip: '' },
     { type: 'CENA', name: 'Quinoa con fiocchi di latte all\'erba cipollina e lattughino',
-      ing: 'Quinoa 150g · Fiocchi di latte 200g · Lattughino 100g · EVO 10g',
+      ing: 'Quinoa 150g · Fiocchi di latte 300g (2 vaschette) · Lattughino 100g · EVO 10g',
       steps: [
         'Sciacqua la quinoa (toglie l\'amaro). Cuoci in acqua salata 15 min dalla bollitura (tempo della confezione Carrefour), scola, sgrana con la forchetta e lasciala intiepidire.',
-        'Fiocchi di latte (200g) + pepe nero + erba cipollina + scorza di limone + paprika affumicata. Mescola delicatamente.',
+        'Fiocchi di latte (300g, cioe 2 vaschette da 150g) + pepe nero + erba cipollina + scorza di limone + paprika affumicata. Mescola delicatamente.',
         'Lattughino (100g, una busta): lava, condisci con EVO 10g + limone + sale + pepe.',
         'Lattughino nel piatto, quinoa sopra, fiocchi conditi in cima.',
       ],
@@ -241,7 +241,7 @@ var RICETTARIO_RIPOSO = [
   { day: 'MARTEDI', schema: 'RIPOSO · PRIMO 100g + 100g', kcal: '≈2450', color: RIPOSO_COL, meals: [
     R_COL, R_SP1,
     { type: 'PRANZO · DA UFFICIO', name: 'Sorgo con tempeh alla pizzaiola e peperoni',
-      ing: 'Sorgo 100g · Tempeh 200g · Peperoni 200g · Grana 30g · EVO 10g',
+      ing: 'Sorgo 100g · Tempeh 150g (1 confezione) · Peperoni 200g · Grana 30g · EVO 10g',
       steps: [
         'Lunedi sera: tempeh a fette di mezzo centimetro. Padella ben calda: rosola 2-3 min per lato finche e dorato. Togli.',
         'Stessa padella: peperoni a listarelle + aglio, sale, origano. 4 min fuoco vivo (croccanti).',
@@ -252,7 +252,7 @@ var RICETTARIO_RIPOSO = [
       tip: 'Tempeh al posto del seitan: proteine complete e fibra. Rosolalo bene prima del sugo, cosi resta sodo anche il giorno dopo.' },
     R_SP2,
     { type: 'CENA', name: 'Polenta con mozzarella filante e carciofi',
-      ing: 'Polenta Valsugana Integrale 100g · Mozzarella light 200g · Carciofi a spicchi surgelati 200g · EVO 10g',
+      ing: 'Polenta Valsugana Integrale 100g · Mozzarella 200g (2 buste High Protein) · Carciofi a spicchi surgelati 200g · EVO 10g',
       steps: [
         'Carciofi a spicchi surgelati (200g): in padella da congelati con meta dell\'olio, due cucchiai d\'acqua, uno spicchio d\'aglio e un pizzico di sale. Coperti, 8 min girando spesso. Prezzemolo a fine cottura.',
         'Intanto la polenta. Valsugana Integrale: 395ml acqua salata a bollore, versa 100g a pioggia, mescola 8 min. (Classica: 400ml.)',
@@ -310,7 +310,7 @@ var RICETTARIO_RIPOSO = [
   { day: 'VENERDI', schema: 'RIPOSO · PRIMO 100g + 100g', kcal: '≈2450', color: RIPOSO_COL, meals: [
     R_COL, R_SP1,
     { type: 'PRANZO', name: 'Bowl di quinoa con tempeh teriyaki e zucchine',
-      ing: 'Quinoa 100g · Tempeh 200g · Zucchine 200g · Grana 30g · EVO 10g',
+      ing: 'Quinoa 100g · Tempeh 150g (1 confezione) · Zucchine 200g · Grana 30g · EVO 10g',
       steps: [
         'Sciacqua la quinoa (toglie l\'amaro). Cuoci in acqua salata 15 min dalla bollitura (tempo della confezione Carrefour), scola, sgrana con forchetta.',
         'Tempeh a cubetti 1.5cm. Marinatura: 1 cucchiaino soia + 1 aceto di mele + zenzero + aglio in polvere.',
@@ -319,15 +319,15 @@ var RICETTARIO_RIPOSO = [
       ],
       tip: 'La marinatura express soia+aceto+zenzero trasforma il tempeh da cartone a qualcosa che vuoi rifare.' },
     R_SP2,
-    { type: 'CENA', name: 'Polenta taragna con quark (o skyr) montato alle erbe e asparagi',
-      ing: 'Polenta taragna 100g (Valsugana La Taragna oppure Molino Rossetto istantanea) · Quark magro oppure skyr bianco 200g · Punte di asparagi surgelate 200g · EVO 10g',
+    { type: 'CENA', name: 'Polenta taragna con skyr montato alle erbe e asparagi',
+      ing: 'Polenta taragna 100g (Valsugana La Taragna oppure Molino Rossetto istantanea) · Skyr bianco 300g (2 vasetti) · Punte di asparagi surgelate 200g · EVO 10g',
       steps: [
         'Valsugana La Taragna: 455ml acqua salata a bollore, versa 100g, mescola 8 min. Molino Rossetto Taragna istantanea: l\'etichetta da solo i volumi, 1 parte di farina e 4 d\'acqua. Versa la farina pesata in un bicchiere per vedere quanto volume occupa, usa 4 volte quel volume d\'acqua, 5 min.',
-        'Quark magro o skyr bianco (200g, quello che trovi: sono alternativi) + sale + pepe nero + erba cipollina + scorza di limone. Mescola con la forchetta finche e soffice e cremoso.',
+        'Skyr bianco (300g, cioe 2 vasetti da 150g) + sale + pepe nero + erba cipollina + scorza di limone. Mescola con la forchetta finche e soffice e cremoso.',
         'Punte di asparagi surgelate (200g): in acqua bollente salata 7-8 min da quando riprende il bollore, poi scola. Devono restare sode.',
-        'Polenta calda, cucchiaiate di quark montato sopra, asparagi di lato conditi con l\'olio (10g) e limone.',
+        'Polenta calda, cucchiaiate di skyr montato sopra, asparagi di lato conditi con l\'olio (10g) e limone.',
       ],
-      tip: 'Quark e skyr hanno piu proteine e quasi zero grassi rispetto alla ricotta; montati con limone ed erbe prendono la stessa cremosita. Se sono molto acidi, un pizzico di sale in piu.' },
+      tip: 'Lo skyr ha quasi zero grassi; montato con limone ed erbe diventa cremoso come una ricotta. Due vasetti interi: e il secondo piu leggero della settimana. Se e molto acido, un pizzico di sale in piu.' },
   ]},
   { day: 'SABATO', schema: 'RIPOSO · PRIMO 100g + 100g', kcal: '≈2450', color: RIPOSO_COL, meals: [
     R_COL, R_SP1,
@@ -354,20 +354,20 @@ var RICETTARIO_RIPOSO = [
   { day: 'DOMENICA', schema: 'RIPOSO · PRIMO 100g + 100g', kcal: '≈2450', color: RIPOSO_COL, meals: [
     R_COL, R_SP1,
     { type: 'PRANZO', name: 'Pasta integrale con tofu croccante e peperoni',
-      ing: 'Pasta integrale 100g · Tofu 200g · Peperoni 200g · Grana 30g · EVO 10g',
+      ing: 'Pasta integrale 100g · Tofu 180g (1 confezione) · Peperoni 200g · Grana 30g · EVO 10g',
       steps: [
         'Pasta integrale in acqua salata (Girolomoni: 8 min). Tofu a cubetti 2cm, asciuga bene con carta.',
-        'Padella caldissima: tofu senza niente, fuoco alto, 2 min per lato senza toccare. A fine: 1 cucchiaino soia, mescola 10s. Togli.',
+        'Padella caldissima: tofu senza niente, fuoco alto, 2 min per lato senza toccare. A fine: 1 cucchiaino soia, mescola 10s (col tofu affumicato niente soia: e gia salato). Togli.',
         'Stessa padella: peperoni a pezzi + aglio + origano, 4 min a fuoco vivo. Poi 2 cucchiai di polpa di pomodoro, 1 min: fa il sughetto.',
         'Scola pasta (tieni acqua), versa nei peperoni, 1 min. Tofu sopra. EVO 10g, grana 30g grattugiato, basilico.',
       ],
       tip: 'Il tofu va asciugato e cotto a fuoco ALTO senza muoverlo. La soia a fine cottura lo glassa.' },
     R_SP2,
     { type: 'CENA', name: 'Quinoa con fiocchi di latte all\'erba cipollina e lattughino',
-      ing: 'Quinoa 100g · Fiocchi di latte 200g · Lattughino 100g · EVO 10g',
+      ing: 'Quinoa 100g · Fiocchi di latte 300g (2 vaschette) · Lattughino 100g · EVO 10g',
       steps: [
         'Sciacqua la quinoa (toglie l\'amaro). Cuoci in acqua salata 15 min dalla bollitura (tempo della confezione Carrefour), scola, sgrana con la forchetta e lasciala intiepidire.',
-        'Fiocchi di latte (200g) + pepe nero + erba cipollina + scorza di limone + paprika affumicata. Mescola delicatamente.',
+        'Fiocchi di latte (300g, cioe 2 vaschette da 150g) + pepe nero + erba cipollina + scorza di limone + paprika affumicata. Mescola delicatamente.',
         'Lattughino (100g, una busta): lava, condisci con EVO 10g + limone + sale + pepe.',
         'Lattughino nel piatto, quinoa sopra, fiocchi conditi in cima.',
       ],
@@ -569,22 +569,22 @@ function tipoColore(tipo) {
 }
 
 // ALTERNATIVE (13/12/2026): per ogni ingrediente, i prodotti che Federico ha in casa e che possono sostituirlo,
-// con il peso esatto (dosi della tabella di Zappitelli) e a quante confezioni corrisponde.
+// con il peso esatto e a quante confezioni corrisponde. Dal 13/12/2026 i secondi freschi vanno a CONFEZIONI INTERE.
 // Ogni riga: [inizio del nome dell'ingrediente, funzione(grammi) -> testo]. Per aggiungere un prodotto basta una riga.
 function altAcqua(g, rapporto) { return Math.round(g * rapporto / 5) * 5; }
 function altPfanni(g) { return g + 'g di polvere, ' + (g * 4) + 'ml di acqua bollente + ' + (Math.round(g * 2.667 / 10) * 10) + 'ml fredda'; }
 function altFette(n) { var m = Math.round(n * 2) / 2; return Math.floor(m) + (m % 1 ? ' fette e mezza' : ' fette'); }
 function altPrimi(g) { return 'altro primo che hai, sempre ' + g + 'g a crudo: pasta integrale, grano saraceno, quinoa, orzo precotto'; }
 var ALTERNATIVE = [
-  [/^Tempeh/, function(g) { return ['Tempeh', 'Tempeh Vemondo ' + g + 'g = 2 panetti da 75g + 50g (la confezione e da 150g) · Seitan Bio Vemondo ' + g + 'g = 1 confezione intera · Tofu Smoked Vemondo ' + g + 'g = 1 confezione da 180g + 20g']; }],
-  [/^Tofu/, function(g) { return ['Tofu', 'Tofu Smoked Vemondo ' + g + 'g = 1 confezione da 180g + 20g; e gia salato: niente salsa di soia · Tempeh Vemondo ' + g + 'g = 2 panetti da 75g + 50g · Seitan Bio Vemondo ' + g + 'g = 1 confezione intera']; }],
+  [/^Tempeh/, function(g) { return ['Tempeh', '1 confezione Vemondo da 150g (2 panetti da 75g) · Seitan Bio Vemondo: 1 confezione da 200g · Tofu Smoked Vemondo: 1 confezione da 180g']; }],
+  [/^Tofu/, function(g) { return ['Tofu', '1 confezione Tofu Smoked Vemondo da 180g; e gia salato: niente salsa di soia · Tempeh: 1 confezione da 150g · Seitan: 1 confezione da 200g']; }],
   [/^Edamame/, function(g) { return ['Edamame', 'Bonduelle sottovuoto ' + g + 'g = 3 vaschette (195g) + 5g · Carrefour Bio in lattina ' + g + 'g sgocciolati = 1 lattina (140g) + 60g · cannellini o altri legumi in barattolo 240g sgocciolati']; }],
   [/^(Lenticchie|Ceci|Borlotti)/, function(g) { return ['Legumi', 'lenticchie, ceci o borlotti: ' + g + 'g sgocciolati, cioe 1 barattolo da 400g']; }],
   [/^Albume 500g/, function(g) { return ['Albume', '1 brick da 500g · oppure 2 uova medie + 250g di albume · oppure 4 uova']; }],
   [/^Uova 2 medie \+ Albume 250g/, function(g) { return ['Uova', 'albume 500g = 1 brick · oppure 4 uova']; }],
-  [/^Mozzarella/, function(g) { return ['Mozzarella', 'High Protein Lidl ' + g + 'g = ' + Math.round(g / 100) + ' buste (100g sgocciolati l\'una) · Santa Lucia La Leggera ' + g + 'g = 1 mozzarella da 125g + 75g']; }],
-  [/^Fiocchi di latte/, function(g) { return ['Fiocchi di latte', 'Bayernland o Milbona High Protein: ' + g + 'g = 1 vaschetta da 150g + 50g']; }],
-  [/^Quark/, function(g) { return ['Quark o skyr', 'Skyr Danone 0% ' + g + 'g = 1 vasetto da 150g + 50g']; }],
+  [/^Mozzarella/, function(g) { return ['Mozzarella', 'High Protein Lidl: 2 buste (100g sgocciolati l\'una) · Santa Lucia La Leggera: 2 mozzarelle da 125g']; }],
+  [/^Fiocchi di latte/, function(g) { return ['Fiocchi di latte', 'Bayernland o Milbona High Protein: 2 vaschette da 150g']; }],
+  [/^Skyr/, function(g) { return ['Skyr', 'Skyr Danone 0%: 2 vasetti da 150g']; }],
   [/^Yogurt greco/, function(g) { return ['Yogurt', 'Delta 0% o Zorbas 0%: ' + g + 'g = 1 vasetto · Skyr Danone 0% ' + g + 'g = 1 vasetto']; }],
   [/^Pane integrale/, function(g) { return ['Pane', 'Pan Bauletto Lidl o 8 cereali U!: ' + g + 'g = ' + Math.round(g / 25) + ' fette · pane integrale Carrefour o Filone Rustico: ' + g + 'g pesati · Fette Integrali Mulino Bianco: ' + Math.round(g * 0.65) + 'g = ' + altFette(g * 0.65 / 8.8)]; }],
   [/^Cracker/, function(g) { return ['Cracker', 'Galbusera Piu Integrali: ' + g + 'g = ' + Math.round(g / 7.6) + ' cracker (7,6g l\'uno; nel pacchetto ce ne sono 5)']; }],
@@ -712,6 +712,15 @@ function RicettarioPage() {
           </div>
         </div>
       )}
+
+      {/* ── CONFEZIONI INTERE (13/12/2026): per non lasciare confezioni aperte in frigo ── */}
+      <div style={{ border: '1px solid var(--line)', background: 'var(--bg-2)', padding: 16, marginBottom: 12 }}>
+        <div style={{ fontSize: 10, color: 'var(--accent)', letterSpacing: '0.18em', marginBottom: 8 }}>// CONFEZIONI INTERE · IL CONTO TORNA SULLA SETTIMANA</div>
+        <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.7, fontFamily: 'var(--sans)' }}>
+          Per non lasciare confezioni aperte in frigo, i secondi freschi si usano a confezioni intere. Rispetto ai 200g della tabella di Zappitelli: <b>tempeh 150g</b> (1 confezione, martedi e venerdi) e <b>tofu 180g</b> (1 confezione) sono un po meno; <b>skyr 300g</b> (2 vasetti) e <b>fiocchi di latte 300g</b> (2 vaschette) un po di piu; mozzarella 2 buste, seitan, albume, legumi e yogurt coincidono gia.<br/>
+          Sulla settimana le proteine restano uguali e le calorie scendono di circa 80 (11 al giorno). Il brick di albume si apre mercoledi sera e si finisce sabato: controlla sulla confezione entro quanti giorni va consumato.
+        </div>
+      </div>
 
       {/* ── DISPENSA ── */}
       <div style={{
