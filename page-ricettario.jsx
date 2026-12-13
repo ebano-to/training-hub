@@ -34,7 +34,7 @@ var RICETTARIO = [
   ]},
   { day: 'MARTEDI', schema: 'PRANZO 150g · CENA 180g', kcal: 3200, color: '#FFB84D', meals: [
     { type: 'COLAZIONE', name: 'Pane integrale, burro di arachidi e marmellata',
-      ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g · Marmellata 30g (1 cucchiaio)', steps: [], tip: '' },
+      ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g · Marmellata 30g (1 cucchiaio)', steps: [], tip: 'in alternativa al pane: 65g di fette biscottate integrali (7-8 fette, pesale)' },
     { type: 'SPUNTINO MATTUTINO', name: 'Yogurt greco, frutta e cereali',
       ing: 'Yogurt greco 0% 150g · Frutta fresca o fruttino 150g · Cereali da colazione 50g', steps: [], tip: '' },
     { type: 'PRANZO · DA UFFICIO', name: 'Sorgo con tempeh alla pizzaiola e peperoni',
@@ -92,7 +92,7 @@ var RICETTARIO = [
   ]},
   { day: 'GIOVEDI', schema: 'PRANZO 150g SOLO PRIMO (13:00) · CENA 200g', kcal: 3200, color: '#58ADF7', meals: [
     { type: 'COLAZIONE', name: 'Pane integrale, burro di arachidi e marmellata',
-      ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g · Marmellata 30g (1 cucchiaio)', steps: [], tip: '' },
+      ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g · Marmellata 30g (1 cucchiaio)', steps: [], tip: 'in alternativa al pane: 65g di fette biscottate integrali (7-8 fette, pesale)' },
     { type: 'SPUNTINO MATTUTINO', name: 'Yogurt greco, frutta e cereali',
       ing: 'Yogurt greco 0% 150g · Frutta fresca o fruttino 150g · Cereali da colazione 50g', steps: [], tip: '' },
     { type: 'PRANZO 13:00 · DA UFFICIO', name: 'Orzotto alla curcuma',
@@ -149,7 +149,7 @@ var RICETTARIO = [
   ]},
   { day: 'SABATO', schema: 'PRANZO 180g · CENA 180g', kcal: 3200, color: '#FFB84D', meals: [
     { type: 'COLAZIONE', name: 'Pane integrale, burro di arachidi e marmellata',
-      ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g · Marmellata 30g (1 cucchiaio)', steps: [], tip: '' },
+      ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g · Marmellata 30g (1 cucchiaio)', steps: [], tip: 'in alternativa al pane: 65g di fette biscottate integrali (7-8 fette, pesale)' },
     { type: 'POST-ALLENAMENTO', name: 'Whey isolate',
       ing: 'Whey protein isolate 40g', steps: [], tip: 'subito dopo l\'allenamento' },
     { type: 'PRANZO', name: 'Insalata tiepida di farro ed edamame al basilico',
@@ -175,7 +175,7 @@ var RICETTARIO = [
   ]},
   { day: 'DOMENICA', schema: 'PRANZO 150g · CENA 150g', kcal: 3200, color: '#58ADF7', meals: [
     { type: 'COLAZIONE', name: 'Pane integrale, burro di arachidi e marmellata',
-      ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g · Marmellata 30g (1 cucchiaio)', steps: [], tip: '' },
+      ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g · Marmellata 30g (1 cucchiaio)', steps: [], tip: 'in alternativa al pane: 65g di fette biscottate integrali (7-8 fette, pesale)' },
     { type: 'SPUNTINO MATTUTINO', name: 'Cracker, frutta e whey',
       ing: 'Cracker non salati in superficie 30g · Frutta fresca o fruttino 150g · Whey protein isolate 40g', steps: [], tip: '' },
     { type: 'PRANZO', name: 'Pasta integrale con tofu croccante e peperoni',
@@ -208,7 +208,7 @@ var RICETTARIO = [
 var RIPOSO_ATTIVO = true;
 var RIPOSO_COL = '#58ADF7';
 var R_COL = { type: 'COLAZIONE', name: 'Pane integrale e burro di arachidi',
-  ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g', steps: [], tip: 'senza marmellata nel periodo di riposo' };
+  ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g', steps: [], tip: 'senza marmellata nel periodo di riposo · in alternativa al pane: 65g di fette biscottate integrali (7-8 fette, pesale)' };
 var R_SP1 = { type: 'SPUNTINO MATTUTINO', name: 'Frutta e whey',
   ing: 'Frutta fresca o fruttino 150g · Whey protein isolate 40g', steps: [], tip: 'senza cracker' };
 var R_SP2 = { type: 'SPUNTINO POMERIDIANO', name: 'Yogurt greco e frutta',
