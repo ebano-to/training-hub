@@ -1,15 +1,11 @@
 // LISTA SPESA — Piano Zappitelli 19/10/2026 · Telemetry style
 // Dal 13/12/2026 la lista e' tarata su una spesa OGNI 2 SETTIMANE (richiesta di Federico).
 // Ogni voce: [nome, quantita' per il piano di allenamento, quantita' per il piano riposo]. null = non serve in quel piano.
+// Dal 13/12/2026 le categorie si aprono e si chiudono con un tocco sull'intestazione, e i surgelati stanno tutti insieme.
 
 var SPESA_DATA = [
-  { code: 'FRUTTA_VERDURA', title: 'Frutta e Verdura', color: '#39E75F', items: [
+  { code: 'FRUTTA_VERDURA', title: 'Frutta e Verdura fresca', color: '#39E75F', items: [
     ['Frutta fresca / fruttini (100% frutta)', '18 porzioni da 150g (27 fruttini da 100g)', '28 porzioni da 150g (42 fruttini da 100g)'],
-    ['Verdura a foglia surgelata: spinaci, bieta erbetta o erbette campagnole', '800g', '1,2 kg'],
-    ['Funghi surgelati: porcini a cubetti o champignon a fette (solo funghi)', '400g (2 buste da 300g)', '400g (2 buste da 300g)'],
-    ['Carciofi a spicchi surgelati (Orogel o Casa Ottaviani)', '400g (2 buste da 300g)', '400g (2 buste da 300g)'],
-    ['Punte di asparagi surgelate (Carrefour Classic)', '400g (2 buste da 300g)', '400g (2 buste da 300g)'],
-    ['Fagiolini finissimi surgelati', '400g (la busta da 1 kg basta per 5 volte)', '400g (la busta da 1 kg basta per 5 volte)'],
     ['Peperoni misti', '800g (4 grandi): 2 ora, 2 la 2a settimana', '800g (4 grandi): 2 ora, 2 la 2a settimana'],
     ['Finocchi', '400g (2 medi)', '400g (2 medi)'],
     ['Zucchine', '800g (8 medie): meta ora, meta la 2a settimana', '800g (8 medie): meta ora, meta la 2a settimana'],
@@ -30,9 +26,8 @@ var SPESA_DATA = [
     ['Burro di arachidi', '240g', '420g'],
   ]},
   { code: 'PROTEINE_VEG', title: 'Proteine Vegetali', color: '#58ADF7', items: [
-    ['Tempeh (o seitan, 1 confezione da 200g)', '4 confezioni da 150g (Mar e Ven)', '4 confezioni da 150g (Mar e Ven)'],
+    ['Tempeh', '4 confezioni da 150g (Mar e Ven)', '4 confezioni da 150g (Mar e Ven)'],
     ['Tofu', '2 confezioni da 180g', '2 confezioni da 180g'],
-    ['Edamame Orogel surgelati (busta 330g)', '400g (2 buste)', '400g (2 buste)'],
   ]},
   { code: 'LEGUMI', title: 'Legumi (barattolo/precotti)', color: '#39E75F', items: [
     ['Lenticchie precotte', '2 barattoli da 400g', '2 barattoli da 400g'],
@@ -51,6 +46,14 @@ var SPESA_DATA = [
     ['Polenta Valsugana Integrale', '660g (2 conf. da 330g)', '400g (2 conf. da 330g)'],
     ['Polenta Valsugana Taragna', '300g (1 conf.)', '200g (1 conf.)'],
     ['Pure Pfanni fiocchi SENZA LATTE (4×75g)', '360g (2 conf. da 300g)', '200g (1 conf. da 300g)'],
+  ]},
+  { code: 'SURGELATI', title: 'Surgelati (da prendere per ultimi)', color: '#58ADF7', items: [
+    ['Verdura a foglia surgelata: spinaci, bieta erbetta o erbette campagnole', '800g', '1,2 kg'],
+    ['Funghi surgelati: porcini a cubetti o champignon a fette (solo funghi)', '400g (2 buste da 300g)', '400g (2 buste da 300g)'],
+    ['Carciofi a spicchi surgelati (Orogel o Casa Ottaviani)', '400g (2 buste da 300g)', '400g (2 buste da 300g)'],
+    ['Punte di asparagi surgelate (Carrefour Classic)', '400g (2 buste da 300g)', '400g (2 buste da 300g)'],
+    ['Fagiolini finissimi surgelati', '400g (la busta da 1 kg basta per 5 volte)', '400g (la busta da 1 kg basta per 5 volte)'],
+    ['Edamame Orogel surgelati (busta 330g)', '400g (2 buste)', '400g (2 buste)'],
   ]},
   { code: 'DISPENSA', title: 'Dispensa (verifica scorte)', color: '#6b6b75', items: [
     ['Marmellata', '660g (2 vasetti)', null],
@@ -121,6 +124,27 @@ function SpesaPage() {
   var _z = React.useState(null);
   var zoom = _z[0];
   var setZoom = _z[1];
+
+  // Categorie chiuse: { codice: true }. Tutte aperte all'inizio; la scelta resta salvata nel browser.
+  var _c = React.useState(function() {
+    try { return JSON.parse(localStorage.getItem(SPESA_STORAGE_KEY + '_chiuse')) || {}; } catch(e) { return {}; }
+  });
+  var chiuse = _c[0];
+  var setChiuse = _c[1];
+  function salvaChiuse(next) {
+    setChiuse(next);
+    try { localStorage.setItem(SPESA_STORAGE_KEY + '_chiuse', JSON.stringify(next)); } catch(e) {}
+  }
+  function toggleSezione(code) {
+    var next = Object.assign({}, chiuse);
+    next[code] = !next[code];
+    salvaChiuse(next);
+  }
+  function tutteLeSezioni(chiudi) {
+    var next = {};
+    SPESA_DATA.forEach(function(sec) { next[sec.code] = chiudi; });
+    salvaChiuse(next);
+  }
 
   function persist(next) {
     setChecked(next);
@@ -220,6 +244,20 @@ function SpesaPage() {
         </div>
       </div>
 
+      {/* ── APRI / CHIUDI TUTTE LE CATEGORIE ── */}
+      <div style={{ display: 'flex', gap: 8, marginBottom: 12 }}>
+        <button onClick={function() { tutteLeSezioni(false); }} style={{
+          flex: 1, padding: '8px 0', background: 'transparent', color: 'var(--fg-3)',
+          border: '1px solid var(--line)', fontFamily: 'var(--display)', fontSize: 12,
+          letterSpacing: '0.08em', fontWeight: 700, cursor: 'pointer'
+        }}>ESPANDI TUTTE</button>
+        <button onClick={function() { tutteLeSezioni(true); }} style={{
+          flex: 1, padding: '8px 0', background: 'transparent', color: 'var(--fg-3)',
+          border: '1px solid var(--line)', fontFamily: 'var(--display)', fontSize: 12,
+          letterSpacing: '0.08em', fontWeight: 700, cursor: 'pointer'
+        }}>COMPRIMI TUTTE</button>
+      </div>
+
       {/* ── SECTIONS ── */}
       {SEZIONI.map(function(sec, si) {
         var secChecked = 0;
@@ -227,16 +265,17 @@ function SpesaPage() {
           if (checked[chiave(it[0])]) secChecked++;
         });
         var secDone = secChecked === sec.items.length;
+        var aperta = !chiuse[sec.code];
 
         return (
           <div key={si} style={{
             border: '1px solid ' + (secDone ? sec.color + '66' : 'var(--line)'),
             background: 'var(--bg-2)', marginBottom: 12
           }}>
-            {/* Section header */}
-            <div style={{
+            {/* Section header: un tocco apre o chiude la categoria */}
+            <div onClick={function() { toggleSezione(sec.code); }} style={{
               display: 'flex', justifyContent: 'space-between', alignItems: 'center',
-              padding: '12px 16px', borderBottom: '1px solid var(--line)'
+              padding: '12px 16px', borderBottom: aperta ? '1px solid var(--line)' : 'none', cursor: 'pointer'
             }}>
               <div>
                 <div style={{ fontSize: 10, color: sec.color, letterSpacing: '0.18em' }}>// {sec.code}</div>
@@ -247,11 +286,15 @@ function SpesaPage() {
                   fontSize: 22, color: secDone ? sec.color : 'var(--fg)', lineHeight: 1
                 }}>{secChecked}</span>
                 <span style={{ fontSize: 12, color: 'var(--fg-3)' }}>/{sec.items.length}</span>
+                <span style={{
+                  fontSize: 16, color: sec.color, marginLeft: 12, transition: 'transform 0.2s',
+                  transform: aperta ? 'rotate(90deg)' : 'rotate(0deg)', display: 'inline-block'
+                }}>&#9654;</span>
               </div>
             </div>
 
             {/* Items */}
-            {sec.items.map(function(it, ii) {
+            {aperta && sec.items.map(function(it, ii) {
               var isChecked = !!checked[chiave(it[0])];
               return (
                 <div key={it[0]} onClick={function() { toggle(it[0]); }}
