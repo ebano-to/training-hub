@@ -402,10 +402,15 @@ function SpesaPage() {
                     ? <img src={SPESA_NEGOZI[it[2]].logo} alt={SPESA_NEGOZI[it[2]].nome} title={'Si compra da ' + SPESA_NEGOZI[it[2]].nome}
                         style={{ height: 18, width: 'auto', marginLeft: 8, verticalAlign: 'middle', background: '#FFFFFF', padding: 2, borderRadius: 2 }} />
                     : <span style={{ marginLeft: 8, fontSize: 9, letterSpacing: '0.1em', fontFamily: 'var(--mono)', display: 'inline-block', color: SPESA_NEGOZI.O.col, outline: '1px solid ' + SPESA_NEGOZI.O.acc, padding: '1px 6px', whiteSpace: 'nowrap' }}>ONLINE</span>) : null}</span>
-                  {/* Foto del prodotto: miniatura, si apre a tutto schermo senza spuntare la voce */}
+                  {/* Qty */}
+                  <span style={{
+                    fontSize: 12, fontFamily: 'var(--mono)', color: 'var(--fg-2)',
+                    letterSpacing: '0.04em', textAlign: 'right', maxWidth: '42%', lineHeight: 1.35
+                  }}>{it[1]}</span>
+                  {/* Foto del prodotto, in fondo alla riga cosi' restano incolonnate (14/12/2026): miniatura, si apre a tutto schermo senza spuntare la voce */}
                   {(function() {
                     var f = spesaFotoNegozio(spesaFoto(it[0]), negozio);
-                    if (!f) return null;
+                    if (!f) return <span style={{ flexShrink: 0, width: 44, height: 44 }} />;
                     return (
                       <span onClick={function(e) { e.stopPropagation(); setZoom({ foto: f, i: 0, nome: it[3] }); }}
                         title="Vedi la foto del prodotto"
@@ -418,11 +423,6 @@ function SpesaPage() {
                       </span>
                     );
                   })()}
-                  {/* Qty */}
-                  <span style={{
-                    fontSize: 12, fontFamily: 'var(--mono)', color: 'var(--fg-3)',
-                    letterSpacing: '0.04em', textAlign: 'right', maxWidth: '46%', lineHeight: 1.35
-                  }}>{it[1]}</span>
                 </div>
               );
             })}
