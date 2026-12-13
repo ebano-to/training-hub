@@ -374,7 +374,7 @@ function SpesaPage() {
                 <div key={it[0]} onClick={function() { toggle(it[0]); }}
                   style={{
                     display: 'flex', alignItems: 'center', gap: 12,
-                    padding: '10px 16px',
+                    padding: '10px 16px', minHeight: 64, boxSizing: 'border-box',
                     borderBottom: ii < sec.items.length - 1 ? '1px solid var(--line)' : 'none',
                     cursor: 'pointer',
                     opacity: isChecked ? 0.35 : 1,
@@ -410,11 +410,11 @@ function SpesaPage() {
                   {/* Foto del prodotto, in fondo alla riga cosi' restano incolonnate (14/12/2026): miniatura, si apre a tutto schermo senza spuntare la voce */}
                   {(function() {
                     var f = spesaFotoNegozio(spesaFoto(it[0]), negozio);
-                    if (!f) return <span style={{ flexShrink: 0, width: 44, height: 44 }} />;
+                    if (!f) return <span style={{ flexShrink: 0, width: 44, height: 44, display: 'block' }} />;
                     return (
                       <span onClick={function(e) { e.stopPropagation(); setZoom({ foto: f, i: 0, nome: it[3] }); }}
                         title="Vedi la foto del prodotto"
-                        style={{ position: 'relative', flexShrink: 0, width: 44, height: 44, border: '1px solid var(--line-2)', background: '#fff', overflow: 'hidden' }}>
+                        style={{ position: 'relative', flexShrink: 0, width: 44, height: 44, boxSizing: 'border-box', display: 'block', border: '1px solid var(--line-2)', background: '#fff', overflow: 'hidden' }}>
                         <img src={'spesa-foto/' + f[0]} alt={'Foto: ' + it[3]} loading="lazy"
                           style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
                         {f.length > 1 && (
