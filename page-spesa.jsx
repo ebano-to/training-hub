@@ -129,9 +129,10 @@ var SPESA_FOTO_NOTE = {
 // Colori dei negozi (14/12/2026). Nessuno dei due marchi pubblica i codici ufficiali:
 // Lidl blu #0050AA e' il colore-tema del negozio Lidl su Everli; giallo #FFF000 e rosso #E60A14 sono i valori piu' citati.
 // Carrefour blu #004A97 (Pantone 286 C) e rosso #DA291C (Pantone 485 C).
+// I due blu sono quasi uguali: per distinguerli a colpo d'occhio Lidl usa il giallo come fondo e il blu per il testo.
 var SPESA_NEGOZI = {
   C: { nome: 'CARREFOUR', bg: '#004A97', fg: '#FFFFFF', acc: '#DA291C' },
-  L: { nome: 'LIDL', bg: '#0050AA', fg: '#FFF000', acc: '#E60A14' },
+  L: { nome: 'LIDL', bg: '#FFF000', fg: '#0050AA', acc: '#E60A14' },
   O: { nome: 'ONLINE', bg: 'transparent', fg: '#a1a1aa', acc: '#6b6b75' }
 };
 // Foto da mostrare per prime quando e' scelto un negozio (la marca che si trova li').
