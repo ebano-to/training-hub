@@ -41,7 +41,7 @@ var SPESA_DATA = [
     ['Pasta integrale (Girolomoni)', '1,1 kg (3 pacchi da 500g)', '600g (2 pacchi da 500g)'],
     ['Grano saraceno decorticato', '660g (2 conf. da 500g)', '400g (1 conf. da 500g)'],
     ['Sorgo in chicchi', '700g', '400g'],
-    ['Orzo perlato (anche precotto, 10 minuti)', '300g', '200g'],
+    ['Orzo perlato (in casa c\'e il precotto da finire)', '300g', '200g'],
     ['Quinoa', '700g (3 buste da 300g)', '400g (2 buste da 300g)'],
     ['Polenta Valsugana Integrale', '660g (2 conf. da 330g)', '400g (2 conf. da 330g)'],
     ['Polenta Valsugana Taragna', '300g (1 conf.)', '200g (1 conf.)'],
@@ -107,6 +107,8 @@ var SPESA_FOTO = [
   ['Salsa di soia', ['salsa-di-soia.jpg']],
 ];
 var SPESA_FOTO_NOTE = {
+  'orzo-precotto-carrefour.jpg': 'In casa, da finire: orzo precotto Carrefour. Da ricomprare: orzo perlato normale',
+  'cereali-honey-hoops.jpg': 'In casa, da finire', 'cereali-choco-balls.jpg': 'In casa, da finire', 'cereali-choco-rice.jpg': 'In casa, da finire',
   'pane-integrale-carrefour.jpg': 'Alternativa: pane integrale Carrefour Classic (va pesato)',
   'yogurt-zorbas.jpg': 'Alternativa: Zorbas 0% bio',
   'fiocchi-milbona-high-protein.jpg': 'Alternativa: Milbona High Protein',
