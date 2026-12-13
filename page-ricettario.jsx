@@ -700,58 +700,6 @@ function RicettarioPage() {
         </div>
       )}
 
-      {/* ── COS'E' IL PIANO RIPOSO ── */}
-      {isRiposo && (
-        <div style={{ border: '1px solid ' + RIPOSO_COL, background: 'var(--bg-2)', padding: 16, marginBottom: 12 }}>
-          <div style={{ fontSize: 10, color: RIPOSO_COL, letterSpacing: '0.18em', marginBottom: 8 }}>// PIANO RIPOSO · STIMA PONTE, NON UN PIANO DI ZAPPITELLI</div>
-          <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.6, fontFamily: 'var(--sans)' }}>
-            Stop dagli allenamenti dopo l'intervento del 09/12/2026. Consumo stimato da fermo 2200-2500 kcal al giorno (Garmin tarato sul bilancio del peso, giugno-dicembre 2026). Rispetto alla domenica del piano 19/10: via cereali, cracker e marmellata, primo da 150 a 100g; secondi, whey, yogurt, verdure ed EVO invariati. Stessi piatti di sempre. Proteine ≈175g; per portarle a ≈190g, whey 30g al posto del grana.
-          </div>
-          <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.6, fontFamily: 'var(--sans)', marginTop: 8 }}>
-            Correzione col peso (media a 7 giorni, soglia 0,3 kg a settimana, prima settimana esclusa): se sale, togli il burro di arachidi (≈2270 kcal); se scende, primo a 120g (≈2590 kcal).
-          </div>
-        </div>
-      )}
-
-      {/* ── CONFEZIONI INTERE (13/12/2026): per non lasciare confezioni aperte in frigo ── */}
-      <div style={{ border: '1px solid var(--line)', background: 'var(--bg-2)', padding: 16, marginBottom: 12 }}>
-        <div style={{ fontSize: 10, color: 'var(--accent)', letterSpacing: '0.18em', marginBottom: 8 }}>// CONFEZIONI INTERE · IL CONTO TORNA SULLA SETTIMANA</div>
-        <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.7, fontFamily: 'var(--sans)' }}>
-          Per non lasciare confezioni aperte in frigo, i secondi freschi si usano a confezioni intere. Rispetto ai 200g della tabella di Zappitelli: <b>tempeh 150g</b> (1 confezione, martedi e venerdi) e <b>tofu 180g</b> (1 confezione) sono un po meno; <b>skyr 300g</b> (2 vasetti) e <b>fiocchi di latte 300g</b> (2 vaschette) un po di piu; mozzarella 2 buste, seitan, albume, legumi e yogurt coincidono gia.<br/>
-          Sulla settimana le proteine restano uguali e le calorie scendono di circa 80 (11 al giorno). Il brick di albume si apre mercoledi sera e si finisce sabato: controlla sulla confezione entro quanti giorni va consumato.
-        </div>
-      </div>
-
-      {/* ── DISPENSA ── */}
-      <div style={{
-        border: '1px solid var(--line)', background: 'var(--bg-2)', padding: 16, marginBottom: 12
-      }}>
-        <div style={{ fontSize: 10, color: 'var(--fg-3)', letterSpacing: '0.18em', marginBottom: 8 }}>// DISPENSA · CALORIE ZERO</div>
-        <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.6, fontFamily: 'var(--sans)' }}>
-          Sale, pepe nero, peperoncino, aglio (fresco e in polvere), cipolla in polvere, zenzero in polvere, curcuma, paprika dolce/affumicata, curry, noce moscata, origano, rosmarino, timo, salvia, basilico, prezzemolo, erba cipollina, limone, pepe rosa, aceto di mele, salsa di soia (1 cucchiaino), polpa o passata di pomodoro, senape, capperi.
-        </div>
-      </div>
-
-      {/* ── PRANZI DA UFFICIO (13/12/2026): da lunedi' a giovedi' il pranzo si porta da casa ── */}
-      <div style={{ border: '1px solid var(--line)', background: 'var(--bg-2)', padding: 16, marginBottom: 12 }}>
-        <div style={{ fontSize: 10, color: 'var(--accent)', letterSpacing: '0.18em', marginBottom: 8 }}>// PRANZI DA UFFICIO · LUNEDI-GIOVEDI</div>
-        <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.7, fontFamily: 'var(--sans)' }}>
-          I pranzi da lunedi a giovedi sono scritti per essere <b>preparati la sera prima</b> e portati via: lunedi si prepara domenica sera, insieme al sorgo. Olio, limone e grana si mettono gia nel contenitore.<br/>
-          Contenitore in frigo fino al mattino; in ufficio di nuovo in frigo, oppure borsa termica. In ufficio c'e il microonde: 1-2 minuti col coperchio appoggiato, non chiuso. Sono comunque buoni anche a temperatura ambiente.<br/>
-          Venerdi, sabato e domenica il pranzo e a casa e si cucina al momento.
-        </div>
-      </div>
-
-      {/* ── PREPARAZIONE DEL WEEKEND (aggiornato 13/12/2026): resta solo il sorgo, il grano saraceno cuoce in 12 minuti ── */}
-      <div style={{ border: '1px solid var(--line)', background: 'var(--bg-2)', padding: 16, marginBottom: 12 }}>
-        <div style={{ fontSize: 10, color: 'var(--accent)', letterSpacing: '0.18em', marginBottom: 8 }}>// PREPARAZIONE DEL WEEKEND · DOMENICA IL SORGO</div>
-        <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.7, fontFamily: 'var(--sans)' }}>
-          <b>Domenica · sorgo, una cottura per lunedi e martedi a pranzo: {isRiposo ? '200g a secco (100g + 100g)' : '350g a secco (200g lunedi + 150g martedi)'}.</b> Sciacqualo, poi acqua salata abbondante a fuoco basso: integrale 40-50 min (l'ammollo di una notte e facoltativo e accorcia), decorticato 15-20 min dopo 2 ore di ammollo oppure circa 40 senza. Deve restare tenero ma consistente. Vale la confezione che compri. Scola, pesa il cotto e fai due contenitori: {isRiposo ? 'meta per lunedi e meta per martedi' : 'per lunedi 4 parti su 7 (il 57% del peso), per martedi le altre 3 (il 43%)'}.<br/>
-          Pesando il cotto e dividendolo cosi, i grammi a secco del piano tornano senza ripesare in settimana. In frigo entro un'ora dalla cottura, niente freezer. Il sorgo va nei contenitori dei pranzi cosi com'e, freddo.<br/>
-          Tutto il resto si cucina al momento. Il grano saraceno (sabato a pranzo e lunedi a cena) non va preparato prima: 12 minuti, senza ammollo.
-        </div>
-      </div>
-
       {/* ── EXPAND/COLLAPSE ── */}
       <div style={{ display: 'flex', gap: 8, marginBottom: 12 }}>
         <button onClick={expandAll} style={{
@@ -892,6 +840,59 @@ function RicettarioPage() {
           </div>
         );
       })}
+
+      {/* ── REGOLE E SPIEGAZIONI: dal 13/12/2026 stanno sotto i giorni, cosi' in cima si vede subito il menu' di oggi ── */}
+      {/* ── COS'E' IL PIANO RIPOSO ── */}
+      {isRiposo && (
+        <div style={{ border: '1px solid ' + RIPOSO_COL, background: 'var(--bg-2)', padding: 16, marginBottom: 12 }}>
+          <div style={{ fontSize: 10, color: RIPOSO_COL, letterSpacing: '0.18em', marginBottom: 8 }}>// PIANO RIPOSO · STIMA PONTE, NON UN PIANO DI ZAPPITELLI</div>
+          <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.6, fontFamily: 'var(--sans)' }}>
+            Stop dagli allenamenti dopo l'intervento del 09/12/2026. Consumo stimato da fermo 2200-2500 kcal al giorno (Garmin tarato sul bilancio del peso, giugno-dicembre 2026). Rispetto alla domenica del piano 19/10: via cereali, cracker e marmellata, primo da 150 a 100g; secondi, whey, yogurt, verdure ed EVO invariati. Stessi piatti di sempre. Proteine ≈175g; per portarle a ≈190g, whey 30g al posto del grana.
+          </div>
+          <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.6, fontFamily: 'var(--sans)', marginTop: 8 }}>
+            Correzione col peso (media a 7 giorni, soglia 0,3 kg a settimana, prima settimana esclusa): se sale, togli il burro di arachidi (≈2270 kcal); se scende, primo a 120g (≈2590 kcal).
+          </div>
+        </div>
+      )}
+
+      {/* ── CONFEZIONI INTERE (13/12/2026): per non lasciare confezioni aperte in frigo ── */}
+      <div style={{ border: '1px solid var(--line)', background: 'var(--bg-2)', padding: 16, marginBottom: 12 }}>
+        <div style={{ fontSize: 10, color: 'var(--accent)', letterSpacing: '0.18em', marginBottom: 8 }}>// CONFEZIONI INTERE · IL CONTO TORNA SULLA SETTIMANA</div>
+        <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.7, fontFamily: 'var(--sans)' }}>
+          Per non lasciare confezioni aperte in frigo, i secondi freschi si usano a confezioni intere. Rispetto ai 200g della tabella di Zappitelli: <b>tempeh 150g</b> (1 confezione, martedi e venerdi) e <b>tofu 180g</b> (1 confezione) sono un po meno; <b>skyr 300g</b> (2 vasetti) e <b>fiocchi di latte 300g</b> (2 vaschette) un po di piu; mozzarella 2 buste, seitan, albume, legumi e yogurt coincidono gia.<br/>
+          Sulla settimana le proteine restano uguali e le calorie scendono di circa 80 (11 al giorno). Il brick di albume si apre mercoledi sera e si finisce sabato: controlla sulla confezione entro quanti giorni va consumato.
+        </div>
+      </div>
+
+      {/* ── DISPENSA ── */}
+      <div style={{
+        border: '1px solid var(--line)', background: 'var(--bg-2)', padding: 16, marginBottom: 12
+      }}>
+        <div style={{ fontSize: 10, color: 'var(--fg-3)', letterSpacing: '0.18em', marginBottom: 8 }}>// DISPENSA · CALORIE ZERO</div>
+        <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.6, fontFamily: 'var(--sans)' }}>
+          Sale, pepe nero, peperoncino, aglio (fresco e in polvere), cipolla in polvere, zenzero in polvere, curcuma, paprika dolce/affumicata, curry, noce moscata, origano, rosmarino, timo, salvia, basilico, prezzemolo, erba cipollina, limone, pepe rosa, aceto di mele, salsa di soia (1 cucchiaino), polpa o passata di pomodoro, senape, capperi.
+        </div>
+      </div>
+
+      {/* ── PRANZI DA UFFICIO (13/12/2026): da lunedi' a giovedi' il pranzo si porta da casa ── */}
+      <div style={{ border: '1px solid var(--line)', background: 'var(--bg-2)', padding: 16, marginBottom: 12 }}>
+        <div style={{ fontSize: 10, color: 'var(--accent)', letterSpacing: '0.18em', marginBottom: 8 }}>// PRANZI DA UFFICIO · LUNEDI-GIOVEDI</div>
+        <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.7, fontFamily: 'var(--sans)' }}>
+          I pranzi da lunedi a giovedi sono scritti per essere <b>preparati la sera prima</b> e portati via: lunedi si prepara domenica sera, insieme al sorgo. Olio, limone e grana si mettono gia nel contenitore.<br/>
+          Contenitore in frigo fino al mattino; in ufficio di nuovo in frigo, oppure borsa termica. In ufficio c'e il microonde: 1-2 minuti col coperchio appoggiato, non chiuso. Sono comunque buoni anche a temperatura ambiente.<br/>
+          Venerdi, sabato e domenica il pranzo e a casa e si cucina al momento.
+        </div>
+      </div>
+
+      {/* ── PREPARAZIONE DEL WEEKEND (aggiornato 13/12/2026): resta solo il sorgo, il grano saraceno cuoce in 12 minuti ── */}
+      <div style={{ border: '1px solid var(--line)', background: 'var(--bg-2)', padding: 16, marginBottom: 12 }}>
+        <div style={{ fontSize: 10, color: 'var(--accent)', letterSpacing: '0.18em', marginBottom: 8 }}>// PREPARAZIONE DEL WEEKEND · DOMENICA IL SORGO</div>
+        <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.7, fontFamily: 'var(--sans)' }}>
+          <b>Domenica · sorgo, una cottura per lunedi e martedi a pranzo: {isRiposo ? '200g a secco (100g + 100g)' : '350g a secco (200g lunedi + 150g martedi)'}.</b> Sciacqualo, poi acqua salata abbondante a fuoco basso: integrale 40-50 min (l'ammollo di una notte e facoltativo e accorcia), decorticato 15-20 min dopo 2 ore di ammollo oppure circa 40 senza. Deve restare tenero ma consistente. Vale la confezione che compri. Scola, pesa il cotto e fai due contenitori: {isRiposo ? 'meta per lunedi e meta per martedi' : 'per lunedi 4 parti su 7 (il 57% del peso), per martedi le altre 3 (il 43%)'}.<br/>
+          Pesando il cotto e dividendolo cosi, i grammi a secco del piano tornano senza ripesare in settimana. In frigo entro un'ora dalla cottura, niente freezer. Il sorgo va nei contenitori dei pranzi cosi com'e, freddo.<br/>
+          Tutto il resto si cucina al momento. Il grano saraceno (sabato a pranzo e lunedi a cena) non va preparato prima: 12 minuti, senza ammollo.
+        </div>
+      </div>
 
       {/* ── FOOTER NOTE ── */}
       <div style={{
