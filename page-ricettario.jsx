@@ -34,7 +34,7 @@ var RICETTARIO = [
   ]},
   { day: 'MARTEDI', schema: 'PRANZO 150g · CENA 180g', kcal: 3200, color: '#FFB84D', meals: [
     { type: 'COLAZIONE', name: 'Pane integrale, burro di arachidi e marmellata',
-      ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g · Marmellata 30g (1 cucchiaio)', steps: [], tip: 'in alternativa al pane: 65g di fette biscottate integrali (Mulino Bianco Fette Integrali: 7 fette e mezza)' },
+      ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g · Marmellata 30g (1 cucchiaio)', steps: [], tip: '' },
     { type: 'SPUNTINO MATTUTINO', name: 'Yogurt greco, frutta e cereali',
       ing: 'Yogurt greco 0% 150g · Frutta fresca o fruttino 150g · Cereali da colazione 50g', steps: [], tip: '' },
     { type: 'PRANZO · DA UFFICIO', name: 'Sorgo con tempeh alla pizzaiola e peperoni',
@@ -92,7 +92,7 @@ var RICETTARIO = [
   ]},
   { day: 'GIOVEDI', schema: 'PRANZO 150g SOLO PRIMO (13:00) · CENA 200g', kcal: 3200, color: '#58ADF7', meals: [
     { type: 'COLAZIONE', name: 'Pane integrale, burro di arachidi e marmellata',
-      ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g · Marmellata 30g (1 cucchiaio)', steps: [], tip: 'in alternativa al pane: 65g di fette biscottate integrali (Mulino Bianco Fette Integrali: 7 fette e mezza)' },
+      ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g · Marmellata 30g (1 cucchiaio)', steps: [], tip: '' },
     { type: 'SPUNTINO MATTUTINO', name: 'Yogurt greco, frutta e cereali',
       ing: 'Yogurt greco 0% 150g · Frutta fresca o fruttino 150g · Cereali da colazione 50g', steps: [], tip: '' },
     { type: 'PRANZO 13:00 · DA UFFICIO', name: 'Orzotto alla curcuma',
@@ -149,7 +149,7 @@ var RICETTARIO = [
   ]},
   { day: 'SABATO', schema: 'PRANZO 180g · CENA 180g', kcal: 3200, color: '#FFB84D', meals: [
     { type: 'COLAZIONE', name: 'Pane integrale, burro di arachidi e marmellata',
-      ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g · Marmellata 30g (1 cucchiaio)', steps: [], tip: 'in alternativa al pane: 65g di fette biscottate integrali (Mulino Bianco Fette Integrali: 7 fette e mezza)' },
+      ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g · Marmellata 30g (1 cucchiaio)', steps: [], tip: '' },
     { type: 'POST-ALLENAMENTO', name: 'Whey isolate',
       ing: 'Whey protein isolate 40g', steps: [], tip: 'subito dopo l\'allenamento' },
     { type: 'PRANZO', name: 'Insalata tiepida di grano saraceno ed edamame al basilico',
@@ -175,7 +175,7 @@ var RICETTARIO = [
   ]},
   { day: 'DOMENICA', schema: 'PRANZO 150g · CENA 150g', kcal: 3200, color: '#58ADF7', meals: [
     { type: 'COLAZIONE', name: 'Pane integrale, burro di arachidi e marmellata',
-      ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g · Marmellata 30g (1 cucchiaio)', steps: [], tip: 'in alternativa al pane: 65g di fette biscottate integrali (Mulino Bianco Fette Integrali: 7 fette e mezza)' },
+      ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g · Marmellata 30g (1 cucchiaio)', steps: [], tip: '' },
     { type: 'SPUNTINO MATTUTINO', name: 'Cracker, frutta e whey',
       ing: 'Cracker non salati in superficie 30g · Frutta fresca o fruttino 150g · Whey protein isolate 40g', steps: [], tip: '' },
     { type: 'PRANZO', name: 'Pasta integrale con tofu croccante e peperoni',
@@ -208,7 +208,7 @@ var RICETTARIO = [
 var RIPOSO_ATTIVO = true;
 var RIPOSO_COL = '#58ADF7';
 var R_COL = { type: 'COLAZIONE', name: 'Pane integrale e burro di arachidi',
-  ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g', steps: [], tip: 'senza marmellata nel periodo di riposo · in alternativa al pane: 65g di fette biscottate integrali (Mulino Bianco Fette Integrali: 7 fette e mezza)' };
+  ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g', steps: [], tip: 'senza marmellata nel periodo di riposo' };
 var R_SP1 = { type: 'SPUNTINO MATTUTINO', name: 'Frutta e whey',
   ing: 'Frutta fresca o fruttino 150g · Whey protein isolate 40g', steps: [], tip: 'senza cracker' };
 var R_SP2 = { type: 'SPUNTINO POMERIDIANO', name: 'Yogurt greco e frutta',
@@ -568,6 +568,62 @@ function tipoColore(tipo) {
   return '#a1a1aa';
 }
 
+// ALTERNATIVE (13/12/2026): per ogni ingrediente, i prodotti che Federico ha in casa e che possono sostituirlo,
+// con il peso esatto (dosi della tabella di Zappitelli) e a quante confezioni corrisponde.
+// Ogni riga: [inizio del nome dell'ingrediente, funzione(grammi) -> testo]. Per aggiungere un prodotto basta una riga.
+function altAcqua(g, rapporto) { return Math.round(g * rapporto / 5) * 5; }
+function altPfanni(g) { return g + 'g di polvere, ' + (g * 4) + 'ml di acqua bollente + ' + (Math.round(g * 2.667 / 10) * 10) + 'ml fredda'; }
+function altFette(n) { var m = Math.round(n * 2) / 2; return Math.floor(m) + (m % 1 ? ' fette e mezza' : ' fette'); }
+function altPrimi(g) { return 'altro primo che hai, sempre ' + g + 'g a crudo: pasta integrale, grano saraceno, quinoa, orzo precotto'; }
+var ALTERNATIVE = [
+  [/^Tempeh/, function(g) { return ['Tempeh', 'Tempeh Vemondo ' + g + 'g = 2 panetti da 75g + 50g (la confezione e da 150g) · Seitan Bio Vemondo ' + g + 'g = 1 confezione intera · Tofu Smoked Vemondo ' + g + 'g = 1 confezione da 180g + 20g']; }],
+  [/^Tofu/, function(g) { return ['Tofu', 'Tofu Smoked Vemondo ' + g + 'g = 1 confezione da 180g + 20g; e gia salato: niente salsa di soia · Tempeh Vemondo ' + g + 'g = 2 panetti da 75g + 50g · Seitan Bio Vemondo ' + g + 'g = 1 confezione intera']; }],
+  [/^Edamame/, function(g) { return ['Edamame', 'Bonduelle sottovuoto ' + g + 'g = 3 vaschette (195g) + 5g · Carrefour Bio in lattina ' + g + 'g sgocciolati = 1 lattina (140g) + 60g · cannellini o altri legumi in barattolo 240g sgocciolati']; }],
+  [/^(Lenticchie|Ceci|Borlotti)/, function(g) { return ['Legumi', 'lenticchie, ceci o borlotti: ' + g + 'g sgocciolati, cioe 1 barattolo da 400g (i ceci U! vanno pesati)']; }],
+  [/^Albume 500g/, function(g) { return ['Albume', '1 brick da 500g · oppure 2 uova medie + 250g di albume · oppure 4 uova']; }],
+  [/^Uova 2 medie \+ Albume 250g/, function(g) { return ['Uova', 'albume 500g = 1 brick · oppure 4 uova']; }],
+  [/^Mozzarella/, function(g) { return ['Mozzarella', 'High Protein Lidl ' + g + 'g · Santa Lucia La Leggera ' + g + 'g = 1 mozzarella da 125g + 75g']; }],
+  [/^Fiocchi di latte/, function(g) { return ['Fiocchi di latte', 'Bayernland o Milbona High Protein: ' + g + 'g = 1 vaschetta da 150g + 50g']; }],
+  [/^Quark/, function(g) { return ['Quark o skyr', 'Skyr Danone 0% ' + g + 'g = 1 vasetto da 150g + 50g']; }],
+  [/^Yogurt greco/, function(g) { return ['Yogurt', 'Delta 0% ' + g + 'g = 1 vasetto · Zorbas 0% ' + g + 'g · Skyr Danone 0% ' + g + 'g = 1 vasetto']; }],
+  [/^Pane integrale/, function(g) { return ['Pane', 'Pan Bauletto Lidl o 8 cereali U!: ' + g + 'g = ' + Math.round(g / 25) + ' fette · pane integrale Carrefour o Filone Rustico: ' + g + 'g pesati · Fette Integrali Mulino Bianco: ' + Math.round(g * 0.65) + 'g = ' + altFette(g * 0.65 / 8.8)]; }],
+  [/^Cereali da colazione/, function(g) { return ['Cereali', 'Honey Hoops, Choco Balls o Choco Rice: ' + g + 'g, stesso peso per tutti e tre']; }],
+  [/^Polenta Valsugana Integrale/, function(g) { return ['Polenta', 'La Taragna Valsugana ' + g + 'g in ' + altAcqua(g, 4.5625) + 'ml · La 5 Cereali ' + g + 'g in ' + altAcqua(g, 4.2857) + 'ml · Molino Rossetto taragna ' + g + 'g, acqua 4 volte il volume della farina · Pure Pfanni ' + altPfanni(g)]; }],
+  [/^Polenta taragna/, function(g) { return ['Polenta', 'Valsugana Integrale ' + g + 'g in ' + altAcqua(g, 3.9375) + 'ml · La 5 Cereali ' + g + 'g in ' + altAcqua(g, 4.2857) + 'ml · Pure Pfanni ' + altPfanni(g)]; }],
+  [/^Pure Pfanni/, function(g) { return ['Pure', 'polenta Valsugana Integrale ' + g + 'g in ' + altAcqua(g, 3.9375) + 'ml · La Taragna ' + g + 'g in ' + altAcqua(g, 4.5625) + 'ml · La 5 Cereali ' + g + 'g in ' + altAcqua(g, 4.2857) + 'ml']; }],
+  [/^(Sorgo|Grano saraceno|Quinoa|Orzo|Pasta integrale)/, function(g) { return ['Primo', altPrimi(g)]; }],
+  [/^Funghi/, function(g) { return ['Funghi', 'porcini a cubetti Bosco Reale o champignon a fette Asiago Food: ' + g + 'g, stesso peso']; }],
+  [/^Carciofi/, function(g) { return ['Carciofi', 'Orogel TantoCuore o Casa Ottaviani: ' + g + 'g, stesso peso']; }],
+  [/^(Spinaci|Bieta|Erbette)/, function(g) { return ['Verdura a foglia', 'spinaci U!, bieta erbetta Orogel o erbette campagnole Lidl: ' + g + 'g, stesso peso']; }],
+];
+function alternativePer(ing) {
+  var out = [];
+  ing.split(' · ').forEach(function(parte) {
+    var m = /(\d+)g/.exec(parte);
+    if (!m) return;
+    for (var i = 0; i < ALTERNATIVE.length; i++) {
+      if (ALTERNATIVE[i][0].test(parte)) { out.push(ALTERNATIVE[i][1](parseInt(m[1], 10))); break; }
+    }
+  });
+  return out;
+}
+function Alternative(props) {
+  var alt = alternativePer(props.ing);
+  if (alt.length === 0) return null;
+  return (
+    <div style={{ flexBasis: '100%', borderLeft: '2px solid var(--line-2)', paddingLeft: 12, margin: props.compatto ? '2px 0 0' : '-2px 0 12px' }}>
+      <div style={{ fontSize: 9, letterSpacing: '0.16em', fontFamily: 'var(--mono)', color: '#FFB84D', marginBottom: 3 }}>ALTERNATIVE CON QUELLO CHE HAI IN CASA</div>
+      {alt.map(function(a, i) {
+        return (
+          <div key={i} style={{ fontSize: 11.5, color: 'var(--fg-2)', fontFamily: 'var(--sans)', lineHeight: 1.55 }}>
+            <span style={{ color: 'var(--fg)' }}>{a[0]}:</span> {a[1]}
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
 function RicettarioPage() {
   var ATHLETE = window.TRAINING.ATHLETE;
 
@@ -752,6 +808,7 @@ function RicettarioPage() {
                     <span style={{ fontSize: 13, color: 'var(--fg)', fontFamily: 'var(--sans)' }}>{meal.name}</span>
                     <span style={{ fontSize: 12, color: 'var(--fg-2)', fontFamily: 'var(--mono)', letterSpacing: '0.02em' }}>{meal.ing}</span>
                     {meal.tip ? <span style={{ fontSize: 11, color: 'var(--accent-2)', fontStyle: 'italic' }}>{meal.tip}</span> : null}
+                    <Alternative ing={meal.ing} compatto={true} />
                   </div>
                 );
               }
@@ -782,6 +839,7 @@ function RicettarioPage() {
                   }}>
                     {meal.ing}
                   </div>
+                  <Alternative ing={meal.ing} />
 
                   {/* Kit pasta: calcolatore sempre visibile se il primo e' pasta, altrimenti dietro l'interruttore "oggi faccio pasta".
                       primo = nome e grammi del primo ingrediente, budget = grana 30g se previsto */}
