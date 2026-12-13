@@ -126,14 +126,12 @@ var SPESA_FOTO_NOTE = {
   'edamame-bonduelle-etichetta.jpg': 'Alternativa gia cotta: Bonduelle Legumeria, 3 vaschette',
   'polenta-taragna-molino-rossetto.jpg': 'Alternativa: Molino Rossetto taragna istantanea'
 };
-// Colori dei negozi (14/12/2026). Nessuno dei due marchi pubblica i codici ufficiali:
-// Lidl blu #0050AA e' il colore-tema del negozio Lidl su Everli; giallo #FFF000 e rosso #E60A14 sono i valori piu' citati.
-// Carrefour blu #004A97 (Pantone 286 C) e rosso #DA291C (Pantone 485 C).
-// I due blu sono quasi uguali: per distinguerli a colpo d'occhio Lidl usa il giallo come fondo e il blu per il testo.
+// Negozi (14/12/2026): marchi e colori presi dai file forniti da Federico (spesa-foto/logo-*.svg).
+// Lidl: blu #0050AA, giallo #FFF000, rosso #E60A14. Carrefour: blu #1B51BF, rosso #FD0202.
 var SPESA_NEGOZI = {
-  C: { nome: 'CARREFOUR', bg: '#004A97', fg: '#FFFFFF', acc: '#DA291C' },
-  L: { nome: 'LIDL', bg: '#FFF000', fg: '#0050AA', acc: '#E60A14' },
-  O: { nome: 'ONLINE', bg: 'transparent', fg: '#a1a1aa', acc: '#6b6b75' }
+  C: { nome: 'CARREFOUR', col: '#1B51BF', acc: '#FD0202', logo: 'spesa-foto/logo-carrefour.svg' },
+  L: { nome: 'LIDL', col: '#0050AA', acc: '#E60A14', logo: 'spesa-foto/logo-lidl.svg' },
+  O: { nome: 'ONLINE', col: '#a1a1aa', acc: '#6b6b75', logo: null }
 };
 // Foto da mostrare per prime quando e' scelto un negozio (la marca che si trova li').
 var SPESA_FOTO_PRIMA = { L: ['fiocchi-milbona-high-protein.jpg'] };
@@ -272,14 +270,18 @@ function SpesaPage() {
         {['C', 'L'].map(function(k) {
           var n = SPESA_NEGOZI[k];
           var on = negozio === k;
+          var bordo = '3px solid ' + (on ? n.acc : '#FFFFFF');
           return (
             <button key={k} onClick={function() { scegliNegozio(k); }} style={{
-              flex: 1, padding: '10px 0', cursor: 'pointer',
-              background: n.bg, color: n.fg,
-              borderTop: '2px solid ' + (on ? '#FFFFFF' : n.bg), borderLeft: '2px solid ' + (on ? '#FFFFFF' : n.bg), borderRight: '2px solid ' + (on ? '#FFFFFF' : n.bg), borderBottom: '4px solid ' + n.acc,
+              flex: 1, padding: '6px 0', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 10,
+              background: '#FFFFFF', color: n.col,
+              borderTop: bordo, borderLeft: bordo, borderRight: bordo, borderBottom: bordo,
               opacity: (!negozio || on) ? 1 : 0.35,
               fontFamily: 'var(--display)', fontSize: 13, letterSpacing: '0.08em', fontWeight: 700
-            }}>{n.nome}{on ? ' ✓' : ''}</button>
+            }}>
+              <img src={n.logo} alt="" style={{ height: 30, width: 'auto', display: 'block' }} />
+              <span>{n.nome}{on ? ' ✓' : ''}</span>
+            </button>
           );
         })}
       </div>
@@ -396,7 +398,10 @@ function SpesaPage() {
                     flex: 1, fontSize: 13, fontFamily: 'var(--sans)',
                     color: isChecked ? 'var(--fg-3)' : 'var(--fg-2)',
                     textDecoration: isChecked ? 'line-through' : 'none'
-                  }}>{it[3]}{!negozio && it[2] ? <span style={{ marginLeft: 8, fontSize: 9, letterSpacing: '0.1em', fontFamily: 'var(--mono)', fontWeight: 700, textDecoration: 'none', display: 'inline-block', color: SPESA_NEGOZI[it[2]].fg, background: SPESA_NEGOZI[it[2]].bg, outline: it[2] === 'O' ? '1px solid ' + SPESA_NEGOZI.O.acc : 'none', borderLeft: '3px solid ' + SPESA_NEGOZI[it[2]].acc, padding: '1px 6px', whiteSpace: 'nowrap' }}>{SPESA_NEGOZI[it[2]].nome}</span> : null}</span>
+                  }}>{it[3]}{!negozio && it[2] ? (SPESA_NEGOZI[it[2]].logo
+                    ? <img src={SPESA_NEGOZI[it[2]].logo} alt={SPESA_NEGOZI[it[2]].nome} title={'Si compra da ' + SPESA_NEGOZI[it[2]].nome}
+                        style={{ height: 18, width: 'auto', marginLeft: 8, verticalAlign: 'middle', background: '#FFFFFF', padding: 2, borderRadius: 2 }} />
+                    : <span style={{ marginLeft: 8, fontSize: 9, letterSpacing: '0.1em', fontFamily: 'var(--mono)', display: 'inline-block', color: SPESA_NEGOZI.O.col, outline: '1px solid ' + SPESA_NEGOZI.O.acc, padding: '1px 6px', whiteSpace: 'nowrap' }}>ONLINE</span>) : null}</span>
                   {/* Foto del prodotto: miniatura, si apre a tutto schermo senza spuntare la voce */}
                   {(function() {
                     var f = spesaFotoNegozio(spesaFoto(it[0]), negozio);
