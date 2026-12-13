@@ -19,7 +19,7 @@ var SPESA_DATA = [
     ['Yogurt greco 0% (meglio Delta; va bene Zorbas)', '10 vasetti da 150g', '14 vasetti da 150g'],
     ['Albume liquido', '2 kg (4 brick da 500g)', '3 kg (6 brick da 500g)'],
     ['Uova medie', '8', '8'],
-    ['Mozzarella High Protein (Lidl) o Santa Lucia La Leggera', '4 buste High Protein, oppure 4 mozzarelle da 125g', '4 buste High Protein, oppure 4 mozzarelle da 125g'],
+    ['Mozzarella (meglio High Protein Lidl; in casa da finire la Santa Lucia La Leggera)', '4 buste High Protein (100g sgocciolati l\'una)', '4 buste High Protein (100g sgocciolati l\'una)'],
     ['Skyr bianco 0% (Danone)', '4 vasetti da 150g', '4 vasetti da 150g'],
     ['Fiocchi di latte (meglio Bayernland; va bene Milbona High Protein)', '4 vaschette da 150g', '4 vaschette da 150g'],
     ['Grana / parmigiano', '420g (3 buste da 200g, ne avanza)', '420g (3 buste da 200g, ne avanza)'],
