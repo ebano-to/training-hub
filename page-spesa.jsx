@@ -2,6 +2,7 @@
 // Dal 13/12/2026 la lista e' tarata su una spesa OGNI 2 SETTIMANE (richiesta di Federico).
 // Ogni voce: [nome, quantita' per il piano di allenamento, quantita' per il piano riposo]. null = non serve in quel piano.
 // Quarto elemento facoltativo (14/12/2026): dove si compra. 'C' = solo Carrefour, 'L' = solo Lidl, 'O' = online. Assente = si trova ovunque.
+// Quinto elemento facoltativo: nome da mostrare quando e' scelto un negozio, es. { C: 'marca da Carrefour', L: 'marca da Lidl' }.
 // Dal 13/12/2026 le categorie si aprono e si chiudono con un tocco sull'intestazione, e i surgelati stanno tutti insieme.
 
 var SPESA_DATA = [
@@ -22,7 +23,7 @@ var SPESA_DATA = [
     ['Uova medie', '8', '8'],
     ['Mozzarella (meglio High Protein Lidl; in casa da finire la Santa Lucia La Leggera)', '4 buste High Protein (100g sgocciolati l\'una)', '4 buste High Protein (100g sgocciolati l\'una)', 'L'],
     ['Skyr bianco 0% (Danone)', '4 vasetti da 150g', '4 vasetti da 150g', 'C'],
-    ['Fiocchi di latte (meglio Bayernland; va bene Milbona High Protein)', '4 vaschette da 150g', '4 vaschette da 150g'],
+    ['Fiocchi di latte (Bayernland da Carrefour, Milbona High Protein da Lidl)', '4 vaschette da 150g', '4 vaschette da 150g', '', { C: 'Fiocchi di latte Bayernland', L: 'Fiocchi di latte Milbona High Protein' }],
     ['Grana / parmigiano', '420g (3 buste da 200g, ne avanza)', '420g (3 buste da 200g, ne avanza)'],
     ['Burro di arachidi 100% arachidi (Bulk)', '240g', '420g', 'O'],
   ]},
@@ -125,6 +126,13 @@ var SPESA_FOTO_NOTE = {
   'edamame-bonduelle-etichetta.jpg': 'Alternativa gia cotta: Bonduelle Legumeria, 3 vaschette',
   'polenta-taragna-molino-rossetto.jpg': 'Alternativa: Molino Rossetto taragna istantanea'
 };
+// Foto da mostrare per prime quando e' scelto un negozio (la marca che si trova li').
+var SPESA_FOTO_PRIMA = { L: ['fiocchi-milbona-high-protein.jpg'] };
+function spesaFotoNegozio(foto, negozio) {
+  var prima = (negozio && SPESA_FOTO_PRIMA[negozio]) || [];
+  if (!foto || prima.length === 0) return foto;
+  return foto.filter(function(f) { return prima.indexOf(f) >= 0; }).concat(foto.filter(function(f) { return prima.indexOf(f) < 0; }));
+}
 function spesaFoto(nome) {
   for (var i = 0; i < SPESA_FOTO.length; i++) { if (nome.indexOf(SPESA_FOTO[i][0]) === 0) return SPESA_FOTO[i][1]; }
   return null;
@@ -189,7 +197,7 @@ function SpesaPage() {
   }
   var SEZIONI = SPESA_DATA.map(function(sec) {
     return { code: sec.code, title: sec.title, color: sec.color,
-      items: sec.items.map(function(it) { return [it[0], isRiposo ? it[2] : it[1], it[3] || '']; })
+      items: sec.items.map(function(it) { return [it[0], isRiposo ? it[2] : it[1], it[3] || '', (negozio && it[4] && it[4][negozio]) || it[0]]; })
         .filter(function(it) { return !!it[1] && (!negozio || !it[2] || it[2] === negozio); }) };
   }).filter(function(sec) { return sec.items.length > 0; });
   function chiave(nome) { return (isRiposo ? 'r' : 'a') + '|' + nome; }
@@ -377,16 +385,16 @@ function SpesaPage() {
                     flex: 1, fontSize: 13, fontFamily: 'var(--sans)',
                     color: isChecked ? 'var(--fg-3)' : 'var(--fg-2)',
                     textDecoration: isChecked ? 'line-through' : 'none'
-                  }}>{it[0]}{!negozio && it[2] ? <span style={{ marginLeft: 8, fontSize: 9, letterSpacing: '0.1em', fontFamily: 'var(--mono)', color: '#58ADF7', border: '1px solid #58ADF7', padding: '1px 5px', whiteSpace: 'nowrap' }}>{it[2] === 'C' ? 'CARREFOUR' : it[2] === 'L' ? 'LIDL' : 'ONLINE'}</span> : null}</span>
+                  }}>{it[3]}{!negozio && it[2] ? <span style={{ marginLeft: 8, fontSize: 9, letterSpacing: '0.1em', fontFamily: 'var(--mono)', color: '#58ADF7', border: '1px solid #58ADF7', padding: '1px 5px', whiteSpace: 'nowrap' }}>{it[2] === 'C' ? 'CARREFOUR' : it[2] === 'L' ? 'LIDL' : 'ONLINE'}</span> : null}</span>
                   {/* Foto del prodotto: miniatura, si apre a tutto schermo senza spuntare la voce */}
                   {(function() {
-                    var f = spesaFoto(it[0]);
+                    var f = spesaFotoNegozio(spesaFoto(it[0]), negozio);
                     if (!f) return null;
                     return (
-                      <span onClick={function(e) { e.stopPropagation(); setZoom({ foto: f, i: 0, nome: it[0] }); }}
+                      <span onClick={function(e) { e.stopPropagation(); setZoom({ foto: f, i: 0, nome: it[3] }); }}
                         title="Vedi la foto del prodotto"
                         style={{ position: 'relative', flexShrink: 0, width: 44, height: 44, border: '1px solid var(--line-2)', background: '#fff', overflow: 'hidden' }}>
-                        <img src={'spesa-foto/' + f[0]} alt={'Foto: ' + it[0]} loading="lazy"
+                        <img src={'spesa-foto/' + f[0]} alt={'Foto: ' + it[3]} loading="lazy"
                           style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
                         {f.length > 1 && (
                           <span style={{ position: 'absolute', right: 0, bottom: 0, background: '#000', color: '#fff', fontSize: 9, fontFamily: 'var(--mono)', padding: '1px 3px' }}>{f.length}</span>
