@@ -1,6 +1,7 @@
 // LISTA SPESA — Piano Zappitelli 19/10/2026 · Telemetry style
 // Dal 13/12/2026 la lista e' tarata su una spesa OGNI 2 SETTIMANE (richiesta di Federico).
 // Ogni voce: [nome, quantita' per il piano di allenamento, quantita' per il piano riposo]. null = non serve in quel piano.
+// Quarto elemento facoltativo (14/12/2026): dove si compra. 'C' = solo Carrefour, 'L' = solo Lidl, 'O' = online. Assente = si trova ovunque.
 // Dal 13/12/2026 le categorie si aprono e si chiudono con un tocco sull'intestazione, e i surgelati stanno tutti insieme.
 
 var SPESA_DATA = [
@@ -16,18 +17,18 @@ var SPESA_DATA = [
     ['Erbe fresche (basilico, prezzemolo, salvia, erba cipollina)', '1 vasetto o mazzetto ciascuna', '1 vasetto o mazzetto ciascuna'],
   ]},
   { code: 'LATTICINI_FRESCO', title: 'Latticini e Fresco', color: '#FFB84D', items: [
-    ['Yogurt greco 0% (meglio Delta; va bene Zorbas)', '10 vasetti da 150g', '14 vasetti da 150g'],
-    ['Albume liquido', '2 kg (4 brick da 500g)', '3 kg (6 brick da 500g)'],
+    ['Yogurt greco 0% (meglio Delta; va bene Zorbas)', '10 vasetti da 150g', '14 vasetti da 150g', 'C'],
+    ['Albume liquido', '2 kg (4 brick da 500g)', '3 kg (6 brick da 500g)', 'C'],
     ['Uova medie', '8', '8'],
-    ['Mozzarella (meglio High Protein Lidl; in casa da finire la Santa Lucia La Leggera)', '4 buste High Protein (100g sgocciolati l\'una)', '4 buste High Protein (100g sgocciolati l\'una)'],
-    ['Skyr bianco 0% (Danone)', '4 vasetti da 150g', '4 vasetti da 150g'],
+    ['Mozzarella (meglio High Protein Lidl; in casa da finire la Santa Lucia La Leggera)', '4 buste High Protein (100g sgocciolati l\'una)', '4 buste High Protein (100g sgocciolati l\'una)', 'L'],
+    ['Skyr bianco 0% (Danone)', '4 vasetti da 150g', '4 vasetti da 150g', 'C'],
     ['Fiocchi di latte (meglio Bayernland; va bene Milbona High Protein)', '4 vaschette da 150g', '4 vaschette da 150g'],
     ['Grana / parmigiano', '420g (3 buste da 200g, ne avanza)', '420g (3 buste da 200g, ne avanza)'],
-    ['Burro di arachidi 100% arachidi (Bulk)', '240g', '420g'],
+    ['Burro di arachidi 100% arachidi (Bulk)', '240g', '420g', 'O'],
   ]},
   { code: 'PROTEINE_VEG', title: 'Proteine Vegetali', color: '#58ADF7', items: [
-    ['Tempeh (Vemondo bio, Lidl)', '4 confezioni da 150g (Mar e Ven)', '4 confezioni da 150g (Mar e Ven)'],
-    ['Tofu (Vemondo bio, Lidl: affumicato o al naturale)', '2 confezioni da 180g', '2 confezioni da 180g'],
+    ['Tempeh (Vemondo bio, Lidl)', '4 confezioni da 150g (Mar e Ven)', '4 confezioni da 150g (Mar e Ven)', 'L'],
+    ['Tofu (Vemondo bio, Lidl: affumicato o al naturale)', '2 confezioni da 180g', '2 confezioni da 180g', 'L'],
   ]},
   { code: 'LEGUMI', title: 'Legumi (barattolo/precotti)', color: '#39E75F', items: [
     ['Lenticchie precotte', '2 barattoli da 400g', '2 barattoli da 400g'],
@@ -35,29 +36,29 @@ var SPESA_DATA = [
     ['Fagioli borlotti precotti', '2 barattoli da 400g', '2 barattoli da 400g'],
   ]},
   { code: 'PANE_CEREALI_PRIMI', title: 'Pane, Cereali e Primi', color: '#FFB84D', items: [
-    ['Pane integrale (meglio Pan Bauletto Certossa, Lidl)', '2,2 kg (88 fette; 6 conf. da 400g, da congelare)', '1,4 kg (56 fette; 4 conf. da 400g, da congelare)'],
-    ['Cracker integrali poco salati (Galbusera Piu Integrali)', '1 confezione da 380g (ne servono 32 cracker)', null],
-    ['Cereali da colazione (vanno bene i Crownfield)', '500g', null],
-    ['Pasta integrale (Girolomoni)', '1,1 kg (3 pacchi da 500g)', '600g (2 pacchi da 500g)'],
-    ['Grano saraceno decorticato', '660g (2 conf. da 500g)', '400g (1 conf. da 500g)'],
+    ['Pane integrale (meglio Pan Bauletto Certossa, Lidl)', '2,2 kg (88 fette; 6 conf. da 400g, da congelare)', '1,4 kg (56 fette; 4 conf. da 400g, da congelare)', 'L'],
+    ['Cracker integrali poco salati (Galbusera Piu Integrali)', '1 confezione da 380g (ne servono 32 cracker)', null, 'C'],
+    ['Cereali da colazione (vanno bene i Crownfield)', '500g', null, 'L'],
+    ['Pasta integrale (Girolomoni)', '1,1 kg (3 pacchi da 500g)', '600g (2 pacchi da 500g)', 'O'],
+    ['Grano saraceno decorticato', '660g (2 conf. da 500g)', '400g (1 conf. da 500g)', 'C'],
     ['Sorgo in chicchi', '700g', '400g'],
-    ['Orzo perlato (in casa c\'e il precotto da finire)', '300g', '200g'],
-    ['Quinoa', '700g (3 buste da 300g)', '400g (2 buste da 300g)'],
-    ['Polenta Valsugana Integrale', '660g (2 conf. da 330g)', '400g (2 conf. da 330g)'],
-    ['Polenta Valsugana Taragna', '300g (1 conf.)', '200g (1 conf.)'],
-    ['Pure Pfanni fiocchi SENZA LATTE (4×75g)', '360g (2 conf. da 300g)', '200g (1 conf. da 300g)'],
+    ['Orzo perlato (in casa c\'e il precotto da finire)', '300g', '200g', 'C'],
+    ['Quinoa', '700g (3 buste da 300g)', '400g (2 buste da 300g)', 'C'],
+    ['Polenta Valsugana Integrale', '660g (2 conf. da 330g)', '400g (2 conf. da 330g)', 'C'],
+    ['Polenta Valsugana Taragna', '300g (1 conf.)', '200g (1 conf.)', 'C'],
+    ['Pure Pfanni fiocchi SENZA LATTE (4×75g)', '360g (2 conf. da 300g)', '200g (1 conf. da 300g)', 'C'],
   ]},
   { code: 'SURGELATI', title: 'Surgelati (da prendere per ultimi)', color: '#58ADF7', items: [
     ['Verdura a foglia surgelata: spinaci, bieta erbetta o erbette campagnole', '800g', '1,2 kg'],
     ['Funghi surgelati: porcini a cubetti o champignon a fette (solo funghi)', '400g (2 buste da 300g)', '400g (2 buste da 300g)'],
-    ['Carciofi a spicchi surgelati (Orogel o Casa Ottaviani)', '400g (2 buste da 300g)', '400g (2 buste da 300g)'],
-    ['Punte di asparagi surgelate (Carrefour Classic)', '400g (2 buste da 300g)', '400g (2 buste da 300g)'],
+    ['Carciofi a spicchi surgelati (Orogel o Casa Ottaviani)', '400g (2 buste da 300g)', '400g (2 buste da 300g)', 'C'],
+    ['Punte di asparagi surgelate (Carrefour Classic)', '400g (2 buste da 300g)', '400g (2 buste da 300g)', 'C'],
     ['Fagiolini finissimi surgelati', '400g (la busta da 1 kg basta per 5 volte)', '400g (la busta da 1 kg basta per 5 volte)'],
-    ['Edamame Orogel surgelati (busta 330g)', '400g (2 buste)', '400g (2 buste)'],
+    ['Edamame Orogel surgelati (busta 330g)', '400g (2 buste)', '400g (2 buste)', 'C'],
   ]},
   { code: 'DISPENSA', title: 'Dispensa (verifica scorte)', color: '#6b6b75', items: [
-    ['Marmellata (Fiordifrutta Rigoni)', '660g (2 vasetti)', null],
-    ['Whey protein isolate (solo siero isolato, senza aminoacidi aggiunti)', '600g', '560g'],
+    ['Marmellata (Fiordifrutta Rigoni)', '660g (2 vasetti)', null, 'C'],
+    ['Whey protein isolate (solo siero isolato, senza aminoacidi aggiunti)', '600g', '560g', 'O'],
     ['Olio EVO', '280g', '280g'],
     ['Polpa fine o passata di pomodoro', '2 brick da 390g (aperta dura 3-4 giorni in frigo)', '2 brick da 390g (aperta dura 3-4 giorni in frigo)'],
     ['Salsa di soia', '1 bottiglietta', '1 bottiglietta'],
@@ -175,10 +176,22 @@ function SpesaPage() {
   var piano = _p[0];
   var setPiano = _p[1];
   var isRiposo = SPESA_RIPOSO_ATTIVO && piano === 'riposo';
+  // Negozio in cui mi trovo: '' = vedo tutto, 'C' = Carrefour, 'L' = Lidl. Con un negozio scelto spariscono le voci dell'altro e quelle online.
+  var _n = React.useState(function() {
+    try { return localStorage.getItem(SPESA_STORAGE_KEY + '_negozio') || ''; } catch(e) { return ''; }
+  });
+  var negozio = _n[0];
+  var setNegozio = _n[1];
+  function scegliNegozio(n) {
+    var next = negozio === n ? '' : n;
+    setNegozio(next);
+    try { localStorage.setItem(SPESA_STORAGE_KEY + '_negozio', next); } catch(e) {}
+  }
   var SEZIONI = SPESA_DATA.map(function(sec) {
     return { code: sec.code, title: sec.title, color: sec.color,
-      items: sec.items.map(function(it) { return [it[0], isRiposo ? it[2] : it[1]]; }).filter(function(it) { return !!it[1]; }) };
-  });
+      items: sec.items.map(function(it) { return [it[0], isRiposo ? it[2] : it[1], it[3] || '']; })
+        .filter(function(it) { return !!it[1] && (!negozio || !it[2] || it[2] === negozio); }) };
+  }).filter(function(sec) { return sec.items.length > 0; });
   function chiave(nome) { return (isRiposo ? 'r' : 'a') + '|' + nome; }
 
   function toggle(nome) {
@@ -235,6 +248,27 @@ function SpesaPage() {
           })}
         </div>
       )}
+
+      {/* ── DOVE SONO: Carrefour o Lidl. Un tocco sceglie, un altro tocco sullo stesso toglie la scelta ── */}
+      <div style={{ display: 'flex', gap: 8, marginBottom: 12, alignItems: 'center' }}>
+        <span style={{ fontSize: 10, color: 'var(--fg-2)', letterSpacing: '0.14em', fontFamily: 'var(--mono)', whiteSpace: 'nowrap' }}>SONO DA</span>
+        {[['C', 'CARREFOUR'], ['L', 'LIDL']].map(function(o) {
+          var on = negozio === o[0];
+          return (
+            <button key={o[0]} onClick={function() { scegliNegozio(o[0]); }} style={{
+              flex: 1, padding: '10px 0', cursor: 'pointer',
+              background: on ? '#58ADF7' : 'transparent', color: on ? '#000' : 'var(--fg-2)',
+              border: '1px solid ' + (on ? '#58ADF7' : 'var(--line-2)'),
+              fontFamily: 'var(--display)', fontSize: 12, letterSpacing: '0.08em', fontWeight: 700
+            }}>{o[1]}</button>
+          );
+        })}
+      </div>
+      <div style={{ fontSize: 11, color: 'var(--fg-2)', fontFamily: 'var(--sans)', margin: '-6px 0 12px' }}>
+        {negozio === 'C' ? 'Vedi solo quello che si compra da Carrefour o ovunque. Nascosti i prodotti solo Lidl e quelli online.'
+          : negozio === 'L' ? 'Vedi solo quello che si compra da Lidl o ovunque. Nascosti i prodotti solo Carrefour e quelli online.'
+          : 'Nessun negozio scelto: vedi tutto. Accanto al nome trovi dove si compra.'}
+      </div>
 
       {/* ── PROGRESS BAR ── */}
       <div style={{
@@ -343,7 +377,7 @@ function SpesaPage() {
                     flex: 1, fontSize: 13, fontFamily: 'var(--sans)',
                     color: isChecked ? 'var(--fg-3)' : 'var(--fg-2)',
                     textDecoration: isChecked ? 'line-through' : 'none'
-                  }}>{it[0]}</span>
+                  }}>{it[0]}{!negozio && it[2] ? <span style={{ marginLeft: 8, fontSize: 9, letterSpacing: '0.1em', fontFamily: 'var(--mono)', color: '#58ADF7', border: '1px solid #58ADF7', padding: '1px 5px', whiteSpace: 'nowrap' }}>{it[2] === 'C' ? 'CARREFOUR' : it[2] === 'L' ? 'LIDL' : 'ONLINE'}</span> : null}</span>
                   {/* Foto del prodotto: miniatura, si apre a tutto schermo senza spuntare la voce */}
                   {(function() {
                     var f = spesaFoto(it[0]);
