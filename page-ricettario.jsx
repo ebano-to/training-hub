@@ -207,8 +207,8 @@ var RICETTARIO = [
 // Per toglierlo alla ripresa: RIPOSO_ATTIVO = false (la pagina torna al solo piano di allenamento).
 var RIPOSO_ATTIVO = true;
 var RIPOSO_COL = '#58ADF7';
-var R_COL = { type: 'COLAZIONE', name: 'Pane integrale e burro di arachidi',
-  ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 30g', steps: [], tip: 'senza marmellata nel periodo di riposo' };
+var R_COL = { type: 'COLAZIONE', name: 'Pane integrale, burro di arachidi e marmellata',
+  ing: 'Pane integrale 100g (4 fette) · Burro di arachidi 20g · Marmellata 40g (2 cucchiai)', steps: [], tip: 'a riposo meno burro di arachidi e piu marmellata Fiordifrutta: stesse calorie di 30g di solo burro di arachidi' };
 var R_SP1 = { type: 'SPUNTINO MATTUTINO', name: 'Frutta e whey',
   ing: 'Frutta fresca o fruttino 150g · Whey protein isolate 40g', steps: [], tip: 'senza cracker' };
 var R_SP2 = { type: 'SPUNTINO POMERIDIANO', name: 'Yogurt greco e frutta',
@@ -847,10 +847,10 @@ function RicettarioPage() {
         <div style={{ border: '1px solid ' + RIPOSO_COL, background: 'var(--bg-2)', padding: 16, marginBottom: 12 }}>
           <div style={{ fontSize: 10, color: RIPOSO_COL, letterSpacing: '0.18em', marginBottom: 8 }}>// PIANO RIPOSO · STIMA PONTE, NON UN PIANO DI ZAPPITELLI</div>
           <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.6, fontFamily: 'var(--sans)' }}>
-            Stop dagli allenamenti dopo l'intervento del 09/12/2026. Consumo stimato da fermo 2200-2500 kcal al giorno (Garmin tarato sul bilancio del peso, giugno-dicembre 2026). Rispetto alla domenica del piano 19/10: via cereali, cracker e marmellata, primo da 150 a 100g; secondi, whey, yogurt, verdure ed EVO invariati. Stessi piatti di sempre. Proteine ≈175g; per portarle a ≈190g, whey 30g al posto del grana.
+            Stop dagli allenamenti dopo l'intervento del 09/12/2026. Consumo stimato da fermo 2200-2500 kcal al giorno (Garmin tarato sul bilancio del peso, giugno-dicembre 2026). Rispetto alla domenica del piano 19/10: via cereali e cracker, a colazione 20g di burro di arachidi e 40g di marmellata Fiordifrutta, primo da 150 a 100g; secondi, whey, yogurt, verdure ed EVO invariati. Stessi piatti di sempre. Proteine ≈175g; per portarle a ≈190g, whey 30g al posto del grana.
           </div>
           <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.6, fontFamily: 'var(--sans)', marginTop: 8 }}>
-            Correzione col peso (media a 7 giorni, soglia 0,3 kg a settimana, prima settimana esclusa): se sale, togli il burro di arachidi (≈2270 kcal); se scende, primo a 120g (≈2590 kcal).
+            Correzione col peso (media a 7 giorni, soglia 0,3 kg a settimana, prima settimana esclusa): se sale, togli burro di arachidi e marmellata della colazione (circa 190 kcal in meno); se scende, primo a 120g (circa 140 kcal in piu).
           </div>
         </div>
       )}
@@ -861,6 +861,14 @@ function RicettarioPage() {
         <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.7, fontFamily: 'var(--sans)' }}>
           Per non lasciare confezioni aperte in frigo, i secondi freschi si usano a confezioni intere. Rispetto ai 200g della tabella di Zappitelli: <b>tempeh 150g</b> (1 confezione, martedi e venerdi) e <b>tofu 180g</b> (1 confezione) sono un po meno; <b>skyr 300g</b> (2 vasetti) e <b>fiocchi di latte 300g</b> (2 vaschette) un po di piu; mozzarella 2 buste, seitan, albume, legumi e yogurt coincidono gia.<br/>
           Sulla settimana le proteine restano uguali e le calorie scendono di circa 80 (11 al giorno). Il brick di albume si apre mercoledi sera e si finisce sabato: controlla sulla confezione entro quanti giorni va consumato.
+        </div>
+      </div>
+
+      {/* ── CAPPUCCINO DEL MATTINO (14/12/2026) ── */}
+      <div style={{ border: '1px solid var(--line)', background: 'var(--bg-2)', padding: 16, marginBottom: 12 }}>
+        <div style={{ fontSize: 10, color: 'var(--accent)', letterSpacing: '0.18em', marginBottom: 8 }}>// CAPPUCCINO DEL MATTINO · GIA NEI CONTI</div>
+        <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.7, fontFamily: 'var(--sans)' }}>
+          100ml di latte parzialmente scremato + 1 caffe + 1,5g di zucchero = circa 55 kcal (latte 47, zucchero 6, caffe 2), 5 g di carboidrati e 3 g di proteine. Va bene ogni giorno e non va compensato: col piano allenamento la media sale da circa 3150 a 3205 kcal, cioe proprio sui 3200 di Zappitelli; col piano riposo da circa 2420 a 2475, dentro la stima 2200-2500. Se aumenti latte o zucchero, pesali.
         </div>
       </div>
 
