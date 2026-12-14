@@ -24,13 +24,13 @@ var RICETTARIO = [
     { type: 'CENA', name: 'Grano saraceno ai porcini con lenticchie al rosmarino',
       ing: 'Grano saraceno 150g · Lenticchie precotte 240g (1 barattolo scolato) · Funghi porcini surgelati 200g · EVO 10g',
       steps: [
-        'Grano saraceno (150g): sciacqualo, tostalo 2 min in un pentolino asciutto, poi coprilo di acqua bollente salata e cuoci 12 min. Niente ammollo. Scola: i chicchi devono restare interi.',
-        'Padella: aglio + rosmarino 30s. Lenticchie (barattolo intero, scolato e sciacquato), 3 cucchiai di polpa di pomodoro, peperoncino. 3-4 min, schiaccia un po\' col cucchiaio.',
+        'Grano saraceno (150g): sciacqualo, tostalo 2 min in un pentolino asciutto, poi coprilo di acqua bollente salata e cuoci 10 min (provato il 14/12: 12 erano troppi). Niente ammollo. Scola: i chicchi devono restare interi.',
+        'Padella: aglio + poco rosmarino secco, 30s (meta di quello usato la prima volta: copre tutto). Lenticchie (barattolo intero, scolato e sciacquato), circa 130g di polpa di pomodoro (un terzo di brick: piu della prima volta, lega meglio), peperoncino. 3-4 min, schiaccia un po\' col cucchiaio.',
         'Funghi porcini a cubetti surgelati (200g): in un\'altra padella da congelati con uno spicchio d\'aglio e meta dell\'olio, 8-10 min a fuoco vivo: devono asciugarsi e dorare. Sale, pepe e prezzemolo a fine cottura. Vanno bene anche gli champignon a fette.',
         'Versa il grano saraceno nelle lenticchie, 1 min a fuoco medio: prende il sugo.',
         'Nel piatto grano saraceno e lenticchie, porcini sopra, il resto dell\'olio a crudo (10g in tutto).',
       ],
-      tip: 'Grano saraceno e funghi stanno bene insieme: il chicco tostato sa di nocciola e il porcino lo completa. Le lenticchie schiacciate fanno la cremina che lega.' },
+      tip: 'Provata il 14/12/2026 per tutta la famiglia (dosi raddoppiate): piaciuta a quasi tutti. Correzioni gia scritte sopra: grano saraceno 10 min, meta rosmarino, piu pomodoro. Per 2 porzioni: due terzi di brick di polpa.' },
   ]},
   { day: 'MARTEDI', schema: 'PRANZO 150g · CENA 180g', kcal: 3200, color: '#FFB84D', meals: [
     { type: 'COLAZIONE', name: 'Pane integrale, burro di arachidi e marmellata',
@@ -155,7 +155,7 @@ var RICETTARIO = [
     { type: 'PRANZO', name: 'Insalata tiepida di grano saraceno ed edamame al basilico',
       ing: 'Grano saraceno 180g · Edamame Orogel surgelati 200g · Insalata mista 100g · Grana 30g · EVO 10g',
       steps: [
-        'Grano saraceno: sciacqualo, tostalo 2 min in un pentolino asciutto, poi acqua bollente salata per 12 min. Niente ammollo. Scola e passalo un attimo sotto l\'acqua fredda: resta sgranato e tiepido.',
+        'Grano saraceno: sciacqualo, tostalo 2 min in un pentolino asciutto, poi acqua bollente salata per 10 min. Niente ammollo. Scola e passalo un attimo sotto l\'acqua fredda: resta sgranato e tiepido.',
         'Edamame Orogel surgelati (200g): in padella 5 min a fuoco medio con mezzo bicchiere d\'acqua e un pizzico di sale, coperti, girando ogni tanto. Devono restare un po\' croccanti. In alternativa 4 min al microonde nella busta chiusa. Ciotola: grano saraceno + edamame + limone + sale + pepe + basilico fresco + cipolla rossa tritata.',
         'Mescola, lascia insaporire 2 min.',
         'Insalata mista (100g, una busta: per Zappitelli 50g di insalata valgono 150g di ortaggi) nel piatto, grano saraceno ed edamame sopra. EVO 10g, limone, grana 30g a scaglie.',
@@ -230,13 +230,13 @@ var RICETTARIO_RIPOSO = [
     { type: 'CENA', name: 'Grano saraceno ai porcini con lenticchie al rosmarino',
       ing: 'Grano saraceno 100g · Lenticchie precotte 240g (1 barattolo scolato) · Funghi porcini surgelati 200g · EVO 10g',
       steps: [
-        'Grano saraceno (100g): sciacqualo, tostalo 2 min in un pentolino asciutto, poi coprilo di acqua bollente salata e cuoci 12 min. Niente ammollo. Scola: i chicchi devono restare interi.',
-        'Padella: aglio + rosmarino 30s. Lenticchie (barattolo intero, scolato e sciacquato), 3 cucchiai di polpa di pomodoro, peperoncino. 3-4 min, schiaccia un po\' col cucchiaio.',
+        'Grano saraceno (100g): sciacqualo, tostalo 2 min in un pentolino asciutto, poi coprilo di acqua bollente salata e cuoci 10 min (provato il 14/12: 12 erano troppi). Niente ammollo. Scola: i chicchi devono restare interi.',
+        'Padella: aglio + poco rosmarino secco, 30s (meta di quello usato la prima volta: copre tutto). Lenticchie (barattolo intero, scolato e sciacquato), circa 130g di polpa di pomodoro (un terzo di brick: piu della prima volta, lega meglio), peperoncino. 3-4 min, schiaccia un po\' col cucchiaio.',
         'Funghi porcini a cubetti surgelati (200g): in un\'altra padella da congelati con uno spicchio d\'aglio e meta dell\'olio, 8-10 min a fuoco vivo: devono asciugarsi e dorare. Sale, pepe e prezzemolo a fine cottura. Vanno bene anche gli champignon a fette.',
         'Versa il grano saraceno nelle lenticchie, 1 min a fuoco medio: prende il sugo.',
         'Nel piatto grano saraceno e lenticchie, porcini sopra, il resto dell\'olio a crudo (10g in tutto).',
       ],
-      tip: 'Grano saraceno e funghi stanno bene insieme: il chicco tostato sa di nocciola e il porcino lo completa. Le lenticchie schiacciate fanno la cremina che lega.' },
+      tip: 'Provata il 14/12/2026 per tutta la famiglia (dosi raddoppiate): piaciuta a quasi tutti. Correzioni gia scritte sopra: grano saraceno 10 min, meta rosmarino, piu pomodoro. Per 2 porzioni: due terzi di brick di polpa.' },
   ]},
   { day: 'MARTEDI', schema: 'RIPOSO · PRIMO 100g + 100g', kcal: '≈2450', color: RIPOSO_COL, meals: [
     R_COL, R_SP1,
@@ -334,7 +334,7 @@ var RICETTARIO_RIPOSO = [
     { type: 'PRANZO', name: 'Insalata tiepida di grano saraceno ed edamame al basilico',
       ing: 'Grano saraceno 100g · Edamame Orogel surgelati 200g · Insalata mista 100g · Grana 30g · EVO 10g',
       steps: [
-        'Grano saraceno: sciacqualo, tostalo 2 min in un pentolino asciutto, poi acqua bollente salata per 12 min. Niente ammollo. Scola e passalo un attimo sotto l\'acqua fredda: resta sgranato e tiepido.',
+        'Grano saraceno: sciacqualo, tostalo 2 min in un pentolino asciutto, poi acqua bollente salata per 10 min. Niente ammollo. Scola e passalo un attimo sotto l\'acqua fredda: resta sgranato e tiepido.',
         'Edamame Orogel surgelati (200g): in padella 5 min a fuoco medio con mezzo bicchiere d\'acqua e un pizzico di sale, coperti, girando ogni tanto. Devono restare un po\' croccanti. In alternativa 4 min al microonde nella busta chiusa. Ciotola: grano saraceno + edamame + limone + sale + pepe + basilico fresco + cipolla rossa tritata.',
         'Mescola, lascia insaporire 2 min.',
         'Insalata mista (100g, una busta: per Zappitelli 50g di insalata valgono 150g di ortaggi) nel piatto, grano saraceno ed edamame sopra. EVO 10g, limone, grana 30g a scaglie.',
@@ -893,13 +893,13 @@ function RicettarioPage() {
         </div>
       </div>
 
-      {/* ── PREPARAZIONE DEL WEEKEND (aggiornato 13/12/2026): resta solo il sorgo, il grano saraceno cuoce in 12 minuti ── */}
+      {/* ── PREPARAZIONE DEL WEEKEND (aggiornato 13/12/2026): resta solo il sorgo, il grano saraceno cuoce in 10 minuti ── */}
       <div style={{ border: '1px solid var(--line)', background: 'var(--bg-2)', padding: 16, marginBottom: 12 }}>
         <div style={{ fontSize: 10, color: 'var(--accent)', letterSpacing: '0.18em', marginBottom: 8 }}>// PREPARAZIONE DEL WEEKEND · DOMENICA IL SORGO</div>
         <div style={{ fontSize: 12, color: 'var(--fg-2)', lineHeight: 1.7, fontFamily: 'var(--sans)' }}>
           <b>Domenica · sorgo, una cottura per lunedi e martedi a pranzo: {isRiposo ? '200g a secco (100g + 100g)' : '350g a secco (200g lunedi + 150g martedi)'}.</b> Sciacqualo, poi acqua salata abbondante a fuoco basso: integrale 40-50 min (l'ammollo di una notte e facoltativo e accorcia), decorticato 15-20 min dopo 2 ore di ammollo oppure circa 40 senza. Deve restare tenero ma consistente. Vale la confezione che compri. Scola, pesa il cotto e fai due contenitori: {isRiposo ? 'meta per lunedi e meta per martedi' : 'per lunedi 4 parti su 7 (il 57% del peso), per martedi le altre 3 (il 43%)'}.<br/>
           Pesando il cotto e dividendolo cosi, i grammi a secco del piano tornano senza ripesare in settimana. In frigo entro un'ora dalla cottura, niente freezer. Il sorgo va nei contenitori dei pranzi cosi com'e, freddo.<br/>
-          Tutto il resto si cucina al momento. Il grano saraceno (sabato a pranzo e lunedi a cena) non va preparato prima: 12 minuti, senza ammollo.
+          Tutto il resto si cucina al momento. Il grano saraceno (sabato a pranzo e lunedi a cena) non va preparato prima: 10 minuti, senza ammollo.
         </div>
       </div>
 
