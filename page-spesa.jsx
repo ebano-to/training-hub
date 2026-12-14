@@ -60,7 +60,7 @@ var SPESA_DATA = [
   ]},
   { code: 'DISPENSA', title: 'Dispensa (verifica scorte)', color: '#6b6b75', items: [
     ['Marmellata (Fiordifrutta Rigoni)', '660g (2 vasetti da 330g)', '560g (2 vasetti da 330g)', 'C'],
-    ['Whey protein isolate (meglio Push More ISO o Net Isolate-Pro Grass-Fed; in casa: finire Push More e ProLabs, poi Isolate-Pro)', '600g', '560g', 'O'],
+    ['Whey protein isolate (da ricomprare: Net Isolate-Pro Grass-Fed; in casa: finire Push More e ProLabs, poi Isolate-Pro)', '600g', '560g', 'O'],
     ['Olio EVO', '280g', '280g'],
     ['Polpa fine o passata di pomodoro', '2 brick da 390g (aperta dura 3-4 giorni in frigo)', '2 brick da 390g (aperta dura 3-4 giorni in frigo)'],
     ['Salsa di soia', '1 bottiglietta', '1 bottiglietta'],
@@ -110,11 +110,11 @@ var SPESA_FOTO = [
   ['Polenta Valsugana Integrale', ['polenta-valsugana-integrale.jpg']],
   ['Polenta Valsugana Taragna', ['polenta-valsugana-taragna.jpg', 'polenta-taragna-molino-rossetto.jpg']],
   ['Salsa di soia', ['salsa-di-soia.jpg']],
-  ['Whey', ['whey-iso-push-more.jpg', 'whey-isolate-pro-net.jpg', 'whey-isolate-pro-net-etichetta.jpg']],
+  ['Whey', ['whey-isolate-pro-net.jpg', 'whey-isolate-pro-net-etichetta.jpg', 'whey-iso-push-more.jpg']],
 ];
 var SPESA_FOTO_NOTE = {
-  'whey-iso-push-more.jpg': 'Push More ISO Protein: la migliore delle tre (88% proteine, solo siero, aroma e sucralosio). In uso ora',
-  'whey-isolate-pro-net.jpg': 'Net Isolate-Pro Grass-Fed: da usare dopo Push More e ProLabs',
+  'whey-iso-push-more.jpg': 'Push More ISO Protein: in uso, da finire (ottima ma troppo cara da ricomprare)',
+  'whey-isolate-pro-net.jpg': 'Net Isolate-Pro Grass-Fed: la whey da ricomprare. Si usa dopo Push More e ProLabs',
   'orzo-precotto-carrefour.jpg': 'In casa, da finire: orzo precotto Carrefour. Da ricomprare: orzo perlato normale',
   'cereali-honey-hoops.jpg': 'In casa, da finire', 'cereali-choco-balls.jpg': 'In casa, da finire', 'cereali-choco-rice.jpg': 'In casa, da finire',
   'pane-integrale-carrefour.jpg': 'Alternativa: pane integrale Carrefour Classic (va pesato)',
