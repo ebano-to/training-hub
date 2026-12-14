@@ -69,7 +69,7 @@ var RICETTARIO = [
     { type: 'PRANZO · DA UFFICIO', name: 'Pasta e ceci risottata con erbette e peperoncino',
       ing: 'Pasta integrale 200g · Ceci precotti 240g (1 barattolo scolato) · Erbette campagnole o spinaci surgelati 200g · Grana 30g · EVO 10g',
       steps: [
-        'Martedi sera: cuoci la pasta 1 minuto in meno del tempo indicato (Girolomoni: 7 min invece di 8), cosi il giorno dopo non e scotta. Dopo 2 min di cottura butta nella stessa pentola le erbette (o gli spinaci) ancora surgelate.',
+        'Martedi sera: fusilli o penne Girolomoni, 1 minuto in meno del tempo della confezione (fusilli 6 min invece di 7, penne 7 invece di 8), cosi il giorno dopo non e scotta. Dopo 2 min di cottura butta nella stessa pentola le erbette (o gli spinaci) ancora surgelate.',
         'Padella: aglio + peperoncino 30s. Meta ceci (120g), schiacciali con forchetta. 1 mestolo acqua di cottura.',
         'Aggiungi i ceci interi rimasti.',
         'Scola pasta e verdura (tieni un po\' d\'acqua), versa in padella. Manteca 1 min a fuoco vivo. EVO 10g, grana 30g grattugiato, pepe.',
@@ -110,7 +110,7 @@ var RICETTARIO = [
     { type: 'CENA', name: 'Pasta e borlotti alla salvia con finocchi crudi',
       ing: 'Pasta integrale 200g · Borlotti precotti 240g (1 barattolo scolato) · Finocchi 200g · Grana 30g · EVO 10g',
       steps: [
-        'Cuoci la pasta integrale in acqua salata (Girolomoni: 8 min). Tieni da parte un mestolo d\'acqua di cottura.',
+        'Cuoci la pasta integrale in acqua salata: formato corto, fusilli Girolomoni 7 min o penne 8 min. Tieni da parte un mestolo d\'acqua di cottura.',
         'Padella: 4-5 foglie salvia fresca, tosta 30s. Borlotti (barattolo intero scolato), sale, pepe, 2 cucchiai di polpa di pomodoro. 3 min, schiaccia un terzo.',
         'Scola la pasta e versala in padella coi borlotti. Manteca 1 min con un mestolo d\'acqua di cottura e il grana 30g grattugiato.',
         'Finocchi affettati sottilissimi di lato: limone, sale, pepe rosa, EVO 10g. Crudi e croccanti.',
@@ -181,7 +181,7 @@ var RICETTARIO = [
     { type: 'PRANZO', name: 'Pasta integrale con tofu croccante e peperoni',
       ing: 'Pasta integrale 150g · Tofu 180g (1 confezione) · Peperoni 200g · Grana 30g · EVO 10g',
       steps: [
-        'Pasta integrale in acqua salata (Girolomoni: 8 min). Tofu a cubetti 2cm, asciuga bene con carta.',
+        'Pasta integrale in acqua salata: penne Girolomoni 8 min, o fusilli 7 min. Tofu a cubetti 2cm, asciuga bene con carta.',
         'Padella caldissima: tofu senza niente, fuoco alto, 2 min per lato senza toccare. A fine: 1 cucchiaino soia, mescola 10s (col tofu affumicato niente soia: e gia salato). Togli.',
         'Stessa padella: peperoni a pezzi + aglio + origano, 4 min a fuoco vivo. Poi 2 cucchiai di polpa di pomodoro, 1 min: fa il sughetto.',
         'Scola pasta (tieni acqua), versa nei peperoni, 1 min. Tofu sopra. EVO 10g, grana 30g grattugiato, basilico.',
@@ -266,7 +266,7 @@ var RICETTARIO_RIPOSO = [
     { type: 'PRANZO · DA UFFICIO', name: 'Pasta e ceci risottata con erbette e peperoncino',
       ing: 'Pasta integrale 100g · Ceci precotti 240g (1 barattolo scolato) · Erbette campagnole o spinaci surgelati 200g · Grana 30g · EVO 10g',
       steps: [
-        'Martedi sera: cuoci la pasta 1 minuto in meno del tempo indicato (Girolomoni: 7 min invece di 8), cosi il giorno dopo non e scotta. Dopo 2 min di cottura butta nella stessa pentola le erbette (o gli spinaci) ancora surgelate.',
+        'Martedi sera: fusilli o penne Girolomoni, 1 minuto in meno del tempo della confezione (fusilli 6 min invece di 7, penne 7 invece di 8), cosi il giorno dopo non e scotta. Dopo 2 min di cottura butta nella stessa pentola le erbette (o gli spinaci) ancora surgelate.',
         'Padella: aglio + peperoncino 30s. Meta ceci (120g), schiacciali con forchetta. 1 mestolo acqua di cottura.',
         'Aggiungi i ceci interi rimasti.',
         'Scola pasta e verdura (tieni un po\' d\'acqua), versa in padella. Manteca 1 min a fuoco vivo. EVO 10g, grana 30g grattugiato, pepe.',
@@ -300,7 +300,7 @@ var RICETTARIO_RIPOSO = [
     { type: 'CENA', name: 'Pasta e borlotti alla salvia con finocchi crudi',
       ing: 'Pasta integrale 100g · Borlotti precotti 240g (1 barattolo scolato) · Finocchi 200g · EVO 10g',
       steps: [
-        'Cuoci la pasta integrale in acqua salata (Girolomoni: 8 min). Tieni da parte un mestolo d\'acqua di cottura.',
+        'Cuoci la pasta integrale in acqua salata: formato corto, fusilli Girolomoni 7 min o penne 8 min. Tieni da parte un mestolo d\'acqua di cottura.',
         'Padella: 4-5 foglie salvia fresca, tosta 30s. Borlotti (barattolo intero scolato), sale, pepe, 2 cucchiai di polpa di pomodoro. 3 min, schiaccia un terzo.',
         'Scola la pasta e versala in padella coi borlotti. Manteca 1 min con un mestolo d\'acqua di cottura.',
         'Finocchi affettati sottilissimi di lato: limone, sale, pepe rosa, EVO 10g. Crudi e croccanti.',
@@ -356,7 +356,7 @@ var RICETTARIO_RIPOSO = [
     { type: 'PRANZO', name: 'Pasta integrale con tofu croccante e peperoni',
       ing: 'Pasta integrale 100g · Tofu 180g (1 confezione) · Peperoni 200g · Grana 30g · EVO 10g',
       steps: [
-        'Pasta integrale in acqua salata (Girolomoni: 8 min). Tofu a cubetti 2cm, asciuga bene con carta.',
+        'Pasta integrale in acqua salata: penne Girolomoni 8 min, o fusilli 7 min. Tofu a cubetti 2cm, asciuga bene con carta.',
         'Padella caldissima: tofu senza niente, fuoco alto, 2 min per lato senza toccare. A fine: 1 cucchiaino soia, mescola 10s (col tofu affumicato niente soia: e gia salato). Togli.',
         'Stessa padella: peperoni a pezzi + aglio + origano, 4 min a fuoco vivo. Poi 2 cucchiai di polpa di pomodoro, 1 min: fa il sughetto.',
         'Scola pasta (tieni acqua), versa nei peperoni, 1 min. Tofu sopra. EVO 10g, grana 30g grattugiato, basilico.',
@@ -381,7 +381,7 @@ var RICETTARIO_RIPOSO = [
 // Budget per condire la pasta = i 30g di grana del piano quando il pasto li prevede (119,4 kcal), altrimenti zero.
 // Tutto quello che supera il budget si paga togliendo pasta, a parita' di calorie.
 // kcal per grammo dalle etichette fotografate il 12-13/12/2026 (Mutti 56, Barilla basilico 64, calabrese Lidl 201, Tigullio 477 kcal/100g);
-// grana 398 kcal/100g (etichetta Antichi Maestri Lidl); pasta integrale Girolomoni 357 kcal/100g (scheda del produttore).
+// grana 398 kcal/100g (etichetta Antichi Maestri Lidl); pasta integrale Girolomoni 357 kcal/100g (etichetta).
 var SUGHI = [
   { id: 'none', label: 'SENZA SUGO', kcal: 0, def: 0 },
   { id: 'mutti', label: 'MUTTI POMODORO', kcal: 0.56, def: 65 },
@@ -390,7 +390,7 @@ var SUGHI = [
   { id: 'tig', label: 'PESTO TIGULLIO', kcal: 4.77, def: 15 },
 ];
 var KCAL_GRANA = 3.98;   // Grana Padano DOP grattugiato Antichi Maestri (Lidl), etichetta del 13/12/2026: 398 kcal/100g
-var KCAL_PASTA = 3.57;   // pasta integrale di grano duro Girolomoni, dal sito del produttore (13/12/2026): 357 kcal/100g, cottura 8 min
+var KCAL_PASTA = 3.57;   // pasta integrale di grano duro bio Girolomoni, etichetta dei sacchi da 5 kg (14/12/2026): 357 kcal/100g; fusilli e spaghetti 7 min, penne 8 min
 
 function condCalcola(primo, budget, sugoId, gSugo, granaManuale) {
   var s = SUGHI.filter(function(x) { return x.id === sugoId; })[0] || SUGHI[0];
