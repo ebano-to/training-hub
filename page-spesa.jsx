@@ -52,7 +52,7 @@ var SPESA_DATA = [
   ]},
   { code: 'SURGELATI', title: 'Surgelati (da prendere per ultimi)', color: '#58ADF7', items: [
     ['Verdura a foglia surgelata: spinaci, bieta erbetta o erbette campagnole', '800g', '1,2 kg'],
-    ['Funghi surgelati: porcini a cubetti o champignon a fette (solo funghi)', '400g (2 buste da 300g)', '400g (2 buste da 300g)'],
+    ['Funghi surgelati: champignon a fette, piu sodi (i porcini a cubetti vengono molli)', '400g (2 buste da 300g)', '400g (2 buste da 300g)'],
     ['Carciofi a spicchi surgelati (Orogel o Casa Ottaviani)', '400g (2 buste da 300g)', '400g (2 buste da 300g)', 'C'],
     ['Punte di asparagi surgelate (Carrefour Classic)', '400g (2 buste da 300g)', '400g (2 buste da 300g)', 'C'],
     ['Fagiolini finissimi surgelati', '400g (la busta da 1 kg basta per 5 volte)', '400g (la busta da 1 kg basta per 5 volte)'],
@@ -79,7 +79,7 @@ var SPESA_STORAGE_KEY = 'spesa_zapp_2026_12f';
 // Ogni riga: inizio del nome della voce → elenco di foto (la prima fa da miniatura).
 var SPESA_FOTO = [
   ['Edamame Orogel', ['edamame-orogel-fronte.jpg', 'edamame-orogel-etichetta.jpg', 'edamame-bonduelle-fronte.jpg', 'edamame-bonduelle-etichetta.jpg']],
-  ['Funghi surgelati', ['funghi-porcini-bosco-reale-fronte.jpg', 'funghi-porcini-bosco-reale-etichetta.jpg', 'funghi-asiago-food-etichetta.jpg']],
+  ['Funghi surgelati', ['funghi-asiago-food-etichetta.jpg', 'funghi-porcini-bosco-reale-fronte.jpg', 'funghi-porcini-bosco-reale-etichetta.jpg']],
   ['Carciofi a spicchi', ['carciofi-casa-ottaviani-fronte.jpg', 'carciofi-casa-ottaviani-etichetta.jpg', 'carciofi-orogel-fronte.jpg', 'carciofi-orogel-etichetta.jpg']],
   ['Verdura a foglia', ['spinaci-u-fronte.jpg', 'spinaci-u-etichetta.jpg', 'bieta-erbetta-orogel-fronte.jpg', 'bieta-erbetta-orogel-etichetta.jpg', 'erbette-campagnole-freshona-fronte.jpg', 'erbette-campagnole-freshona-etichetta.jpg']],
   ['Fagiolini', ['fagiolini-freshona-fronte.jpg', 'fagiolini-freshona-etichetta.jpg']],
@@ -122,7 +122,8 @@ var SPESA_FOTO_NOTE = {
   'yogurt-zorbas.jpg': 'Alternativa: Zorbas 0% bio',
   'fiocchi-milbona-high-protein.jpg': 'Alternativa: Milbona High Protein',
   'mozzarella-santa-lucia-leggera.jpg': 'Alternativa: Santa Lucia La Leggera, 2 pezzi a pasto',
-  'funghi-asiago-food-etichetta.jpg': 'Alternativa: champignon a fette Asiago Food',
+  'funghi-asiago-food-etichetta.jpg': 'Da comprare: champignon a fette Asiago Food (solo funghi, restano sodi)',
+  'funghi-porcini-bosco-reale-fronte.jpg': 'Porcini a cubetti: da finire, in padella restano troppo molli',
   'carciofi-orogel-fronte.jpg': 'Alternativa: Orogel TantoCuore',
   'carciofi-orogel-etichetta.jpg': 'Alternativa: Orogel TantoCuore',
   'bieta-erbetta-orogel-fronte.jpg': 'Bieta erbetta Orogel: per la frittata del lunedi',
