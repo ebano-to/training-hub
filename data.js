@@ -20,9 +20,9 @@ const ATHLETE = {
   name: 'Federico Simondi',
   category: 'Doubles Men Pro',
   height: 195,
-  weight: 97.91,
-  bodyFat: 24.20,
-  bodyDate: '12 DIC 2026',
+  weight: 97.76,
+  bodyFat: 24.23,
+  bodyDate: '15 DIC 2026',
   hrmax: 177,
   programWeek: 50,
 };
@@ -246,6 +246,7 @@ const BODY = [
   { d: '2026-12-09', h: '06:21', kg: 97.8, g: 97790, bf: 23.9, mm: 38.0, h2o: 55.5 },
   { d: '2026-12-11', h: '09:08', kg: 98.4, g: 98449, bf: 24.3, mm: 38.1, h2o: 55.2 },
   { d: '2026-12-12', h: '10:06', kg: 97.5, g: 97500, bf: 24.4, mm: 37.9, h2o: 55.2 },
+  { d: '2026-12-15', h: '07:48', kg: 97.3, g: 97319, bf: 24.3, mm: 37.8, h2o: 55.2 },
 ];
 
 // PLICO = misurazioni del nutrizionista Zappitelli, PLICOMETRIA (pliche cutanee col calibro).
@@ -447,6 +448,7 @@ const BODY_TREND = {
     { d: '2026-12-09', kg7: 97.26, bf7: 24.05, n: 2, nbf: 2, dKg: 0.11, dBf: 0.07, sKg: 'stabile', sBf: 'stabile', z7: 5.72, za: '2026-10-12' },
     { d: '2026-12-11', kg7: 98.12, bf7: 24.10, n: 2, nbf: 2, dKg: 0.91, dBf: 0.18, sKg: 'salita', sBf: 'stabile', z7: 5.73, za: '2026-10-12' },
     { d: '2026-12-12', kg7: 97.91, bf7: 24.20, n: 3, nbf: 3, dKg: 0.70, dBf: 0.28, sKg: 'salita', sBf: 'stabile', z7: 5.76, za: '2026-10-12' },
+    { d: '2026-12-15', kg7: 97.76, bf7: 24.23, n: 4, nbf: 4, dKg: 1.03, dBf: 0.03, sKg: 'salita', sBf: 'stabile', z7: 5.76, za: '2026-10-12' },
   ],
 };
 
@@ -13324,7 +13326,7 @@ const BADGES = {
       why: 'Preso a novembre il 20 col medio in pista.',
       go: 'Finestra VEN 04 → DOM 06 chiusa: nessuna corsa da 5 km registrata come attività unica risulta a Garmin.' },
     { n: 'Weekend 10K di dicembre', en: 'December Weekend 10K', cat: 'RUN', tipo: 'singola',
-      req: 'Una corsa da 10 km fra l\'11 e il 13 dicembre · 2 punti', win: '11 → 13 DIC', d1: '2026-12-11', d2: '2026-12-13', runOnly: true, st: 'plan', prog: '0 (garmin, 07/12)',
+      req: 'Una corsa da 10 km fra l\'11 e il 13 dicembre · 2 punti', win: '11 → 13 DIC', d1: '2026-12-11', d2: '2026-12-13', runOnly: true, st: 'miss', prog: '0 (garmin, 07/12) · finestra chiusa il 13/12 senza badge (garmin, 15/12)',
       why: 'Preso a novembre il 13 col fartlek di Düsseldorf.',
       go: 'Finestra VEN 11 → DOM 13: serve una corsa registrata come attività unica da almeno 10 km.' },
     { n: 'PacePro a dicembre', en: 'PacePro December', cat: 'RUN', tipo: 'singola',
@@ -14886,6 +14888,9 @@ const HRV = [
   { d: '2026-12-10', n: 76, w: 66, lo: 62, hi: 78, g: 'BALANCED', rhr: 47, r7: 47.4, s: 'fascia' },
   { d: '2026-12-11', n: 75, w: 66, lo: 62, hi: 78, g: 'BALANCED', rhr: 44, r7: 47.0, s: 'fascia' },
   { d: '2026-12-12', n: 74, w: 69, lo: 62, hi: 78, g: 'BALANCED', rhr: 43, r7: 46.1, s: 'fascia' },
+  { d: '2026-12-13', n: 58, w: 69, lo: 62, hi: 77, g: 'BALANCED', rhr: 47, r7: 45.9, s: 'fascia' },
+  { d: '2026-12-14', n: 68, w: 70, lo: 62, hi: 77, g: 'BALANCED', rhr: 46, r7: 45.3, s: 'fascia' },
+  { d: '2026-12-15', n: 72, w: 70, lo: 62, hi: 77, g: 'BALANCED', rhr: 43, r7: 45.3, s: 'fascia' },
 ];
 // HRV_END
 
