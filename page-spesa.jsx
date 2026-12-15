@@ -60,7 +60,7 @@ var SPESA_DATA = [
   ]},
   { code: 'DISPENSA', title: 'Dispensa (verifica scorte)', color: '#6b6b75', items: [
     ['Marmellata (Fiordifrutta Rigoni)', '660g (2 vasetti da 330g)', '560g (2 vasetti da 330g)', 'C'],
-    ['Whey protein isolate (da ricomprare: Net Isolate-Pro Grass-Fed; in casa: finire Push More e ProLabs, poi Isolate-Pro)', '600g', '560g', 'O'],
+    ['Whey protein isolate (in casa circa 4,5 kg: Push More 0,5 kg, ProLabs 2 kg, Net Isolate-Pro 2 kg nuova; bastano fino a circa aprile 2027)', '600g: non serve comprarla', '560g: non serve comprarla', 'O'],
     ['Olio EVO', '280g', '280g'],
     ['Polpa fine o passata di pomodoro', '2 brick da 390g (aperta dura 3-4 giorni in frigo)', '2 brick da 390g (aperta dura 3-4 giorni in frigo)'],
     ['Salsa di soia', '1 bottiglietta', '1 bottiglietta'],
