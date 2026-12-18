@@ -20,9 +20,9 @@ const ATHLETE = {
   name: 'Federico Simondi',
   category: 'Doubles Men Pro',
   height: 195,
-  weight: 97.84,
-  bodyFat: 24.28,
-  bodyDate: '16 DIC 2026',
+  weight: 97.65,
+  bodyFat: 24.38,
+  bodyDate: '18 DIC 2026',
   hrmax: 177,
   programWeek: 50,
 };
@@ -249,6 +249,7 @@ const BODY = [
   { d: '2026-12-15', h: '07:48', kg: 97.3, g: 97319, bf: 24.3, mm: 37.8, h2o: 55.2 },
   { d: '2026-12-15', h: '20:19', kg: 97.5, g: 97510, bf: 24.1, mm: 37.9, h2o: 55.4 },
   { d: '2026-12-16', h: '07:55', kg: 98.4, g: 98410, bf: null, mm: null, h2o: null },
+  { d: '2026-12-18', h: '08:40', kg: 97.5, g: 97519, bf: 24.7, mm: 37.9, h2o: 55.0 },
 ];
 
 // PLICO = misurazioni del nutrizionista Zappitelli, PLICOMETRIA (pliche cutanee col calibro).
@@ -452,6 +453,7 @@ const BODY_TREND = {
     { d: '2026-12-12', kg7: 97.91, bf7: 24.20, n: 3, nbf: 3, dKg: 0.70, dBf: 0.28, sKg: 'salita', sBf: 'stabile', z7: 5.76, za: '2026-10-12' },
     { d: '2026-12-15', kg7: 97.71, bf7: 24.20, n: 5, nbf: 5, dKg: 0.98, dBf: 0.00, sKg: 'salita', sBf: 'stabile', z7: 5.76, za: '2026-10-12' },
     { d: '2026-12-16', kg7: 97.84, bf7: 24.28, n: 5, nbf: 4, dKg: 0.58, dBf: 0.23, sKg: 'salita', sBf: 'stabile', z7: 5.77, za: '2026-10-12' },
+    { d: '2026-12-18', kg7: 97.65, bf7: 24.38, n: 5, nbf: 4, dKg: -0.47, dBf: 0.27, sKg: 'discesa', sBf: 'stabile', z7: 5.80, za: '2026-10-12' },
   ],
 };
 
@@ -14894,6 +14896,9 @@ const HRV = [
   { d: '2026-12-13', n: 58, w: 69, lo: 62, hi: 77, g: 'BALANCED', rhr: 47, r7: 45.9, s: 'fascia' },
   { d: '2026-12-14', n: 68, w: 70, lo: 62, hi: 77, g: 'BALANCED', rhr: 46, r7: 45.3, s: 'fascia' },
   { d: '2026-12-15', n: 72, w: 70, lo: 62, hi: 77, g: 'BALANCED', rhr: 43, r7: 45.3, s: 'fascia' },
+  { d: '2026-12-16', n: 45, w: 66, lo: 62, hi: 77, g: 'BALANCED', rhr: 52, r7: 46.0, s: 'fascia' },
+  { d: '2026-12-17', n: 62, w: 64, lo: 62, hi: 78, g: 'BALANCED', rhr: 45, r7: 45.7, s: 'fascia' },
+  { d: '2026-12-18', n: 63, w: 63, lo: 62, hi: 78, g: 'BALANCED', rhr: 45, r7: 45.9, s: 'fascia' },
 ];
 // HRV_END
 
