@@ -13396,6 +13396,11 @@ const BADGES = {
       req: 'Scarica un quadrante o un\'app dal Connect IQ Store · 1 pt', win: 'tutto dicembre', d1: '2026-12-01', d2: '2026-12-31', st: 'plan', prog: '0 (garmin, 07/12)',
       why: 'Preso a novembre il 3.',
       go: 'Scaricare un quadrante o un\'app dal Connect IQ Store, una volta nel mese.' },
+    // ── A GIORNATA
+    { n: 'Festa del solstizio d\'inverno 2026', en: 'Winter Solstice Festival 2026', cat: 'FIT', tipo: 'singola',
+      req: 'Registra un\'attività il 22 dicembre · 1 pt', win: '22 DIC', d1: '2026-12-22', d2: '2026-12-22', st: 'plan', prog: '0 (garmin, 21/12)',
+      why: 'Requisito da BadgeHero, badge di dicembre 2026.',
+      go: 'MAR 22: una qualsiasi attività registrata su Garmin.' },
     // ── CONNECT+ · sfide riservate agli abbonati, campo premium nell'API Garmin
     { n: 'Calorie bruciate a dicembre', en: 'December Calorie Burn', cat: 'FIT', plus: true, tipo: 'cumulativa',
       req: '8.000 calorie attive nel mese · 4 punti', win: 'tutto dicembre', d1: '2026-12-01', d2: '2026-12-31', st: 'done', prog: 'preso il 06/12 (garmin, 07/12)',
