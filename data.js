@@ -20,8 +20,8 @@ const ATHLETE = {
   name: 'Federico Simondi',
   category: 'Doubles Men Pro',
   height: 195,
-  weight: 99.92,
-  bodyFat: 24.78,
+  weight: 100.00,
+  bodyFat: 24.83,
   bodyDate: '27 DIC 2026',
   hrmax: 177,
   programWeek: 50,
@@ -258,6 +258,7 @@ const BODY = [
   { d: '2026-12-25', h: '08:12', kg: 99.2, g: 99230, bf: 24.4, mm: 38.3, h2o: 55.2 },
   { d: '2026-12-26', h: '11:31', kg: 99.7, g: 99650, bf: 24.6, mm: 38.4, h2o: 55.0 },
   { d: '2026-12-27', h: '09:28', kg: 100.2, g: 100230, bf: 25.1, mm: 38.6, h2o: 54.7 },
+  { d: '2026-12-27', h: '12:30', kg: 100.5, g: 100459, bf: 25.1, mm: 38.6, h2o: 54.7 },
 ];
 
 // PLICO = misurazioni del nutrizionista Zappitelli, PLICOMETRIA (pliche cutanee col calibro).
@@ -469,7 +470,7 @@ const BODY_TREND = {
     { d: '2026-12-24', kg7: 98.76, bf7: 24.68, n: 6, nbf: 6, dKg: 0.93, dBf: 0.41, sKg: 'salita', sBf: 'salita', z7: 5.87, za: '2026-10-12' },
     { d: '2026-12-25', kg7: 99.05, bf7: 24.63, n: 6, nbf: 6, dKg: 1.40, dBf: 0.26, sKg: 'salita', sBf: 'stabile', z7: 5.86, za: '2026-10-12' },
     { d: '2026-12-26', kg7: 99.38, bf7: 24.70, n: 6, nbf: 6, dKg: 1.70, dBf: 0.37, sKg: 'salita', sBf: 'salita', z7: 5.88, za: '2026-10-12' },
-    { d: '2026-12-27', kg7: 99.92, bf7: 24.78, n: 6, nbf: 6, dKg: 2.35, dBf: 0.40, sKg: 'salita', sBf: 'salita', z7: 5.90, za: '2026-10-12' },
+    { d: '2026-12-27', kg7: 100.00, bf7: 24.83, n: 7, nbf: 7, dKg: 2.43, dBf: 0.45, sKg: 'salita', sBf: 'salita', z7: 5.91, za: '2026-10-12' },
   ],
 };
 
