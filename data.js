@@ -20,9 +20,9 @@ const ATHLETE = {
   name: 'Federico Simondi',
   category: 'Doubles Men Pro',
   height: 195,
-  weight: 99.38,
-  bodyFat: 24.70,
-  bodyDate: '26 DIC 2026',
+  weight: 99.92,
+  bodyFat: 24.78,
+  bodyDate: '27 DIC 2026',
   hrmax: 177,
   programWeek: 50,
 };
@@ -257,6 +257,7 @@ const BODY = [
   { d: '2026-12-24', h: '22:55', kg: 101.2, g: 101169, bf: 25.2, mm: 38.8, h2o: 54.6 },
   { d: '2026-12-25', h: '08:12', kg: 99.2, g: 99230, bf: 24.4, mm: 38.3, h2o: 55.2 },
   { d: '2026-12-26', h: '11:31', kg: 99.7, g: 99650, bf: 24.6, mm: 38.4, h2o: 55.0 },
+  { d: '2026-12-27', h: '09:28', kg: 100.2, g: 100230, bf: 25.1, mm: 38.6, h2o: 54.7 },
 ];
 
 // PLICO = misurazioni del nutrizionista Zappitelli, PLICOMETRIA (pliche cutanee col calibro).
@@ -468,6 +469,7 @@ const BODY_TREND = {
     { d: '2026-12-24', kg7: 98.76, bf7: 24.68, n: 6, nbf: 6, dKg: 0.93, dBf: 0.41, sKg: 'salita', sBf: 'salita', z7: 5.87, za: '2026-10-12' },
     { d: '2026-12-25', kg7: 99.05, bf7: 24.63, n: 6, nbf: 6, dKg: 1.40, dBf: 0.26, sKg: 'salita', sBf: 'stabile', z7: 5.86, za: '2026-10-12' },
     { d: '2026-12-26', kg7: 99.38, bf7: 24.70, n: 6, nbf: 6, dKg: 1.70, dBf: 0.37, sKg: 'salita', sBf: 'salita', z7: 5.88, za: '2026-10-12' },
+    { d: '2026-12-27', kg7: 99.92, bf7: 24.78, n: 6, nbf: 6, dKg: 2.35, dBf: 0.40, sKg: 'salita', sBf: 'salita', z7: 5.90, za: '2026-10-12' },
   ],
 };
 
@@ -13387,7 +13389,7 @@ const BADGES = {
       why: 'Preso a novembre il 21.',
       go: 'Nessuna azione: si accumula.' },
     { n: '12 giorni di fitness', en: '12 Days of Fitness', cat: 'FIT', tipo: 'cumulativa',
-      req: '10 attività di almeno 20 minuti fra il 13 e il 26 dicembre · 2 punti', win: '13 → 26 DIC', d1: '2026-12-13', d2: '2026-12-26', st: 'plan', prog: '0 / 10 (garmin, 07/12)',
+      req: '10 attività di almeno 20 minuti fra il 13 e il 26 dicembre · 2 punti', win: '13 → 26 DIC', d1: '2026-12-13', d2: '2026-12-26', st: 'miss', prog: '0 / 10 (garmin, 07/12) · finestra chiusa il 26/12 senza badge (garmin, 27/12)',
       why: 'Requisito da BadgeHero, badge di dicembre 2026.',
       go: 'Dal 13 al 26: dieci attività da almeno 20′.' },
     { n: 'Attività di mezzogiorno a dicembre', en: 'December Midday Activity', cat: 'FIT', tipo: 'cumulativa',
@@ -14926,6 +14928,7 @@ const HRV = [
   { d: '2026-12-24', n: 51, w: 55, lo: 62, hi: 78, g: 'LOW', rhr: 48, r7: 47.3, s: 'sotto' },
   { d: '2026-12-25', n: 45, w: 52, lo: 62, hi: 78, g: 'LOW', rhr: 48, r7: 47.7, s: 'sotto' },
   { d: '2026-12-26', n: 49, w: 50, lo: 62, hi: 78, g: 'LOW', rhr: 49, r7: 48.1, s: 'sotto' },
+  { d: '2026-12-27', n: 48, w: 48, lo: 62, hi: 78, g: 'LOW', rhr: 51, r7: 49.0, s: 'sotto' },
 ];
 // HRV_END
 
