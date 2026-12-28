@@ -20,9 +20,9 @@ const ATHLETE = {
   name: 'Federico Simondi',
   category: 'Doubles Men Pro',
   height: 195,
-  weight: 100.00,
-  bodyFat: 24.83,
-  bodyDate: '27 DIC 2026',
+  weight: 99.99,
+  bodyFat: 24.74,
+  bodyDate: '28 DIC 2026',
   hrmax: 177,
   programWeek: 50,
 };
@@ -259,6 +259,7 @@ const BODY = [
   { d: '2026-12-26', h: '11:31', kg: 99.7, g: 99650, bf: 24.6, mm: 38.4, h2o: 55.0 },
   { d: '2026-12-27', h: '09:28', kg: 100.2, g: 100230, bf: 25.1, mm: 38.6, h2o: 54.7 },
   { d: '2026-12-27', h: '12:30', kg: 100.5, g: 100459, bf: 25.1, mm: 38.6, h2o: 54.7 },
+  { d: '2026-12-28', h: '08:19', kg: 99.3, g: 99349, bf: 24.5, mm: 38.3, h2o: 55.1 },
 ];
 
 // PLICO = misurazioni del nutrizionista Zappitelli, PLICOMETRIA (pliche cutanee col calibro).
@@ -471,6 +472,7 @@ const BODY_TREND = {
     { d: '2026-12-25', kg7: 99.05, bf7: 24.63, n: 6, nbf: 6, dKg: 1.40, dBf: 0.26, sKg: 'salita', sBf: 'stabile', z7: 5.86, za: '2026-10-12' },
     { d: '2026-12-26', kg7: 99.38, bf7: 24.70, n: 6, nbf: 6, dKg: 1.70, dBf: 0.37, sKg: 'salita', sBf: 'salita', z7: 5.88, za: '2026-10-12' },
     { d: '2026-12-27', kg7: 100.00, bf7: 24.83, n: 7, nbf: 7, dKg: 2.43, dBf: 0.45, sKg: 'salita', sBf: 'salita', z7: 5.91, za: '2026-10-12' },
+    { d: '2026-12-28', kg7: 99.99, bf7: 24.74, n: 7, nbf: 7, dKg: 2.15, dBf: 0.24, sKg: 'salita', sBf: 'stabile', z7: 5.89, za: '2026-10-12' },
   ],
 };
 
@@ -13373,7 +13375,7 @@ const BADGES = {
       why: 'Requisito dal nome della sfida e dal contatore Garmin (15 ore). Contano solo le camminate avviate sull\'orologio come attività.',
       go: 'Circa 29′ di Camminata avviata sull\'orologio ogni giorno.' },
     { n: 'Weekend di camminata di dicembre', en: 'December Weekend Walking', cat: 'WALK', tipo: 'singola',
-      req: 'Una camminata da 3 miglia (4,8 km) fra il 25 e il 27 dicembre · 1 pt', win: '25 → 27 DIC', d1: '2026-12-25', d2: '2026-12-27', st: 'plan', prog: '0 (garmin, 07/12)',
+      req: 'Una camminata da 3 miglia (4,8 km) fra il 25 e il 27 dicembre · 1 pt', win: '25 → 27 DIC', d1: '2026-12-25', d2: '2026-12-27', st: 'miss', prog: '0 (garmin, 07/12) · finestra chiusa il 27/12 senza badge (garmin, 28/12)',
       why: 'Mancato a novembre: nessuna attività Camminata avviata nel weekend giusto.',
       go: 'Finestra VEN 25 → DOM 27: una Camminata da almeno 4,8 km avviata sull\'orologio.' },
     // ── FORZA E ALTRO
@@ -14930,6 +14932,7 @@ const HRV = [
   { d: '2026-12-25', n: 45, w: 52, lo: 62, hi: 78, g: 'LOW', rhr: 48, r7: 47.7, s: 'sotto' },
   { d: '2026-12-26', n: 49, w: 50, lo: 62, hi: 78, g: 'LOW', rhr: 49, r7: 48.1, s: 'sotto' },
   { d: '2026-12-27', n: 48, w: 48, lo: 62, hi: 78, g: 'LOW', rhr: 51, r7: 49.0, s: 'sotto' },
+  { d: '2026-12-28', n: 49, w: 50, lo: 61, hi: 80, g: 'LOW', rhr: 51, r7: 49.1, s: 'sotto' },
 ];
 // HRV_END
 
